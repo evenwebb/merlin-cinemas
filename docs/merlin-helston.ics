@@ -9,25 +9,8 @@ X-WR-CALNAME:Merlin Flora Cinema Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Flora Cinema
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:648b9b00dd5f1b262d9dc0b7698b996f24ddf14d@merlin-cinemas
-DTSTAMP:20261130T231236Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Aakasamlo Oka Tara @ Merlin Helston
-DESCRIPTION:Aakasamlo Oka Tara (2h 39min)\nDrama\, Romance\n\nA girl from a
-  remote village dreams of becoming an astronaut and wishes to defy the odd
- s and doubts from those around her.\n\nStarring: Dulquer Salmaan\, Satvika
-  Veeravalli\, Shruti Haasan\, Ruhani Sharma\, Swasika\, Murali Sharma\n\nF
- ilm release at Merlin Cinemas Helston\nBook tickets: /film/aakasamlo-oka-t
- ara\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/aakas
- amlo-oka-tara.html
-LOCATION:Merlin Cinemas Helston
-URL:/film/aakasamlo-oka-tara
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:8601d06fcda3f6018da15a590b9608377d5b437f@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Tabby McTat & Stick Man @ Merlin Helston
@@ -46,7 +29,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:31f704160e76cb5f3c01020887e6b82e09bfc672@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Dune: Part Three @ Merlin Helston
@@ -68,7 +51,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:0da83b95a4049cdfa59d0eac8f8a67dc78fd1547@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ Merlin Helston
@@ -85,7 +68,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:37b1c806bc62fb2078a269e1ac87fb41ad78c447@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Athimanoharam @ Merlin Helston
@@ -102,24 +85,25 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:25090d4d2afd69d67f7a226008a3d07d95bd60fc@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Jumanji: Open World @ Merlin Helston
-DESCRIPTION:Jumanji: Open World\nAdventure\, Comedy\, Fantasy\n\nOur heroes
-  have escaped the ever-changing jungles of Jumanji before\, but this time 
- the game comes to us—as Jumanji breaks free of its console\, unleashing it
- s chaos into our world.\n\nStarring: Dwayne Johnson\, Kevin Hart\, Jack Bl
- ack\, Karen Gillan\, Alex Wolff\, Morgan Turner\n\nFilm release at Merlin 
- Cinemas Helston\nBook tickets: /film/jumanji-open-world\n\nFilm details: h
- ttps://evenwebb.github.io/merlin-cinemas/films/jumanji-open-world.html
+DESCRIPTION:Jumanji: Open World (2h 6min)\nAdventure\, Comedy\, Fantasy\n\n
+ Our heroes have escaped the ever-changing jungles of Jumanji before\, but 
+ this time\, the game comes home—as Jumanji breaks free of its console\, un
+ leashing its chaos into our world.\n\nStarring: Dwayne Johnson\, Kevin Har
+ t\, Jack Black\, Karen Gillan\, Alex Wolff\, Morgan Turner\n\nFilm release
+  at Merlin Cinemas Helston\nBook tickets: /film/jumanji-open-world\n\nFilm
+  details: https://evenwebb.github.io/merlin-cinemas/films/jumanji-open-wor
+ ld.html
 LOCATION:Merlin Cinemas Helston
 URL:/film/jumanji-open-world
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:649ee6b90200a4f1c98ff00bcf0157536b16b2ab@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Angry Birds Movie 3 @ Merlin Helston
@@ -136,22 +120,23 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d659f355d194e500f19763c149a8c0a3cb309915@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin Helston
-DESCRIPTION:Werwulf (2h)\nHorror\n\nA harrowing tale of devotion\, damnatio
- n and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-Rose Depp
- \, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Arzoni\n\nFi
- lm release at Merlin Cinemas Helston\nBook tickets: /film/werwulf\n\nFilm 
- details: https://evenwebb.github.io/merlin-cinemas/films/werwulf.html
+DESCRIPTION:Werwulf (2h)\nHorror\, Fantasy\n\nA harrowing tale of devotion\
+ , damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily
+ -Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Ar
+ zoni\n\nFilm release at Merlin Cinemas Helston\nBook tickets: /film/werwul
+ f\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/werwulf
+ .html
 LOCATION:Merlin Cinemas Helston
 URL:/film/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1a6de8202bc7135245cb0c9ece3a2bcbb7b07e0b@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin Helston
@@ -168,7 +153,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:49362046e271902bb2decbaf988771064939a423@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin Helston
@@ -187,7 +172,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7259392300b1c28a6c0cc5a7957236829c3b4203@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin Helston
@@ -205,7 +190,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:23d76addc724dfcb11c48b837d87b4b8d9bf5867@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin Helston
@@ -222,7 +207,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:07bb5268f8f1eb76ab90609e41af176f44ac972d@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin Helston
@@ -241,7 +226,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2aceb94f566ce03efe482ab959cdc95c36e4e5bf@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin Helston
@@ -258,7 +243,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:74b0395ebb5227ec8518184d239e8024bc69737b@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin Helston
@@ -276,7 +261,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:17d31bada314af5a7ee9cacde7b9d80aaee79312@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin Helston
@@ -295,7 +280,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c79de4af1c285751ce2ff5a9ce3ed1176f311883@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin Helston
@@ -313,7 +298,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c5a9eac3a826b2a1cdd93892b0464523b737f28c@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin Helston
@@ -333,7 +318,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac5a7ff9da920f14f5776b940b9d97ba9f6da8c@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin Helston
@@ -353,7 +338,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b78e5dcca678f131d0fc7c8880a1c76c2b73dd15@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin Helston
@@ -373,7 +358,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:33f522b2327a82eed47e445434389e57c1b3179a@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:Not Alone @ Merlin Helston
@@ -391,7 +376,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:7063fdf94bc2707441d0f909c4d39fd9791ea40c@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin Helston

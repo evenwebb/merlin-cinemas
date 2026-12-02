@@ -9,25 +9,8 @@ X-WR-CALNAME:Merlin Savoy Cinema Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Savoy Cinema
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:8455ba043e6d884633a8a53a470b4d085ac3b6ab@merlin-cinemas
-DTSTAMP:20261130T231236Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:Aakasamlo Oka Tara @ Merlin Penzance
-DESCRIPTION:Aakasamlo Oka Tara (2h 39min)\nDrama\, Romance\n\nA girl from a
-  remote village dreams of becoming an astronaut and wishes to defy the odd
- s and doubts from those around her.\n\nStarring: Dulquer Salmaan\, Satvika
-  Veeravalli\, Shruti Haasan\, Ruhani Sharma\, Swasika\, Murali Sharma\n\nF
- ilm release at Merlin Cinemas Penzance\nBook tickets: /film/aakasamlo-oka-
- tara\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/aaka
- samlo-oka-tara.html
-LOCATION:Merlin Cinemas Penzance
-URL:/film/aakasamlo-oka-tara
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:13f15f4c6feacf0d95466695f39ccbfa3c3d0012@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Tabby McTat & Stick Man @ Merlin Penzance
@@ -46,7 +29,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e20ac013ce8379197e56092e289f37dba243ef57@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Dune: Part Three @ Merlin Penzance
@@ -68,7 +51,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:29fcf414d1233cda765ba05435160214d7ebade2@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ Merlin Penzance
@@ -85,24 +68,25 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:e8c32239052daebbc09531940fefff1eb3532759@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ Merlin Penzance
-DESCRIPTION:Jumanji: Open World\nAdventure\, Comedy\, Fantasy\n\nOur heroes
-  have escaped the ever-changing jungles of Jumanji before\, but this time 
- the game comes to us—as Jumanji breaks free of its console\, unleashing it
- s chaos into our world.\n\nStarring: Dwayne Johnson\, Kevin Hart\, Jack Bl
- ack\, Karen Gillan\, Alex Wolff\, Morgan Turner\n\nFilm release at Merlin 
- Cinemas Penzance\nBook tickets: /film/jumanji-open-world\n\nFilm details: 
- https://evenwebb.github.io/merlin-cinemas/films/jumanji-open-world.html
+DESCRIPTION:Jumanji: Open World (2h 6min)\nAdventure\, Comedy\, Fantasy\n\n
+ Our heroes have escaped the ever-changing jungles of Jumanji before\, but 
+ this time\, the game comes home—as Jumanji breaks free of its console\, un
+ leashing its chaos into our world.\n\nStarring: Dwayne Johnson\, Kevin Har
+ t\, Jack Black\, Karen Gillan\, Alex Wolff\, Morgan Turner\n\nFilm release
+  at Merlin Cinemas Penzance\nBook tickets: /film/jumanji-open-world\n\nFil
+ m details: https://evenwebb.github.io/merlin-cinemas/films/jumanji-open-wo
+ rld.html
 LOCATION:Merlin Cinemas Penzance
 URL:/film/jumanji-open-world
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:fff90a571dffea746df17841f512994b107cba7e@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Athimanoharam @ Merlin Penzance
@@ -119,7 +103,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ba91f7ea4f8edf53e89146ec59dfab2e4968c81d@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Angry Birds Movie 3 @ Merlin Penzance
@@ -136,22 +120,23 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ef6574209b4817cc39747d3ee5d905c3bdecb307@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin Penzance
-DESCRIPTION:Werwulf (2h)\nHorror\n\nA harrowing tale of devotion\, damnatio
- n and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-Rose Depp
- \, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Arzoni\n\nFi
- lm release at Merlin Cinemas Penzance\nBook tickets: /film/werwulf\n\nFilm
-  details: https://evenwebb.github.io/merlin-cinemas/films/werwulf.html
+DESCRIPTION:Werwulf (2h)\nHorror\, Fantasy\n\nA harrowing tale of devotion\
+ , damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily
+ -Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Ar
+ zoni\n\nFilm release at Merlin Cinemas Penzance\nBook tickets: /film/werwu
+ lf\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/werwul
+ f.html
 LOCATION:Merlin Cinemas Penzance
 URL:/film/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6344a0456e5f256b1d0f2fd12880434bc2297ce7@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin Penzance
@@ -168,7 +153,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:644196cc0393f1d1d90a3ab1e0821083e0ed6294@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin Penzance
@@ -187,7 +172,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b7c5b766e1f2506047b38b3414a989148695411e@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin Penzance
@@ -205,7 +190,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:284a2dbb712dad0752611fce504641051ab10e90@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin Penzance
@@ -222,7 +207,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5f5afa2ba13475a72e3673302f92ab6534cb434a@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin Penzance
@@ -241,7 +226,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:aa4690b04a6439f43661a68153a1f1ab4757cc62@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin Penzance
@@ -258,7 +243,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8555bc97a38ec5d646a16040e9327cce930edb4f@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin Penzance
@@ -276,7 +261,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b884d5b93f2890f7919e979924f541508562bb80@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin Penzance
@@ -295,7 +280,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c633cdaf5ff36aa75e5e1a7f9cce170328c0312e@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin Penzance
@@ -313,7 +298,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:52e4c623079ed88cdcd1dc95e1f6c9eecb89a574@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin Penzance
@@ -333,7 +318,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:fadd9d7e9c24cb751a11cbb7ba7a58f9f5eaf3a2@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin Penzance
@@ -353,7 +338,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ca28535966e5dd927d961ac77d5b411e9d2ee9cd@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin Penzance
@@ -373,7 +358,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:874b61f922a3fd03bd17cfac6f07577ec9672b50@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:Not Alone @ Merlin Penzance
@@ -391,7 +376,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:c9d4ce2439104462945c7d3814eb615bd60fe5f7@merlin-cinemas
-DTSTAMP:20261130T231236Z
+DTSTAMP:20261202T074322Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin Penzance
