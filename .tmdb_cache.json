@@ -1,43 +1,4 @@
 {
-  "dune-part-three": {
-    "title": "Dune: Part Three",
-    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "genres": [
-      "Science Fiction",
-      "Adventure"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Denis Villeneuve",
-    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé",
-    "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-    "runtime": "150 min",
-    "trailer_url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
-    "imdb_id": "tt31378509",
-    "cached_at": "2026-12-02T07:43:07.370652+00:00"
-  },
-  "avengers-doomsday": {
-    "title": "Avengers: Doomsday",
-    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "genres": [
-      "Science Fiction",
-      "Action",
-      "Adventure"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Joe Russo, Anthony Russo",
-    "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-    "runtime": "151 min",
-    "trailer_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-    "imdb_id": "tt21357150",
-    "cached_at": "2026-12-02T07:43:07.371441+00:00"
-  },
   "jumanji-open-world": {
     "title": "Jumanji: Open World",
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
@@ -56,65 +17,28 @@
     "runtime": "126 min",
     "trailer_url": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
     "imdb_id": "tt26735127",
-    "cached_at": "2026-12-02T07:43:07.372975+00:00"
+    "cached_at": "2026-12-03T12:23:01.554688+00:00"
   },
-  "athimanoharam": {
-    "title": "Athimanoharam",
-    "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+  "hail-mary": {
+    "title": "Hail Mary",
+    "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
     "genres": [
-      "Comedy",
-      "Drama",
-      "Family"
+      "Thriller",
+      "Crime",
+      "Mystery",
+      "Action"
     ],
     "vote_average": null,
-    "vote_count": 0,
-    "director": "Tharun Moorthy",
-    "cast": "Mohanlal, Meera Jasmine, Binu Pappu, Bhama Arun, Pramod Veliyanad, Prarthana Sandeep",
-    "poster_url": "https://image.tmdb.org/t/p/w500/nvgL660aVxPlVUioeQtHOxP1082.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/nvgL660aVxPlVUioeQtHOxP1082.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/hHFmQ1M5tGJRjICZEXAB0KOB7eT.jpg",
-    "runtime": "",
+    "vote_count": 2,
+    "director": "Vishnu Revikumar",
+    "cast": "Kunchacko Boban, Suraj Venjaramoodu, Jagadish, Hakkim Shajahan, Suhasini Maniratnam, Vinay Forrt",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+    "runtime": "153 min",
     "trailer_url": "",
-    "imdb_id": "tt37539458",
-    "cached_at": "2026-12-02T07:43:07.378124+00:00"
-  },
-  "werwulf": {
-    "title": "Werwulf",
-    "overview": "A harrowing tale of devotion, damnation and the devil within.",
-    "genres": [
-      "Horror",
-      "Fantasy"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Robert Eggers",
-    "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe, Bodhi Rae Breathnach, Ralph Ineson, Vidal Arzoni",
-    "poster_url": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-    "runtime": "120 min",
-    "trailer_url": "https://www.youtube.com/watch?v=CL1EFACsWag",
-    "imdb_id": "tt35514120",
-    "cached_at": "2026-12-02T07:43:07.379166+00:00"
-  },
-  "ink": {
-    "title": "Ink",
-    "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
-    "genres": [
-      "Drama",
-      "History"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Danny Boyle",
-    "cast": "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison, Patrick Kennedy, Angus Imrie",
-    "poster_url": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-    "runtime": "116 min",
-    "trailer_url": "https://www.youtube.com/watch?v=-IK_cCkRqfU",
-    "imdb_id": "tt37967547",
-    "cached_at": "2026-12-02T07:43:07.382803+00:00"
+    "imdb_id": "tt44090225",
+    "cached_at": "2026-12-03T12:23:01.558101+00:00"
   },
   "the-angry-birds-movie-3": {
     "title": "The Angry Birds Movie 3",
@@ -135,7 +59,86 @@
     "runtime": "96 min",
     "trailer_url": "https://www.youtube.com/watch?v=FjYzudbOzlY",
     "imdb_id": "tt32557122",
-    "cached_at": "2026-12-02T07:43:07.384463+00:00"
+    "cached_at": "2026-12-03T12:23:01.559622+00:00"
+  },
+  "avengers-doomsday": {
+    "title": "Avengers: Doomsday",
+    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Joe Russo, Anthony Russo",
+    "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+    "runtime": "151 min",
+    "trailer_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "imdb_id": "tt21357150",
+    "cached_at": "2026-12-03T12:23:01.562504+00:00"
+  },
+  "dune-part-three": {
+    "title": "Dune: Part Three",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Denis Villeneuve",
+    "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé",
+    "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+    "runtime": "150 min",
+    "trailer_url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+    "imdb_id": "tt31378509",
+    "cached_at": "2026-12-03T12:23:01.563728+00:00"
+  },
+  "athimanoharam": {
+    "title": "Athimanoharam",
+    "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Tharun Moorthy",
+    "cast": "Mohanlal, Meera Jasmine, Binu Pappu, Bhama Arun, Pramod Veliyanad, Prarthana Sandeep",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nvgL660aVxPlVUioeQtHOxP1082.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/nvgL660aVxPlVUioeQtHOxP1082.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/hHFmQ1M5tGJRjICZEXAB0KOB7eT.jpg",
+    "runtime": "",
+    "trailer_url": "",
+    "imdb_id": "tt37539458",
+    "cached_at": "2026-12-03T12:23:01.581149+00:00"
+  },
+  "avengers-doomsday-3d": {
+    "title": "Avengers: Doomsday",
+    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Joe Russo, Anthony Russo",
+    "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie",
+    "poster_url": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+    "runtime": "151 min",
+    "trailer_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "imdb_id": "tt21357150",
+    "cached_at": "2026-12-03T12:23:01.724943+00:00"
   },
   "the-debut": {
     "title": "The Debut",
@@ -155,7 +158,84 @@
     "runtime": "105 min",
     "trailer_url": "https://www.youtube.com/watch?v=lF9n06SMDPU",
     "imdb_id": "tt34718200",
-    "cached_at": "2026-12-02T07:43:07.946013+00:00"
+    "cached_at": "2026-12-03T12:23:02.121577+00:00"
+  },
+  "werwulf": {
+    "title": "Werwulf",
+    "overview": "A harrowing tale of devotion, damnation and the devil within.",
+    "genres": [
+      "Horror",
+      "Fantasy"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Robert Eggers",
+    "cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe, Bodhi Rae Breathnach, Ralph Ineson, Vidal Arzoni",
+    "poster_url": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "runtime": "121 min",
+    "trailer_url": "https://www.youtube.com/watch?v=CL1EFACsWag",
+    "imdb_id": "tt35514120",
+    "cached_at": "2026-12-03T12:23:02.122784+00:00"
+  },
+  "ink": {
+    "title": "Ink",
+    "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Danny Boyle",
+    "cast": "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison, Patrick Kennedy, Angus Imrie",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+    "runtime": "116 min",
+    "trailer_url": "https://www.youtube.com/watch?v=-IK_cCkRqfU",
+    "imdb_id": "tt37967547",
+    "cached_at": "2026-12-03T12:23:02.123302+00:00"
+  },
+  "the-rescue": {
+    "title": "The Rescue",
+    "overview": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom. With her devoted dog by his side, he sets out to bring her home and will stop at nothing to find her.",
+    "genres": [
+      "Western",
+      "Thriller"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Potsy Ponciroli",
+    "cast": "Brandon Sklenar, Hassie Harrison, Josh Lucas, Tim Blake Nelson, Josh Duhamel, Jeremy Childs",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/jTcIjXXc7ZBYyvaojGYtKOsOl0H.jpg",
+    "runtime": "",
+    "trailer_url": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
+    "imdb_id": "tt35606013",
+    "cached_at": "2026-12-03T12:23:02.127511+00:00"
+  },
+  "tabby-mctat-stick-man": {
+    "title": "Tabby McTat",
+    "overview": "Busker Fred and his cat Tabby McTat entertain and delight passersby with music across London. One day, Fred falls, injures his leg, and is whisked away in an ambulance, leaving Tabby alone on the city's streets.",
+    "genres": [
+      "Family",
+      "Animation",
+      "TV Movie"
+    ],
+    "vote_average": null,
+    "vote_count": 11,
+    "director": "Sarah Scrimgeour, Jac Hamman",
+    "cast": "Jodie Whittaker, Rob Brydon, Ṣọpẹ́ Dìrísù, Susan Wokoma, Joanna Scanlan, Cariad Lloyd",
+    "poster_url": "https://image.tmdb.org/t/p/w500/o8Ob85i772akIhwUlkBWpu5yRUu.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/o8Ob85i772akIhwUlkBWpu5yRUu.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/cZqa5E9vM2cDi5wslhxyHiEYmBL.jpg",
+    "runtime": "25 min",
+    "trailer_url": "https://www.youtube.com/watch?v=77-G2wXK1Fg",
+    "imdb_id": "tt27742699",
+    "cached_at": "2026-12-03T12:23:02.157994+00:00"
   },
   "children-of-blood-and-bone": {
     "title": "Children of Blood and Bone",
@@ -174,47 +254,28 @@
     "runtime": "146 min",
     "trailer_url": "https://www.youtube.com/watch?v=a20LtkPALYM",
     "imdb_id": "tt6779038",
-    "cached_at": "2026-12-02T07:43:08.367104+00:00"
+    "cached_at": "2026-12-03T12:23:02.548983+00:00"
   },
-  "the-comeback-king": {
-    "title": "The Comeback King",
-    "overview": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
+  "ice-age-boiling-point": {
+    "title": "Ice Age: Boiling Point",
+    "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
     "genres": [
-      "Comedy",
-      "Western",
-      "Romance"
+      "Adventure",
+      "Animation",
+      "Family",
+      "Comedy"
     ],
     "vote_average": null,
     "vote_count": 0,
-    "director": "Judd Apatow",
-    "cast": "Glen Powell, Cristin Milioti, Madelyn Cline, Stavros Halkias, Jin Hao Li, Leanne Morgan",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/oAnoPXMcyfiDkWwbVyyhO5KLo1e.jpg",
-    "runtime": "",
-    "trailer_url": "https://www.youtube.com/watch?v=dlpxXcC8nPk",
-    "imdb_id": "tt36593129",
-    "cached_at": "2026-12-02T07:43:08.462338+00:00"
-  },
-  "remain": {
-    "title": "Remain",
-    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
-    "genres": [
-      "Romance",
-      "Mystery",
-      "Horror"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "M. Night Shyamalan",
-    "cast": "Jake Gyllenhaal, Phoebe Dynevor, Ashley Walters, Julie Hagerty, Jay O. Sanders, Tracy Ifeachor",
-    "poster_url": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
-    "runtime": "",
-    "trailer_url": "https://www.youtube.com/watch?v=Fso81Ypg9T4",
-    "imdb_id": "tt35621542",
-    "cached_at": "2026-12-02T07:43:08.470710+00:00"
+    "director": "John Donkin",
+    "cast": "Ray Romano, John Leguizamo, Denis Leary, Simon Pegg, Queen Latifah, Ashley Park",
+    "poster_url": "https://image.tmdb.org/t/p/w500/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+    "runtime": "103 min",
+    "trailer_url": "https://www.youtube.com/watch?v=uYtay82EPfk",
+    "imdb_id": "tt34512981",
+    "cached_at": "2026-12-03T12:23:02.688760+00:00"
   },
   "narnia-the-magician-s-nephew": {
     "title": "Narnia: The Magician's Nephew",
@@ -234,44 +295,46 @@
     "runtime": "",
     "trailer_url": "https://www.youtube.com/watch?v=gDJ-ini7fF0",
     "imdb_id": "tt9077514",
-    "cached_at": "2026-12-02T07:43:08.523500+00:00"
+    "cached_at": "2026-12-03T12:23:02.690159+00:00"
   },
-  "the-rescue": {
-    "title": "The Rescue",
-    "overview": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom. With her devoted dog by his side, he sets out to bring her home and will stop at nothing to find her.",
+  "tender-loving-care": {
+    "title": "Tender Loving Care",
+    "overview": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
     "genres": [
-      "Western",
-      "Thriller"
+      "Drama",
+      "Comedy"
     ],
     "vote_average": null,
     "vote_count": 0,
-    "director": "Potsy Ponciroli",
-    "cast": "Brandon Sklenar, Hassie Harrison, Josh Lucas, Tim Blake Nelson, Josh Duhamel, Jeremy Childs",
-    "poster_url": "https://image.tmdb.org/t/p/w500/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/jTcIjXXc7ZBYyvaojGYtKOsOl0H.jpg",
-    "runtime": "",
-    "trailer_url": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
-    "imdb_id": "tt35606013",
-    "cached_at": "2026-12-02T07:43:08.636119+00:00"
+    "director": "Mike Leigh",
+    "cast": "Marion Bailey, Paul Jesson, Kate O'Flynn, Alice Bailey Johnson, Tilly Vosburgh, Alan Williams",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+    "runtime": "108 min",
+    "trailer_url": "https://www.youtube.com/watch?v=t-yPlxz2i3Y",
+    "imdb_id": "tt35638092",
+    "cached_at": "2026-12-03T12:23:02.690737+00:00"
   },
-  "elsinore": {
-    "title": "Elsinore",
-    "overview": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
+  "remain": {
+    "title": "Remain",
+    "overview": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
     "genres": [
-      "Drama"
+      "Romance",
+      "Mystery",
+      "Horror"
     ],
     "vote_average": null,
-    "vote_count": 3,
-    "director": "Simon Stone",
-    "cast": "Andrew Scott, Olivia Colman, Billie Piper, Johnny Flynn, Luke Thompson, David Dawson",
-    "poster_url": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
-    "runtime": "111 min",
-    "trailer_url": "https://www.youtube.com/watch?v=TpNEh5vvAns",
-    "imdb_id": "tt37363222",
-    "cached_at": "2026-12-02T07:43:08.902238+00:00"
+    "vote_count": 0,
+    "director": "M. Night Shyamalan",
+    "cast": "Jake Gyllenhaal, Phoebe Dynevor, Ashley Walters, Julie Hagerty, Jay O. Sanders, Tracy Ifeachor",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+    "runtime": "",
+    "trailer_url": "https://www.youtube.com/watch?v=Fso81Ypg9T4",
+    "imdb_id": "tt35621542",
+    "cached_at": "2026-12-03T12:23:02.691578+00:00"
   },
   "cocomelon-the-movie": {
     "title": "CoComelon: The Movie",
@@ -293,28 +356,64 @@
     "runtime": "",
     "trailer_url": "https://www.youtube.com/watch?v=JciwN7x6mB8",
     "imdb_id": "tt31339071",
-    "cached_at": "2026-12-02T07:43:08.986811+00:00"
+    "cached_at": "2026-12-03T12:23:02.729779+00:00"
   },
-  "ice-age-boiling-point": {
-    "title": "Ice Age: Boiling Point",
-    "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+  "elsinore": {
+    "title": "Elsinore",
+    "overview": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
     "genres": [
-      "Adventure",
-      "Animation",
-      "Family",
+      "Drama"
+    ],
+    "vote_average": null,
+    "vote_count": 5,
+    "director": "Simon Stone",
+    "cast": "Andrew Scott, Olivia Colman, Billie Piper, Johnny Flynn, Luke Thompson, David Dawson",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
+    "runtime": "111 min",
+    "trailer_url": "https://www.youtube.com/watch?v=TpNEh5vvAns",
+    "imdb_id": "tt37363222",
+    "cached_at": "2026-12-03T12:23:02.822367+00:00"
+  },
+  "k-pop-the-debut": {
+    "title": "K-POP: The Debut",
+    "overview": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
+    "genres": [
+      "Music",
       "Comedy"
     ],
     "vote_average": null,
     "vote_count": 0,
-    "director": "John Donkin",
-    "cast": "Ray Romano, John Leguizamo, Denis Leary, Simon Pegg, Queen Latifah, Ashley Park",
-    "poster_url": "https://image.tmdb.org/t/p/w500/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
-    "runtime": "103 min",
-    "trailer_url": "https://www.youtube.com/watch?v=uYtay82EPfk",
-    "imdb_id": "tt34512981",
-    "cached_at": "2026-12-02T07:43:09.025191+00:00"
+    "director": "Benson Lee",
+    "cast": "Ji-young Yoo, Eric Nam, Tony Revolori, Yoo Ji-tae, Kang So-ra, Renata Vaca",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/iQPUeSjD4BiZH7kVxuOApfDrUDM.jpg",
+    "runtime": "",
+    "trailer_url": "https://www.youtube.com/watch?v=_eco9F8FXK0",
+    "imdb_id": "tt8992304",
+    "cached_at": "2026-12-03T12:23:03.117841+00:00"
+  },
+  "the-comeback-king": {
+    "title": "The Comeback King",
+    "overview": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
+    "genres": [
+      "Comedy",
+      "Western",
+      "Romance"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Judd Apatow",
+    "cast": "Glen Powell, Cristin Milioti, Madelyn Cline, Stavros Halkias, Jin Hao Li, Leanne Morgan",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/oAnoPXMcyfiDkWwbVyyhO5KLo1e.jpg",
+    "runtime": "",
+    "trailer_url": "https://www.youtube.com/watch?v=dlpxXcC8nPk",
+    "imdb_id": "tt36593129",
+    "cached_at": "2026-12-03T12:23:03.165423+00:00"
   },
   "gatto": {
     "title": "Gatto",
@@ -335,7 +434,27 @@
     "runtime": "",
     "trailer_url": "https://www.youtube.com/watch?v=fq7Q-dtIZeM",
     "imdb_id": "tt26443610",
-    "cached_at": "2026-12-02T07:43:09.034134+00:00"
+    "cached_at": "2026-12-03T12:23:03.243350+00:00"
+  },
+  "star-wars-starfighter": {
+    "title": "Star Wars: Starfighter",
+    "overview": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
+    "genres": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Shawn Levy",
+    "cast": "Ryan Gosling, Flynn Gray, Mia Goth, Matt Smith, Aaron Pierre, Jamael Westman",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
+    "runtime": "",
+    "trailer_url": "https://www.youtube.com/watch?v=-2--8j4JRcI",
+    "imdb_id": "tt28069611",
+    "cached_at": "2026-12-03T12:23:03.254463+00:00"
   },
   "the-exorcist-martyrs": {
     "title": "The Exorcist: Martyrs",
@@ -353,29 +472,7 @@
     "runtime": "",
     "trailer_url": "https://www.youtube.com/watch?v=iIEYfH-jg1Y",
     "imdb_id": "tt32492552",
-    "cached_at": "2026-12-02T07:43:09.047485+00:00"
-  },
-  "not-alone": {
-    "title": "Not Alone",
-    "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
-    "genres": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Romance",
-      "Science Fiction"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
-    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon, Diane Morgan, Jamie Demetriou, Brett Goldstein",
-    "poster_url": "https://image.tmdb.org/t/p/w500/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
-    "runtime": "",
-    "trailer_url": "https://www.youtube.com/watch?v=wtUdmUTNbO4",
-    "imdb_id": "tt43609247",
-    "cached_at": "2026-12-02T07:43:09.105094+00:00"
+    "cached_at": "2026-12-03T12:23:03.271814+00:00"
   },
   "shrek-5": {
     "title": "Shrek 5",
@@ -397,103 +494,29 @@
     "runtime": "",
     "trailer_url": "https://www.youtube.com/watch?v=Swiz1XyfhcI",
     "imdb_id": "tt6113186",
-    "cached_at": "2026-12-02T07:43:09.218060+00:00"
+    "cached_at": "2026-12-03T12:23:03.591373+00:00"
   },
-  "tabby-mctat-stick-man": {
-    "title": "Tabby McTat",
-    "overview": "Busker Fred and his cat Tabby McTat entertain and delight passersby with music across London. One day, Fred falls, injures his leg, and is whisked away in an ambulance, leaving Tabby alone on the city's streets.",
+  "not-alone": {
+    "title": "Not Alone",
+    "overview": "While preparing for a revolutionary space launch, an introverted rocket mechanic and a brilliant astro-botanist spark an unexpected romance—only for three runaway aliens to crash-land in his home, looking for a ride back to the stars.",
     "genres": [
-      "Family",
       "Animation",
-      "TV Movie"
-    ],
-    "vote_average": null,
-    "vote_count": 11,
-    "director": "Sarah Scrimgeour, Jac Hamman",
-    "cast": "Jodie Whittaker, Rob Brydon, Ṣọpẹ́ Dìrísù, Susan Wokoma, Joanna Scanlan, Cariad Lloyd",
-    "poster_url": "https://image.tmdb.org/t/p/w500/o8Ob85i772akIhwUlkBWpu5yRUu.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/o8Ob85i772akIhwUlkBWpu5yRUu.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/cZqa5E9vM2cDi5wslhxyHiEYmBL.jpg",
-    "runtime": "25 min",
-    "trailer_url": "https://www.youtube.com/watch?v=77-G2wXK1Fg",
-    "imdb_id": "tt27742699",
-    "cached_at": "2026-12-02T07:43:09.381698+00:00"
-  },
-  "focker-in-law": {
-    "title": "Focker In-Law",
-    "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-    "genres": [
       "Comedy",
-      "Romance"
+      "Family",
+      "Romance",
+      "Science Fiction"
     ],
-    "vote_average": 7.239,
-    "vote_count": 71,
-    "director": "John Hamburg",
-    "cast": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Teri Polo, Beanie Feldstein",
-    "poster_url": "https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-    "runtime": "105 min",
-    "trailer_url": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
-    "imdb_id": "tt34966140",
-    "cached_at": "2026-12-02T07:43:09.949277+00:00"
-  },
-  "ebenezer": {
-    "title": "Ebenezer",
-    "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-    "genres": [
-      "Fantasy",
-      "Comedy"
-    ],
-    "vote_average": 7.514,
-    "vote_count": 244,
-    "director": "Ti West",
-    "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough, Sam Claflin",
-    "poster_url": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "runtime": "115 min",
-    "trailer_url": "https://www.youtube.com/watch?v=D-n-lqKVr78",
-    "imdb_id": "tt38773219",
-    "cached_at": "2026-12-02T07:43:09.949849+00:00"
-  },
-  "andre-rieu-s-2026-christmas-concert-let-it-snow": {
-    "title": "Andre Rieu's 2026 Christmas Concert Let It Snow",
-    "overview": "Andre Rieu's annual concert celebrating the magic of Christmas.",
-    "genres": [],
     "vote_average": null,
     "vote_count": 0,
-    "director": "",
-    "cast": "André Rieu",
-    "poster_url": "https://image.tmdb.org/t/p/w500/6jVby5VFD1fKSwe0Q1q7X4G3fbN.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/6jVby5VFD1fKSwe0Q1q7X4G3fbN.jpg",
-    "backdrop_url": "",
-    "runtime": "165 min",
-    "trailer_url": "",
-    "imdb_id": "tt43693579",
-    "cached_at": "2026-12-02T07:43:09.951621+00:00"
-  },
-  "the-cat-in-the-hat": {
-    "title": "The Cat in the Hat",
-    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-    "genres": [
-      "Animation",
-      "Fantasy",
-      "Adventure",
-      "Family",
-      "Comedy"
-    ],
-    "vote_average": 7.368,
-    "vote_count": 38,
-    "director": "Erica Rivinoja, Alessandro Carloni",
-    "cast": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry, Quinta Brunson, Bowen Yang",
-    "poster_url": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-    "runtime": "108 min",
-    "trailer_url": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
-    "imdb_id": "tt2321555",
-    "cached_at": "2026-12-02T07:43:09.955869+00:00"
+    "director": "Eric Guillon, Claire Dodgson, Jonathan del Val",
+    "cast": "Timothée Chalamet, Selena Gomez, Rob Brydon, Diane Morgan, Jamie Demetriou, Brett Goldstein",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/9HqA8Hxwd7KNs6ttYqRbXtYHLpv.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
+    "runtime": "",
+    "trailer_url": "https://www.youtube.com/watch?v=wtUdmUTNbO4",
+    "imdb_id": "tt43609247",
+    "cached_at": "2026-12-03T12:23:03.764983+00:00"
   },
   "hexed": {
     "title": "Hexed",
@@ -505,8 +528,8 @@
       "Family",
       "Comedy"
     ],
-    "vote_average": 6.4,
-    "vote_count": 75,
+    "vote_average": 6.518,
+    "vote_count": 82,
     "director": "Jason Hand, Fawn Veerasunthorn",
     "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Henry Winkler, Dan Stevens",
     "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
@@ -515,7 +538,48 @@
     "runtime": "103 min",
     "trailer_url": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
     "imdb_id": "tt38077943",
-    "cached_at": "2026-12-02T07:43:09.956961+00:00"
+    "cached_at": "2026-12-03T12:23:04.322297+00:00"
+  },
+  "focker-in-law": {
+    "title": "Focker In-Law",
+    "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "vote_average": 7.222,
+    "vote_count": 81,
+    "director": "John Hamburg",
+    "cast": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Teri Polo, Beanie Feldstein",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+    "runtime": "105 min",
+    "trailer_url": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
+    "imdb_id": "tt34966140",
+    "cached_at": "2026-12-03T12:23:04.329665+00:00"
+  },
+  "the-cat-in-the-hat": {
+    "title": "The Cat in the Hat",
+    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure",
+      "Family",
+      "Comedy"
+    ],
+    "vote_average": 7.4,
+    "vote_count": 38,
+    "director": "Erica Rivinoja, Alessandro Carloni",
+    "cast": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry, Quinta Brunson, Bowen Yang",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+    "runtime": "108 min",
+    "trailer_url": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
+    "imdb_id": "tt2321555",
+    "cached_at": "2026-12-03T12:23:04.342959+00:00"
   },
   "the-motive-and-the-cue": {
     "title": "National Theatre Live: The Motive and the Cue",
@@ -534,27 +598,42 @@
     "runtime": "165 min",
     "trailer_url": "https://www.youtube.com/watch?v=7OhicKyhS_k",
     "imdb_id": "tt23781890",
-    "cached_at": "2026-12-02T07:43:09.964522+00:00"
+    "cached_at": "2026-12-03T12:23:04.346594+00:00"
   },
-  "the-hunger-games-sunrise-on-the-reaping": {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+  "andre-rieu-s-2026-christmas-concert-let-it-snow": {
+    "title": "Andre Rieu's 2026 Christmas Concert Let It Snow",
+    "overview": "Andre Rieu's annual concert celebrating the magic of Christmas.",
+    "genres": [],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "",
+    "cast": "André Rieu",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6jVby5VFD1fKSwe0Q1q7X4G3fbN.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/6jVby5VFD1fKSwe0Q1q7X4G3fbN.jpg",
+    "backdrop_url": "",
+    "runtime": "165 min",
+    "trailer_url": "",
+    "imdb_id": "tt43693579",
+    "cached_at": "2026-12-03T12:23:04.374202+00:00"
+  },
+  "ebenezer": {
+    "title": "Ebenezer",
+    "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
     "genres": [
-      "Science Fiction",
-      "Action",
-      "Adventure"
+      "Fantasy",
+      "Comedy"
     ],
-    "vote_average": 7.7,
-    "vote_count": 518,
-    "director": "Francis Lawrence",
-    "cast": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close, Whitney Peak",
-    "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
-    "runtime": "159 min",
-    "trailer_url": "https://www.youtube.com/watch?v=Dr060OLTodE",
-    "imdb_id": "tt32558705",
-    "cached_at": "2026-12-02T07:43:09.974186+00:00"
+    "vote_average": 7.506,
+    "vote_count": 246,
+    "director": "Ti West",
+    "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough, Sam Claflin",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+    "runtime": "115 min",
+    "trailer_url": "https://www.youtube.com/watch?v=D-n-lqKVr78",
+    "imdb_id": "tt38773219",
+    "cached_at": "2026-12-03T12:23:04.380167+00:00"
   },
   "hay-fever": {
     "title": "Hay Fever",
@@ -573,7 +652,27 @@
     "runtime": "80 min",
     "trailer_url": "",
     "imdb_id": "tt0102084",
-    "cached_at": "2026-12-02T07:43:09.974772+00:00"
+    "cached_at": "2026-12-03T12:23:04.383106+00:00"
+  },
+  "the-hunger-games-sunrise-on-the-reaping": {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "vote_average": 7.6,
+    "vote_count": 539,
+    "director": "Francis Lawrence",
+    "cast": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close, Whitney Peak",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+    "runtime": "159 min",
+    "trailer_url": "https://www.youtube.com/watch?v=Dr060OLTodE",
+    "imdb_id": "tt32558705",
+    "cached_at": "2026-12-03T12:23:04.395607+00:00"
   },
   "you-can-see-everything": {
     "title": "You Can See Everything",
@@ -581,8 +680,8 @@
     "genres": [
       "Documentary"
     ],
-    "vote_average": 8.421,
-    "vote_count": 335,
+    "vote_average": 8.423,
+    "vote_count": 356,
     "director": "Nathan Fielder, Lance Oppenheim",
     "cast": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried, Christopher Abbott, Lance Oppenheim",
     "poster_url": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
@@ -591,18 +690,18 @@
     "runtime": "175 min",
     "trailer_url": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
     "imdb_id": "tt45368240",
-    "cached_at": "2026-12-02T07:43:10.524789+00:00"
+    "cached_at": "2026-12-03T12:23:04.898823+00:00"
   },
   "wicker": {
     "title": "Wicker",
-    "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+    "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
     "genres": [
       "Romance",
       "Fantasy",
       "Comedy"
     ],
-    "vote_average": 7.529,
-    "vote_count": 105,
+    "vote_average": 7.6,
+    "vote_count": 106,
     "director": "Eleanor Wilson, Alex Huston Fischer",
     "cast": "Olivia Colman, Alexander Skarsgård, Peter Dinklage, Elizabeth Debicki, Marli Siu, Nabhaan Rizwan",
     "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
@@ -611,7 +710,26 @@
     "runtime": "105 min",
     "trailer_url": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
     "imdb_id": "tt29611136",
-    "cached_at": "2026-12-02T07:43:10.528131+00:00"
+    "cached_at": "2026-12-03T12:23:04.914483+00:00"
+  },
+  "behemoth": {
+    "title": "Behemoth!",
+    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+    "genres": [
+      "Music",
+      "Drama"
+    ],
+    "vote_average": null,
+    "vote_count": 8,
+    "director": "Tony Gilroy",
+    "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Hank Azaria, Alexa Swinton",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+    "runtime": "127 min",
+    "trailer_url": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
+    "imdb_id": "tt36415529",
+    "cached_at": "2026-12-03T12:23:04.948953+00:00"
   },
   "elf": {
     "title": "Elf",
@@ -631,26 +749,46 @@
     "runtime": "97 min",
     "trailer_url": "https://www.youtube.com/watch?v=14o38xfHlXc",
     "imdb_id": "tt0319343",
-    "cached_at": "2026-12-02T07:43:10.533977+00:00"
+    "cached_at": "2026-12-03T12:23:05.266042+00:00"
   },
-  "home-alone": {
-    "title": "Home Alone",
-    "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+  "primetime": {
+    "title": "Primetime",
+    "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
     "genres": [
-      "Comedy",
-      "Family"
+      "Thriller",
+      "Drama",
+      "Crime"
     ],
-    "vote_average": 7.5,
-    "vote_count": 13171,
-    "director": "Chris Columbus",
-    "cast": "Macaulay Culkin, Joe Pesci, Daniel Stern, John Heard, Roberts Blossom, Catherine O'Hara",
-    "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "runtime": "103 min",
-    "trailer_url": "https://www.youtube.com/watch?v=sptc2IcHnc4",
-    "imdb_id": "tt0099785",
-    "cached_at": "2026-12-02T07:43:10.541479+00:00"
+    "vote_average": 6.669,
+    "vote_count": 537,
+    "director": "Lance Oppenheim",
+    "cast": "Robert Pattinson, Merritt Wever, Skyler Gisondo, Matthew Maher, Phoebe Bridgers, Victor Brunette",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+    "runtime": "110 min",
+    "trailer_url": "https://www.youtube.com/watch?v=C0NZa01qTRU",
+    "imdb_id": "tt34206385",
+    "cached_at": "2026-12-03T12:23:05.429370+00:00"
+  },
+  "violent-night-2": {
+    "title": "Violent Night 2",
+    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "vote_average": null,
+    "vote_count": 10,
+    "director": "Tommy Wirkola",
+    "cast": "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris, Joe Pantoliano, Maxwell Jacob Friedman",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+    "runtime": "110 min",
+    "trailer_url": "https://www.youtube.com/watch?v=FmM2giDwLAE",
+    "imdb_id": "tt32432428",
+    "cached_at": "2026-12-03T12:23:05.466731+00:00"
   },
   "whispers-in-the-woods": {
     "title": "Whispers in the Woods",
@@ -668,209 +806,7 @@
     "runtime": "99 min",
     "trailer_url": "https://www.youtube.com/watch?v=jNgDillNElk",
     "imdb_id": "tt32368068",
-    "cached_at": "2026-12-02T07:43:10.542169+00:00"
-  },
-  "the-royal-opera-cos-fan-tutte": {
-    "title": "Royal Ballet & Opera 2026/27: Così fan tutte",
-    "overview": "",
-    "genres": [],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "",
-    "cast": "",
-    "poster_url": "https://image.tmdb.org/t/p/w500/jll3LbWdct2yykgP9bxjb0vZ44w.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/jll3LbWdct2yykgP9bxjb0vZ44w.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/szgVDijsvujk9Bz2P8JJ99EqXXL.jpg",
-    "runtime": "",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:10.563071+00:00"
-  },
-  "the-royal-opera-g-tterd-mmerung": {
-    "title": "Royal Ballet & Opera 2026/27: Götterdämmerung",
-    "overview": "",
-    "genres": [],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "",
-    "cast": "",
-    "poster_url": "https://image.tmdb.org/t/p/w500/eXARNiz2CtVPnPFQEv1hD42r4Hh.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/eXARNiz2CtVPnPFQEv1hD42r4Hh.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/afsCb69k3k66W3jt4tZc3gSYPJQ.jpg",
-    "runtime": "",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:10.567083+00:00"
-  },
-  "violent-night-2": {
-    "title": "Violent Night 2",
-    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-    "genres": [
-      "Action",
-      "Comedy"
-    ],
-    "vote_average": null,
-    "vote_count": 4,
-    "director": "Tommy Wirkola",
-    "cast": "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris, Joe Pantoliano, Maxwell Jacob Friedman",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-    "runtime": "110 min",
-    "trailer_url": "https://www.youtube.com/watch?v=FmM2giDwLAE",
-    "imdb_id": "tt32432428",
-    "cached_at": "2026-12-02T07:43:10.589518+00:00"
-  },
-  "the-royal-ballet-swan-lake": {
-    "title": "The Royal Ballet: Swan Lake",
-    "overview": "Prince Siegfried chances upon a flock of swans while out hunting. When one of the swans turns into a beautiful woman, Odette, he is enraptured. But she is under a spell that holds her captive, allowing her to regain her human form only at night.",
-    "genres": [
-      "Music",
-      "Drama",
-      "Romance",
-      "Fantasy"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Peter Jones",
-    "cast": "Yasmine Naghdi, Matthew Ball, Thomas Whitehead, Christina Arestis, Magnus Johnston, Orchestra of the Royal Opera House",
-    "poster_url": "https://image.tmdb.org/t/p/w500/u3eusx02EllnSrkNB9UCI133IOP.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/u3eusx02EllnSrkNB9UCI133IOP.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/iSnROgPaX6mdMpE1OVBxZfCXmZq.jpg",
-    "runtime": "135 min",
-    "trailer_url": "https://www.youtube.com/watch?v=ITU241Ypino",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:11.107989+00:00"
-  },
-  "ghosts-the-possession-of-button-house": {
-    "title": "Ghosts: The Possession of Button House",
-    "overview": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
-    "genres": [
-      "Fantasy",
-      "Comedy"
-    ],
-    "vote_average": 7.264,
-    "vote_count": 36,
-    "director": "Simon Hynd",
-    "cast": "Simon Farnaby, Jim Howick, Martha Howe-Douglas, Lolly Adefope, Ben Willbond, Mathew Baynton",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
-    "runtime": "93 min",
-    "trailer_url": "https://www.youtube.com/watch?v=iLKGXt5JHKk",
-    "imdb_id": "tt40311603",
-    "cached_at": "2026-12-02T07:43:11.115534+00:00"
-  },
-  "the-royal-opera-tosca": {
-    "title": "Royal Ballet & Opera 2025/26: Tosca",
-    "overview": "In war-torn Rome, Floria Tosca and Mario Cavaradossi live for each other and for their art. But when Cavaradossi helps an escaped prisoner, the lovers make a deadly enemy in the form of Baron Scarpia, Chief of Police. At the mercy of Scarpia’s twisted desires, Tosca is forced to make a horrific bargain: sleeping with the man she hates in order to save the man she loves. Can she find a way out?",
-    "genres": [
-      "Music"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Oliver Mears",
-    "cast": "Anna Netrebko, Freddie De Tommaso, Gerald Finley, Carlo Bosi, Ossian Huskinson, Alessandro Corbelli",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2oGW2AfBeG9AArHLplp0Y7cTwj1.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/2oGW2AfBeG9AArHLplp0Y7cTwj1.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/9vUBa0FSjFQ43vw3jon30MeZwzz.jpg",
-    "runtime": "210 min",
-    "trailer_url": "https://www.youtube.com/watch?v=9B8DfHdFhvM",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:11.117092+00:00"
-  },
-  "the-royal-ballet-alice-s-adventures-in-wonderland": {
-    "title": "The Royal Ballet: Alice's Adventures in Wonderland",
-    "overview": "A full-length ballet created by choreographer Christopher Wheeldon for the Royal Ballet at the Royal Opera House, Covent Garden. The ballet is based on Lewis Carroll's famous story of Alice, an ordinary girl who one summer afternoon falls down a rabbit hole and finds herself on an extraordinary adventure.  The music is by Joby Talbot, with designs by the internationally acclaimed Bob Crowley. Alice is danced by the Royal Ballet's Lauren Cuthbertson, and actor Simon Russell-Beale plays the cameo role of the Duchess.",
-    "genres": [
-      "Fantasy",
-      "Family"
-    ],
-    "vote_average": null,
-    "vote_count": 6,
-    "director": "Jonathan Haswell",
-    "cast": "Lauren Cuthbertson, Sergei Polunin, Edward Watson, Zenaida Yanowsky, Christopher Saunders, Steven McRae",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cpRIZ3wEIQgkj0zkql7Dk34oA1R.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/cpRIZ3wEIQgkj0zkql7Dk34oA1R.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/lOaKJI3OGQV0IVSlnBmviPMqswt.jpg",
-    "runtime": "127 min",
-    "trailer_url": "https://www.youtube.com/watch?v=XfmbKGQRIdU",
-    "imdb_id": "tt1909728",
-    "cached_at": "2026-12-02T07:43:11.119967+00:00"
-  },
-  "the-royal-ballet-romeo-juliet": {
-    "title": "The Royal Ballet: Romeo & Juliet",
-    "overview": "Given its premiere by The Royal Ballet in 1965 with Rudolf Nureyev and Margot Fonteyn dancing the title roles, Kenneth MacMillan's first full-evening ballet has become a signature work for the Company, enjoying great popularity around the world. From the outset, the production teems with life and colour as the townspeople, market traders and servants of the rival Montagues and Capulets go about their daily business in vibrant crowd scenes. But Romeo and Juliet take centre stage for those great pas de deux: the meeting in the ballroom, the balcony scene, the morning after the wedding and the final devastating tomb scene. Although The Royal Ballet has performed Romeo and Juliet over 400 times, each performance and pairing is subtly different and Lauren Cuthbertson and Federico Bonelli are utterly captivating in the title roles.",
-    "genres": [],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Ross MacGibbon",
-    "cast": "Lauren Cuthbertson, Federico Bonelli, Alexander Campbell, Bennet Gartside, Dawid Trzensimiech, Valeri Hristov",
-    "poster_url": "https://image.tmdb.org/t/p/w500/zlJ3ugZJlF3lpb0FMSMyM8GJkrz.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/zlJ3ugZJlF3lpb0FMSMyM8GJkrz.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/k1vbIjpHUJgvQEZWa6ybRE4jBNB.jpg",
-    "runtime": "168 min",
-    "trailer_url": "https://www.youtube.com/watch?v=dJwA2idPqnY",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:11.125554+00:00"
-  },
-  "ramayana-rise-of-a-legend": {
-    "title": "Ramayana: Rise of a Legend",
-    "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "vote_average": 7.4,
-    "vote_count": 79,
-    "director": "Nitesh Tiwari",
-    "cast": "Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Arun Govil, Shobana",
-    "poster_url": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-    "runtime": "193 min",
-    "trailer_url": "https://www.youtube.com/watch?v=AYkPRN874m8",
-    "imdb_id": "tt27988879",
-    "cached_at": "2026-12-02T07:43:11.136696+00:00"
-  },
-  "primetime": {
-    "title": "Primetime",
-    "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-    "genres": [
-      "Thriller",
-      "Drama",
-      "Crime"
-    ],
-    "vote_average": 6.685,
-    "vote_count": 528,
-    "director": "Lance Oppenheim",
-    "cast": "Robert Pattinson, Merritt Wever, Skyler Gisondo, Matthew Maher, Phoebe Bridgers, Victor Brunette",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
-    "runtime": "110 min",
-    "trailer_url": "https://www.youtube.com/watch?v=C0NZa01qTRU",
-    "imdb_id": "tt34206385",
-    "cached_at": "2026-12-02T07:43:11.587865+00:00"
-  },
-  "exhibition-on-screen-monet": {
-    "title": "Exhibition on Screen: Monet",
-    "overview": "To coincide with a major exhibition at Tate Britain, Exhibition on Screen brings a brand-new film dedicated to the father of Impressionism, Claude Monet. The documentary explores his passion, rebellion, and his revolutionary mastery of light and color.",
-    "genres": [
-      "Documentary"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Phil Grabsky",
-    "cast": "",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
-    "backdrop_url": "",
-    "runtime": "90 min",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:11.680806+00:00"
+    "cached_at": "2026-12-03T12:23:05.481602+00:00"
   },
   "this-symphony-may-contain-hope": {
     "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
@@ -888,118 +824,46 @@
     "runtime": "135 min",
     "trailer_url": "https://www.youtube.com/watch?v=6zxGjST6JyI",
     "imdb_id": "tt51436666",
-    "cached_at": "2026-12-02T07:43:11.692784+00:00"
+    "cached_at": "2026-12-03T12:23:05.514886+00:00"
   },
-  "spider-man-brand-new-brand-new-day": {
-    "title": "Spider-Man: Brand New Day",
-    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+  "ramayana-rise-of-a-legend": {
+    "title": "Ramayana: Rise of a Legend",
+    "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
     "genres": [
-      "Science Fiction",
       "Action",
-      "Adventure"
-    ],
-    "vote_average": 8.447,
-    "vote_count": 7267,
-    "director": "Destin Daniel Cretton",
-    "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon, Jon Bernthal",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "runtime": "145 min",
-    "trailer_url": "https://www.youtube.com/watch?v=P3uI5sLosKU",
-    "imdb_id": "tt22084616",
-    "cached_at": "2026-12-02T07:43:11.710382+00:00"
-  },
-  "prima-facie": {
-    "title": "Prima Facie",
-    "overview": "Tessa is a brilliant British defence barrister dominating London’s ruthless courtrooms. Fierce, witty, and self-made, she defends men accused of sexual assault — until she is assaulted herself by a colleague from a powerful legal dynasty.  Suddenly, the system she trusted turns against her. As she faces the same tactics she once used in court, Tessa’s faith in justice unravels. Once in control, now exposed and disbelieved, she must fight to reclaim her voice and sense of self.",
-    "genres": [
+      "Adventure",
       "Drama"
     ],
-    "vote_average": null,
-    "vote_count": 2,
-    "director": "Susanna White",
-    "cast": "Cynthia Erivo, Daniel Ings, Elizabeth Dulau, Noma Dumezweni, Toheeb Jimoh, Harry Treadaway",
-    "poster_url": "https://image.tmdb.org/t/p/w500/elHXJ7WI12COrptmrwGWkgMaCmL.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/elHXJ7WI12COrptmrwGWkgMaCmL.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/6sVeW01ISakmuIFVCSZyVmLiVjH.jpg",
-    "runtime": "109 min",
-    "trailer_url": "https://www.youtube.com/watch?v=tnhynwj29Ew",
-    "imdb_id": "tt27759858",
-    "cached_at": "2026-12-02T07:43:12.213827+00:00"
+    "vote_average": 7.438,
+    "vote_count": 81,
+    "director": "Nitesh Tiwari",
+    "cast": "Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Arun Govil, Shobana",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+    "runtime": "193 min",
+    "trailer_url": "https://www.youtube.com/watch?v=AYkPRN874m8",
+    "imdb_id": "tt27988879",
+    "cached_at": "2026-12-03T12:23:05.521336+00:00"
   },
-  "behemoth": {
-    "title": "Behemoth!",
-    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+  "home-alone": {
+    "title": "Home Alone",
+    "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
     "genres": [
-      "Music",
-      "Drama"
+      "Comedy",
+      "Family"
     ],
-    "vote_average": null,
-    "vote_count": 2,
-    "director": "Tony Gilroy",
-    "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Hank Azaria, Alexa Swinton",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-    "runtime": "127 min",
-    "trailer_url": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
-    "imdb_id": "tt36415529",
-    "cached_at": "2026-12-02T07:43:12.554701+00:00"
-  },
-  "derek-vs-derek": {
-    "title": "Derek vs Derek",
-    "overview": "The idyllic English countryside. An intensive dairy farmer called Derek. One day his neighbour, also called Derek, forsakes farming tradition and starts to turn his land over to wild nature. How does the community react when one of it’s own turns his back on their way of life?",
-    "genres": [
-      "Documentary"
-    ],
-    "vote_average": null,
-    "vote_count": 1,
-    "director": "James Dawson",
-    "cast": "Derek Banbury, Derek Gow",
-    "poster_url": "https://image.tmdb.org/t/p/w500/xAMl5jYNuY482LZxgejyUVXjBM0.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/xAMl5jYNuY482LZxgejyUVXjBM0.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/vH5yyw3jJaGua1DrnuwK9UBJZPP.jpg",
-    "runtime": "87 min",
-    "trailer_url": "",
-    "imdb_id": "tt40150384",
-    "cached_at": "2026-12-02T07:43:12.799900+00:00"
-  },
-  "exhibition-on-screen-renoir-love": {
-    "title": "Exhibition on Screen: Monet",
-    "overview": "To coincide with a major exhibition at Tate Britain, Exhibition on Screen brings a brand-new film dedicated to the father of Impressionism, Claude Monet. The documentary explores his passion, rebellion, and his revolutionary mastery of light and color.",
-    "genres": [
-      "Documentary"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Phil Grabsky",
-    "cast": "",
-    "poster_url": "https://image.tmdb.org/t/p/w500/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
-    "backdrop_url": "",
-    "runtime": "90 min",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:13.180210+00:00"
-  },
-  "merry-christmas-aubrey-flint": {
-    "title": "Merry Christmas Aubrey Flint",
-    "overview": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by reclusive man on community service.",
-    "genres": [
-      "Comedy"
-    ],
-    "vote_average": null,
-    "vote_count": 1,
-    "director": "Jack Spring",
-    "cast": "John Bradley, Celia Imrie, Sophia Di Martino, Kiell Smith-Bynoe, Adjoa Andoh, Karl Pilkington",
-    "poster_url": "https://image.tmdb.org/t/p/w500/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/y1qwFKNJhdlsknjpTI3Eob8yLvd.jpg",
-    "runtime": "98 min",
-    "trailer_url": "https://www.youtube.com/watch?v=7gVGPuCA_gE",
-    "imdb_id": "tt19499670",
-    "cached_at": "2026-12-02T07:43:13.294578+00:00"
+    "vote_average": 7.474,
+    "vote_count": 13176,
+    "director": "Chris Columbus",
+    "cast": "Macaulay Culkin, Joe Pesci, Daniel Stern, John Heard, Roberts Blossom, Catherine O'Hara",
+    "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "runtime": "103 min",
+    "trailer_url": "https://www.youtube.com/watch?v=sptc2IcHnc4",
+    "imdb_id": "tt0099785",
+    "cached_at": "2026-12-03T12:23:05.932139+00:00"
   },
   "festive-fun-with-peppa-cinema-experience": {
     "title": "Festive Fun with Peppa",
@@ -1018,44 +882,205 @@
     "runtime": "60 min",
     "trailer_url": "",
     "imdb_id": "tt46666063",
-    "cached_at": "2026-12-02T07:43:13.397474+00:00"
+    "cached_at": "2026-12-03T12:23:06.026390+00:00"
   },
-  "kpop-party": {
-    "title": "KPop Demon Hunters",
-    "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
-    "genres": [
-      "Fantasy",
-      "Music",
-      "Comedy",
-      "Animation"
-    ],
-    "vote_average": 7.962,
-    "vote_count": 3403,
-    "director": "Maggie Kang, Chris Appelhans",
-    "cast": "Arden Cho, May Hong, Ji-young Yoo, Ahn Hyo-seop, Kim Yun-jin, Ken Jeong",
-    "poster_url": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-    "runtime": "96 min",
-    "trailer_url": "https://www.youtube.com/watch?v=AzCAwdp1uIQ",
-    "imdb_id": "tt14205554",
-    "cached_at": "2026-12-02T07:43:13.412716+00:00"
-  },
-  "the-bev-lyn-school-of-dance-presents-search-for-santa": {
-    "title": "",
+  "the-royal-opera-cos-fan-tutte": {
+    "title": "Royal Ballet & Opera 2026/27: Così fan tutte",
     "overview": "",
     "genres": [],
     "vote_average": null,
     "vote_count": 0,
     "director": "",
     "cast": "",
-    "poster_url": "",
-    "poster_large_url": "",
-    "backdrop_url": "",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jll3LbWdct2yykgP9bxjb0vZ44w.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/jll3LbWdct2yykgP9bxjb0vZ44w.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/szgVDijsvujk9Bz2P8JJ99EqXXL.jpg",
     "runtime": "",
     "trailer_url": "",
     "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:11.787955+00:00"
+    "cached_at": "2026-12-03T12:23:06.055473+00:00"
+  },
+  "the-royal-ballet-swan-lake": {
+    "title": "The Royal Ballet: Swan Lake",
+    "overview": "Prince Siegfried chances upon a flock of swans while out hunting. When one of the swans turns into a beautiful woman, Odette, he is enraptured. But she is under a spell that holds her captive, allowing her to regain her human form only at night.",
+    "genres": [
+      "Music",
+      "Drama",
+      "Romance",
+      "Fantasy"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Peter Jones",
+    "cast": "Yasmine Naghdi, Matthew Ball, Thomas Whitehead, Christina Arestis, Joonhyuk Jun, Leticia Dias",
+    "poster_url": "https://image.tmdb.org/t/p/w500/u3eusx02EllnSrkNB9UCI133IOP.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/u3eusx02EllnSrkNB9UCI133IOP.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/iSnROgPaX6mdMpE1OVBxZfCXmZq.jpg",
+    "runtime": "135 min",
+    "trailer_url": "https://www.youtube.com/watch?v=ITU241Ypino",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:06.092848+00:00"
+  },
+  "the-royal-opera-tosca": {
+    "title": "Royal Ballet & Opera 2025/26: Tosca",
+    "overview": "In war-torn Rome, Floria Tosca and Mario Cavaradossi live for each other and for their art. But when Cavaradossi helps an escaped prisoner, the lovers make a deadly enemy in the form of Baron Scarpia, Chief of Police. At the mercy of Scarpia’s twisted desires, Tosca is forced to make a horrific bargain: sleeping with the man she hates in order to save the man she loves. Can she find a way out?",
+    "genres": [
+      "Music"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Oliver Mears",
+    "cast": "Anna Netrebko, Freddie De Tommaso, Gerald Finley, Carlo Bosi, Ossian Huskinson, Alessandro Corbelli",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2oGW2AfBeG9AArHLplp0Y7cTwj1.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/2oGW2AfBeG9AArHLplp0Y7cTwj1.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/9vUBa0FSjFQ43vw3jon30MeZwzz.jpg",
+    "runtime": "210 min",
+    "trailer_url": "https://www.youtube.com/watch?v=9B8DfHdFhvM",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:06.094096+00:00"
+  },
+  "exhibition-on-screen-monet": {
+    "title": "Exhibition on Screen: Monet",
+    "overview": "To coincide with a major exhibition at Tate Britain, Exhibition on Screen brings a brand-new film dedicated to the father of Impressionism, Claude Monet. The documentary explores his passion, rebellion, and his revolutionary mastery of light and color.",
+    "genres": [
+      "Documentary"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Phil Grabsky",
+    "cast": "",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
+    "backdrop_url": "",
+    "runtime": "90 min",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:06.495340+00:00"
+  },
+  "the-royal-opera-g-tterd-mmerung": {
+    "title": "Royal Ballet & Opera 2026/27: Götterdämmerung",
+    "overview": "",
+    "genres": [],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "",
+    "cast": "",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eXARNiz2CtVPnPFQEv1hD42r4Hh.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/eXARNiz2CtVPnPFQEv1hD42r4Hh.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/afsCb69k3k66W3jt4tZc3gSYPJQ.jpg",
+    "runtime": "",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:06.503051+00:00"
+  },
+  "the-royal-ballet-alice-s-adventures-in-wonderland": {
+    "title": "The Royal Ballet: Alice's Adventures in Wonderland",
+    "overview": "A full-length ballet created by choreographer Christopher Wheeldon for the Royal Ballet at the Royal Opera House, Covent Garden. The ballet is based on Lewis Carroll's famous story of Alice, an ordinary girl who one summer afternoon falls down a rabbit hole and finds herself on an extraordinary adventure.  The music is by Joby Talbot, with designs by the internationally acclaimed Bob Crowley. Alice is danced by the Royal Ballet's Lauren Cuthbertson, and actor Simon Russell-Beale plays the cameo role of the Duchess.",
+    "genres": [
+      "Fantasy",
+      "Family"
+    ],
+    "vote_average": null,
+    "vote_count": 6,
+    "director": "Jonathan Haswell",
+    "cast": "Lauren Cuthbertson, Sergei Polunin, Edward Watson, Zenaida Yanowsky, Christopher Saunders, Steven McRae",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cpRIZ3wEIQgkj0zkql7Dk34oA1R.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/cpRIZ3wEIQgkj0zkql7Dk34oA1R.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/lOaKJI3OGQV0IVSlnBmviPMqswt.jpg",
+    "runtime": "127 min",
+    "trailer_url": "https://www.youtube.com/watch?v=XfmbKGQRIdU",
+    "imdb_id": "tt1909728",
+    "cached_at": "2026-12-03T12:23:06.566176+00:00"
+  },
+  "the-royal-ballet-romeo-juliet": {
+    "title": "The Royal Ballet: Romeo & Juliet",
+    "overview": "Given its premiere by The Royal Ballet in 1965 with Rudolf Nureyev and Margot Fonteyn dancing the title roles, Kenneth MacMillan's first full-evening ballet has become a signature work for the Company, enjoying great popularity around the world. From the outset, the production teems with life and colour as the townspeople, market traders and servants of the rival Montagues and Capulets go about their daily business in vibrant crowd scenes. But Romeo and Juliet take centre stage for those great pas de deux: the meeting in the ballroom, the balcony scene, the morning after the wedding and the final devastating tomb scene. Although The Royal Ballet has performed Romeo and Juliet over 400 times, each performance and pairing is subtly different and Lauren Cuthbertson and Federico Bonelli are utterly captivating in the title roles.",
+    "genres": [],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Ross MacGibbon",
+    "cast": "Lauren Cuthbertson, Federico Bonelli, Alexander Campbell, Bennet Gartside, Dawid Trzensimiech, Valeri Hristov",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zlJ3ugZJlF3lpb0FMSMyM8GJkrz.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/zlJ3ugZJlF3lpb0FMSMyM8GJkrz.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/k1vbIjpHUJgvQEZWa6ybRE4jBNB.jpg",
+    "runtime": "168 min",
+    "trailer_url": "https://www.youtube.com/watch?v=dJwA2idPqnY",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:06.613307+00:00"
+  },
+  "spider-man-brand-new-brand-new-day": {
+    "title": "Spider-Man: Brand New Day",
+    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "vote_average": 8.4,
+    "vote_count": 7299,
+    "director": "Destin Daniel Cretton",
+    "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon, Jon Bernthal",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "runtime": "145 min",
+    "trailer_url": "https://www.youtube.com/watch?v=P3uI5sLosKU",
+    "imdb_id": "tt22084616",
+    "cached_at": "2026-12-03T12:23:06.628826+00:00"
+  },
+  "exhibition-on-screen-renoir-love": {
+    "title": "Exhibition on Screen: Monet",
+    "overview": "To coincide with a major exhibition at Tate Britain, Exhibition on Screen brings a brand-new film dedicated to the father of Impressionism, Claude Monet. The documentary explores his passion, rebellion, and his revolutionary mastery of light and color.",
+    "genres": [
+      "Documentary"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Phil Grabsky",
+    "cast": "",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/3JqxnIoA5tL2iPMGohP14utpYZq.jpg",
+    "backdrop_url": "",
+    "runtime": "90 min",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:06.655553+00:00"
+  },
+  "merry-christmas-aubrey-flint": {
+    "title": "Merry Christmas Aubrey Flint",
+    "overview": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by reclusive man on community service.",
+    "genres": [
+      "Comedy"
+    ],
+    "vote_average": null,
+    "vote_count": 1,
+    "director": "Jack Spring",
+    "cast": "John Bradley, Celia Imrie, Sophia Di Martino, Kiell Smith-Bynoe, Adjoa Andoh, Karl Pilkington",
+    "poster_url": "https://image.tmdb.org/t/p/w500/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/y1qwFKNJhdlsknjpTI3Eob8yLvd.jpg",
+    "runtime": "98 min",
+    "trailer_url": "https://www.youtube.com/watch?v=7gVGPuCA_gE",
+    "imdb_id": "tt19499670",
+    "cached_at": "2026-12-03T12:23:06.661839+00:00"
+  },
+  "derek-vs-derek": {
+    "title": "Derek vs Derek",
+    "overview": "The idyllic English countryside. An intensive dairy farmer called Derek. One day his neighbour, also called Derek, forsakes farming tradition and starts to turn his land over to wild nature. How does the community react when one of it’s own turns his back on their way of life?",
+    "genres": [
+      "Documentary"
+    ],
+    "vote_average": null,
+    "vote_count": 1,
+    "director": "James Dawson",
+    "cast": "Derek Banbury, Derek Gow",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xAMl5jYNuY482LZxgejyUVXjBM0.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/xAMl5jYNuY482LZxgejyUVXjBM0.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/vH5yyw3jJaGua1DrnuwK9UBJZPP.jpg",
+    "runtime": "87 min",
+    "trailer_url": "",
+    "imdb_id": "tt40150384",
+    "cached_at": "2026-12-03T12:23:07.069033+00:00"
   },
   "tease": {
     "title": "Tease",
@@ -1073,26 +1098,62 @@
     "runtime": "2 min",
     "trailer_url": "",
     "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:13.764340+00:00"
+    "cached_at": "2026-12-03T12:23:07.229768+00:00"
   },
-  "scummy-mummies-on-the-edge": {
-    "title": "Scummy Man",
-    "overview": "Nina is easy to find. She is on the industrial estate, near the gas tower, She is fifteen, addicted to drugs and on the game. George is one of her nastier punters. His arrival turns the temperature up on her already combusting life. He is the scummiest of scummy men, someone you really don't want to be involved with, at all. A magician and a taxi driver offer Nina a quick fix but doesn't everyone want something in return? She won't take it lying down. Scummy man is a gripping glimpse into the lost and misplaced lives on todays back streets. The film is brutally honest, intense and not afraid.",
+  "kpop-party": {
+    "title": "KPop Demon Hunters",
+    "overview": "When K-pop superstars Rumi, Mira and Zoey aren't selling out stadiums, they're using their secret powers to protect their fans from supernatural threats.",
     "genres": [
+      "Fantasy",
       "Music",
-      "Drama"
+      "Comedy",
+      "Animation"
+    ],
+    "vote_average": 7.96,
+    "vote_count": 3404,
+    "director": "Chris Appelhans, Maggie Kang",
+    "cast": "Arden Cho, May Hong, Ji-young Yoo, Ahn Hyo-seop, Kim Yun-jin, Ken Jeong",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+    "runtime": "96 min",
+    "trailer_url": "https://www.youtube.com/watch?v=AzCAwdp1uIQ",
+    "imdb_id": "tt14205554",
+    "cached_at": "2026-12-03T12:23:07.481290+00:00"
+  },
+  "amazing-animals": {
+    "title": "Amazing Animals",
+    "overview": "Jason Kenzie, a local pet photojournalist discovers a myriad of exotic animals living in the backyards of the lower mainland of British Columbia Canada.",
+    "genres": [
+      "Documentary"
     ],
     "vote_average": null,
-    "vote_count": 9,
-    "director": "Paul Fraser",
-    "cast": "Stephen Graham, Lauren Socha, David McClelland, Andrew Turner, Anne Prendergast, Matthew Helders",
-    "poster_url": "https://image.tmdb.org/t/p/w500/m7lk6f8cvaJZVl53jWJ7MYJHTNs.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/m7lk6f8cvaJZVl53jWJ7MYJHTNs.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/qkj4noQcvQqXRt1g2Szdtgw8k0A.jpg",
-    "runtime": "16 min",
+    "vote_count": 0,
+    "director": "Roisin Clarke",
+    "cast": "Jason Kenzie",
+    "poster_url": "https://image.tmdb.org/t/p/w500/i3EUCZNBbXCVw74Uw9Xmqka14KA.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/i3EUCZNBbXCVw74Uw9Xmqka14KA.jpg",
+    "backdrop_url": "",
+    "runtime": "76 min",
     "trailer_url": "",
-    "imdb_id": "tt0811058",
-    "cached_at": "2026-12-02T07:43:13.964657+00:00"
+    "imdb_id": "tt10073902",
+    "cached_at": "2026-12-03T12:23:07.861124+00:00"
+  },
+  "the-bev-lyn-school-of-dance-presents-search-for-santa": {
+    "title": "",
+    "overview": "",
+    "genres": [],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "",
+    "cast": "",
+    "poster_url": "",
+    "poster_large_url": "",
+    "backdrop_url": "",
+    "runtime": "",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:06.292897+00:00"
   },
   "christmas-at-the-regal-with-trewirgie-junior-school": {
     "title": "Christmas at the Kringles",
@@ -1103,16 +1164,16 @@
       "Comedy"
     ],
     "vote_average": null,
-    "vote_count": 7,
+    "vote_count": 8,
     "director": "Kevin Lewis",
-    "cast": "Ron Livingston, Rachel Bilson, Rob Riggle, Arden Myrin, Thomas Lennon, Beverly D'Angelo",
+    "cast": "Ron Livingston, Rachel Bilson, Rob Riggle, Arden Myrin, Thomas Lennon, Donald Faison",
     "poster_url": "https://image.tmdb.org/t/p/w500/oVxkhheRVWSacimUZBuMemQX85E.jpg",
     "poster_large_url": "https://image.tmdb.org/t/p/w780/oVxkhheRVWSacimUZBuMemQX85E.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/7lEFPOUwk3H1aLx1UqGafAXRUPY.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/k3S20laYwvbJfC7bGRnb5lAejBG.jpg",
     "runtime": "100 min",
     "trailer_url": "https://www.youtube.com/watch?v=IsGccGqcNNE",
     "imdb_id": "tt42588704",
-    "cached_at": "2026-12-02T07:43:14.580741+00:00"
+    "cached_at": "2026-12-03T12:23:08.513053+00:00"
   },
   "jim-davidson-no-holds-barred": {
     "title": "Jim Davidson: No Further Action - Back & Live",
@@ -1130,7 +1191,7 @@
     "runtime": "86 min",
     "trailer_url": "",
     "imdb_id": "tt4294116",
-    "cached_at": "2026-12-02T07:43:14.610044+00:00"
+    "cached_at": "2026-12-03T12:23:08.676351+00:00"
   },
   "the-americana-revue": {
     "title": "What Happened At The Americana?",
@@ -1149,25 +1210,7 @@
     "runtime": "14 min",
     "trailer_url": "",
     "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:14.633181+00:00"
-  },
-  "amazing-animals": {
-    "title": "Amazing Animals",
-    "overview": "Jason Kenzie, a local pet photojournalist discovers a myriad of exotic animals living in the backyards of the lower mainland of British Columbia Canada.",
-    "genres": [
-      "Documentary"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Roisin Clarke",
-    "cast": "Jason Kenzie",
-    "poster_url": "https://image.tmdb.org/t/p/w500/i3EUCZNBbXCVw74Uw9Xmqka14KA.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/i3EUCZNBbXCVw74Uw9Xmqka14KA.jpg",
-    "backdrop_url": "",
-    "runtime": "76 min",
-    "trailer_url": "",
-    "imdb_id": "tt10073902",
-    "cached_at": "2026-12-02T07:43:14.778239+00:00"
+    "cached_at": "2026-12-03T12:23:08.734037+00:00"
   },
   "the-carpenters-story": {
     "title": "Only Yesterday: The Carpenters Story",
@@ -1186,7 +1229,7 @@
     "runtime": "58 min",
     "trailer_url": "",
     "imdb_id": "tt1014805",
-    "cached_at": "2026-12-02T07:43:15.160686+00:00"
+    "cached_at": "2026-12-03T12:23:09.121527+00:00"
   },
   "fred-dinenage-s-ronnie-reggie-me": {
     "title": "Fred",
@@ -1206,7 +1249,60 @@
     "runtime": "20 min",
     "trailer_url": "",
     "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:15.351499+00:00"
+    "cached_at": "2026-12-03T12:23:09.344342+00:00"
+  },
+  "scummy-mummies-on-the-edge": {
+    "title": "Scummy Man",
+    "overview": "Nina is easy to find. She is on the industrial estate, near the gas tower, She is fifteen, addicted to drugs and on the game. George is one of her nastier punters. His arrival turns the temperature up on her already combusting life. He is the scummiest of scummy men, someone you really don't want to be involved with, at all. A magician and a taxi driver offer Nina a quick fix but doesn't everyone want something in return? She won't take it lying down. Scummy man is a gripping glimpse into the lost and misplaced lives on todays back streets. The film is brutally honest, intense and not afraid.",
+    "genres": [
+      "Music",
+      "Drama"
+    ],
+    "vote_average": null,
+    "vote_count": 9,
+    "director": "Paul Fraser",
+    "cast": "Stephen Graham, Lauren Socha, David McClelland, Andrew Turner, Anne Prendergast, Matthew Helders",
+    "poster_url": "https://image.tmdb.org/t/p/w500/m7lk6f8cvaJZVl53jWJ7MYJHTNs.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/m7lk6f8cvaJZVl53jWJ7MYJHTNs.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/qkj4noQcvQqXRt1g2Szdtgw8k0A.jpg",
+    "runtime": "16 min",
+    "trailer_url": "",
+    "imdb_id": "tt0811058",
+    "cached_at": "2026-12-03T12:23:09.378144+00:00"
+  },
+  "james-phelan-the-man-who-was-magic": {
+    "title": "",
+    "overview": "",
+    "genres": [],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "",
+    "cast": "",
+    "poster_url": "",
+    "poster_large_url": "",
+    "backdrop_url": "",
+    "runtime": "",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:07.681355+00:00"
+  },
+  "new-year-s-eve-party": {
+    "title": "Ronan Keating & Friends: A New Year’s Eve Party",
+    "overview": "Get ready for the ultimate New Year’s Eve party as global music legend Ronan Keating takes centre stage to lead the celebrations into 2026. A night packed with incredible performances, big surprises, and feel-good hits as Ronan performs some of his greatest songs alongside a lineup of very special guests.",
+    "genres": [
+      "Music"
+    ],
+    "vote_average": null,
+    "vote_count": 1,
+    "director": "Liz Clare",
+    "cast": "Ronan Keating, Shona McGarty, Keith Duffy, Shane Lynch",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cp0hGJOR0yCsbuqSzwLl5vzItr8.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/cp0hGJOR0yCsbuqSzwLl5vzItr8.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/5pUkzcSNzs5i5aSX9OifDF4qjCg.jpg",
+    "runtime": "60 min",
+    "trailer_url": "https://www.youtube.com/watch?v=SZ8RMCye0_4",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:09.923726+00:00"
   },
   "the-overtones-up-close-and-personal": {
     "title": "The Odyssey",
@@ -1216,8 +1312,8 @@
       "Action",
       "Fantasy"
     ],
-    "vote_average": 8.0,
-    "vote_count": 5720,
+    "vote_average": 8.033,
+    "vote_count": 5750,
     "director": "Christopher Nolan",
     "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel, Charlize Theron",
     "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
@@ -1226,7 +1322,25 @@
     "runtime": "173 min",
     "trailer_url": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
     "imdb_id": "tt33764258",
-    "cached_at": "2026-12-02T07:43:15.702314+00:00"
+    "cached_at": "2026-12-03T12:23:10.488959+00:00"
+  },
+  "phantoms-of-the-popera-starring-g4": {
+    "title": "Phantoms of the PopEra",
+    "overview": "Revisit the first music videos of Beat Crusaders' major-era from 2004-2005.",
+    "genres": [
+      "Music"
+    ],
+    "vote_average": null,
+    "vote_count": 1,
+    "director": "",
+    "cast": "Cim, Toru Hidaka, Takayuki Araki, Taro Kato, Masahiko Kubota, Keita Tanabe",
+    "poster_url": "https://image.tmdb.org/t/p/w500/yELH4nAYYj2lGa3o58YUr7BCTe2.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/yELH4nAYYj2lGa3o58YUr7BCTe2.jpg",
+    "backdrop_url": "",
+    "runtime": "60 min",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:10.683171+00:00"
   },
   "locomotive-for-murder-the-improvised-whodunnit": {
     "title": "The Railways: Engine of Progress",
@@ -1245,98 +1359,88 @@
     "runtime": "89 min",
     "trailer_url": "",
     "imdb_id": "tt31789931",
-    "cached_at": "2026-12-02T07:43:15.750115+00:00"
+    "cached_at": "2026-12-03T12:23:10.722050+00:00"
   },
-  "phantoms-of-the-popera-starring-g4": {
-    "title": "Phantoms of the PopEra",
-    "overview": "Revisit the first music videos of Beat Crusaders' major-era from 2004-2005.",
+  "mrs-smith-123-eyes-on-me": {
+    "title": "Mr. & Mrs. Smith",
+    "overview": "A husband and wife struggle to keep their marriage alive until they realize they are both secretly working as assassins. Now, their respective assignments require them to kill each other.",
     "genres": [
-      "Music"
-    ],
-    "vote_average": null,
-    "vote_count": 1,
-    "director": "",
-    "cast": "Cim, Toru Hidaka, Takayuki Araki, Taro Kato, Masahiko Kubota, Keita Tanabe",
-    "poster_url": "https://image.tmdb.org/t/p/w500/yELH4nAYYj2lGa3o58YUr7BCTe2.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/yELH4nAYYj2lGa3o58YUr7BCTe2.jpg",
-    "backdrop_url": "",
-    "runtime": "60 min",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:15.925250+00:00"
-  },
-  "the-makings-of-a-murderer-fatal-mistake": {
-    "title": "Selfless: The Makings of a Champion",
-    "overview": "Get to know a little more about the Hunter Lawrence story with this short film titled Selfless: The Makings of a Champion. With insights from father Darren Lawrence, brother Jett, and of course Hunter Lawrence himself, it’s a unique look into the mindset and moral compass of an athlete who has both enjoyed and endured one of the most impressive journeys to the top of our sport.",
-    "genres": [
-      "Documentary",
-      "Action"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Dominick Russo",
-    "cast": "Hunter Lawrence, Jett Lawrence, Darren Lawrence",
-    "poster_url": "https://image.tmdb.org/t/p/w500/fBK10UPFzKavODqmzAKFKQCQplj.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/fBK10UPFzKavODqmzAKFKQCQplj.jpg",
-    "backdrop_url": "",
-    "runtime": "10 min",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:16.120992+00:00"
-  },
-  "new-year-s-eve-party": {
-    "title": "Ronan Keating & Friends: A New Year’s Eve Party",
-    "overview": "Get ready for the ultimate New Year’s Eve party as global music legend Ronan Keating takes centre stage to lead the celebrations into 2026. A night packed with incredible performances, big surprises, and feel-good hits as Ronan performs some of his greatest songs alongside a lineup of very special guests.",
-    "genres": [
-      "Music"
-    ],
-    "vote_average": null,
-    "vote_count": 1,
-    "director": "Liz Clare",
-    "cast": "Ronan Keating, Shona McGarty, Keith Duffy, Shane Lynch",
-    "poster_url": "https://image.tmdb.org/t/p/w500/cp0hGJOR0yCsbuqSzwLl5vzItr8.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/cp0hGJOR0yCsbuqSzwLl5vzItr8.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/5pUkzcSNzs5i5aSX9OifDF4qjCg.jpg",
-    "runtime": "60 min",
-    "trailer_url": "https://www.youtube.com/watch?v=SZ8RMCye0_4",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:16.208938+00:00"
-  },
-  "james-phelan-the-man-who-was-magic": {
-    "title": "",
-    "overview": "",
-    "genres": [],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "",
-    "cast": "",
-    "poster_url": "",
-    "poster_large_url": "",
-    "backdrop_url": "",
-    "runtime": "",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:13.814781+00:00"
-  },
-  "it-s-a-wonderful-life-at-the-ritz": {
-    "title": "It's a Wonderful Life",
-    "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
-    "genres": [
+      "Action",
+      "Comedy",
       "Drama",
+      "Thriller"
+    ],
+    "vote_average": 6.696,
+    "vote_count": 11746,
+    "director": "Doug Liman",
+    "cast": "Angelina Jolie, Brad Pitt, Vince Vaughn, Adam Brody, Kerry Washington, Keith David",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/wBPxAlZF6ITQ6T5BMmVuVjeduTe.jpg",
+    "runtime": "120 min",
+    "trailer_url": "https://www.youtube.com/watch?v=TWB_icm5M38",
+    "imdb_id": "tt0356910",
+    "cached_at": "2026-12-03T12:23:10.767327+00:00"
+  },
+  "white-christmas-at-the-ritz": {
+    "title": "White Christmas",
+    "overview": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
+    "genres": [
+      "Comedy",
+      "Music",
+      "Romance"
+    ],
+    "vote_average": 7.16,
+    "vote_count": 617,
+    "director": "Michael Curtiz",
+    "cast": "Bing Crosby, Danny Kaye, Rosemary Clooney, Vera-Ellen, Dean Jagger, Mary Wickes",
+    "poster_url": "https://image.tmdb.org/t/p/w500/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/uChOlEWqFwxwJ3eZP9eQj2yqczd.jpg",
+    "runtime": "120 min",
+    "trailer_url": "https://www.youtube.com/watch?v=3n3-UtakD3I",
+    "imdb_id": "tt0047673",
+    "cached_at": "2026-12-03T12:23:10.834406+00:00"
+  },
+  "polar-express-at-the-ritz": {
+    "title": "The Polar Express",
+    "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+    "genres": [
+      "Adventure",
+      "Animation",
       "Family",
       "Fantasy"
     ],
-    "vote_average": 8.3,
-    "vote_count": 5201,
-    "director": "Frank Capra",
-    "cast": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers, Beulah Bondi",
-    "poster_url": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-    "runtime": "131 min",
-    "trailer_url": "https://www.youtube.com/watch?v=iLR3gZrU2Xo",
-    "imdb_id": "tt0038650",
-    "cached_at": "2026-12-02T07:43:17.095671+00:00"
+    "vote_average": 6.726,
+    "vote_count": 7185,
+    "director": "Robert Zemeckis",
+    "cast": "Tom Hanks, Leslie Zemeckis, Eddie Deezen, Nona Gaye, Peter Scolari, Michael Jeter",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+    "runtime": "100 min",
+    "trailer_url": "https://www.youtube.com/watch?v=f0oyHtZiJJs",
+    "imdb_id": "tt0338348",
+    "cached_at": "2026-12-03T12:23:10.948340+00:00"
+  },
+  "the-love-that-remains": {
+    "title": "The Love That Remains",
+    "overview": "Anna and Magnús are separating, working out how best to navigate breaking up without confusing their three children. Over the course of one year, life continues, in many ways, as normal, with each change of season occasioning little differences at home and in the surrounding landscape.",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "vote_average": 6.4,
+    "vote_count": 43,
+    "director": "Hlynur Pálmason",
+    "cast": "Saga Garðarsdóttir, Sverrir Gudnason, Ída Mekkín Hlynsdóttir, Þorgils Hlynsson, Grímur Hlynsson, Ingvar E. Sigurðsson",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cW1T0oQcyVfcRR0e4cevno9Zc2h.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/cW1T0oQcyVfcRR0e4cevno9Zc2h.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/7xWTnediis2NYgZTq7ZndvI9JgW.jpg",
+    "runtime": "109 min",
+    "trailer_url": "https://www.youtube.com/watch?v=jZ0fdmesr-w",
+    "imdb_id": "tt33381401",
+    "cached_at": "2026-12-03T12:23:11.269205+00:00"
   },
   "kezia-gill": {
     "title": "Protest the Hero: Kezia X",
@@ -1355,87 +1459,141 @@
     "runtime": "54 min",
     "trailer_url": "https://www.youtube.com/watch?v=7CienntGRcg",
     "imdb_id": "tt13450340",
-    "cached_at": "2026-12-02T07:43:17.100240+00:00"
+    "cached_at": "2026-12-03T12:23:11.665773+00:00"
   },
-  "mrs-smith-123-eyes-on-me": {
-    "title": "Mr. & Mrs. Smith",
-    "overview": "A husband and wife struggle to keep their marriage alive until they realize they are both secretly working as assassins. Now, their respective assignments require them to kill each other.",
+  "it-s-a-wonderful-life-at-the-ritz": {
+    "title": "It's a Wonderful Life",
+    "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
     "genres": [
-      "Action",
-      "Comedy",
       "Drama",
-      "Thriller"
-    ],
-    "vote_average": 6.695,
-    "vote_count": 11739,
-    "director": "Doug Liman",
-    "cast": "Angelina Jolie, Brad Pitt, Vince Vaughn, Adam Brody, Kerry Washington, Keith David",
-    "poster_url": "https://image.tmdb.org/t/p/w500/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/wBPxAlZF6ITQ6T5BMmVuVjeduTe.jpg",
-    "runtime": "120 min",
-    "trailer_url": "https://www.youtube.com/watch?v=TWB_icm5M38",
-    "imdb_id": "tt0356910",
-    "cached_at": "2026-12-02T07:43:17.366521+00:00"
-  },
-  "polar-express-at-the-ritz": {
-    "title": "The Polar Express",
-    "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
-    "genres": [
-      "Adventure",
-      "Animation",
       "Family",
       "Fantasy"
     ],
-    "vote_average": 6.727,
-    "vote_count": 7182,
-    "director": "Robert Zemeckis",
-    "cast": "Tom Hanks, Leslie Zemeckis, Eddie Deezen, Nona Gaye, Peter Scolari, Michael Jeter",
-    "poster_url": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-    "runtime": "100 min",
-    "trailer_url": "https://www.youtube.com/watch?v=f0oyHtZiJJs",
-    "imdb_id": "tt0338348",
-    "cached_at": "2026-12-02T07:43:17.494564+00:00"
+    "vote_average": 8.28,
+    "vote_count": 5203,
+    "director": "Frank Capra",
+    "cast": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers, Beulah Bondi",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+    "runtime": "131 min",
+    "trailer_url": "https://www.youtube.com/watch?v=iLR3gZrU2Xo",
+    "imdb_id": "tt0038650",
+    "cached_at": "2026-12-03T12:23:11.675662+00:00"
   },
-  "white-christmas-at-the-ritz": {
-    "title": "White Christmas",
-    "overview": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act.",
-    "genres": [
-      "Comedy",
-      "Music",
-      "Romance"
-    ],
-    "vote_average": 7.162,
-    "vote_count": 616,
-    "director": "Michael Curtiz",
-    "cast": "Bing Crosby, Danny Kaye, Rosemary Clooney, Vera-Ellen, Dean Jagger, Mary Wickes",
-    "poster_url": "https://image.tmdb.org/t/p/w500/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/uChOlEWqFwxwJ3eZP9eQj2yqczd.jpg",
-    "runtime": "120 min",
-    "trailer_url": "https://www.youtube.com/watch?v=3n3-UtakD3I",
-    "imdb_id": "tt0047673",
-    "cached_at": "2026-12-02T07:43:17.748967+00:00"
-  },
-  "princess-live": {
-    "title": "オルケリア1st LIVE「PRINCESS RESONANCE」",
+  "la-femme-infidele": {
+    "title": "La Femme",
     "overview": "",
     "genres": [
-      "Music"
+      "Drama",
+      "Crime"
     ],
     "vote_average": null,
     "vote_count": 0,
-    "director": "",
-    "cast": "Azusa Aoi, Yuri Fujimoto, Azusa Tachibana, Akari Kito, Miku Ito",
-    "poster_url": "https://image.tmdb.org/t/p/w500/dx3QjEbP5rqI46ohk150EOUizE1.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/dx3QjEbP5rqI46ohk150EOUizE1.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/fcDXMPIA2kcpT0k3KDckgqlGrYo.jpg",
+    "director": "Vanessa Picazzo",
+    "cast": "Mercedes Martinez, Erika Cardoso, Alex Cammont, Luis Peralta, Mayela Zepeda, Asuany Amador",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6z1h3pcxBt4VbnoWo5vg7LyjDO1.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/6z1h3pcxBt4VbnoWo5vg7LyjDO1.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/qShiL89PkqMUXdMez1LxwU2EOWn.jpg",
     "runtime": "",
     "trailer_url": "",
     "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:18.072834+00:00"
+    "cached_at": "2026-12-03T12:23:11.800721+00:00"
+  },
+  "minotaur": {
+    "title": "Minotaur",
+    "overview": "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life accelerates toward violence.",
+    "genres": [
+      "Drama",
+      "Crime",
+      "Thriller"
+    ],
+    "vote_average": 7.343,
+    "vote_count": 67,
+    "director": "Andrei Zvyagintsev",
+    "cast": "Dmitriy Mazurov, Iris Lebedeva, Varvara Shmykova, Juris Žagars, Anatoliy Belyy, Vladimir Friedman",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+    "runtime": "142 min",
+    "trailer_url": "https://www.youtube.com/watch?v=wdFIMrC4oW8",
+    "imdb_id": "tt37118301",
+    "cached_at": "2026-12-03T12:23:11.831797+00:00"
+  },
+  "the-makings-of-a-murderer-fatal-mistake": {
+    "title": "Selfless: The Makings of a Champion",
+    "overview": "Get to know a little more about the Hunter Lawrence story with this short film titled Selfless: The Makings of a Champion. With insights from father Darren Lawrence, brother Jett, and of course Hunter Lawrence himself, it’s a unique look into the mindset and moral compass of an athlete who has both enjoyed and endured one of the most impressive journeys to the top of our sport.",
+    "genres": [
+      "Documentary",
+      "Action"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Dominick Russo",
+    "cast": "Hunter Lawrence, Jett Lawrence, Darren Lawrence",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fBK10UPFzKavODqmzAKFKQCQplj.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/fBK10UPFzKavODqmzAKFKQCQplj.jpg",
+    "backdrop_url": "",
+    "runtime": "10 min",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:12.166552+00:00"
+  },
+  "love-streams": {
+    "title": "Love Streams",
+    "overview": "Two closely-bound, emotionally wounded siblings reunite after years apart.",
+    "genres": [
+      "Drama"
+    ],
+    "vote_average": 7.215,
+    "vote_count": 158,
+    "director": "John Cassavetes",
+    "cast": "Gena Rowlands, John Cassavetes, Diahnne Abbott, Seymour Cassel, Margaret Abbott, Jakob Shaw",
+    "poster_url": "https://image.tmdb.org/t/p/w500/c5uyQfWvzCVsCHL13J5JBZ61SQJ.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/c5uyQfWvzCVsCHL13J5JBZ61SQJ.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/gxo0Tw1MUy2eo3s1VLfdN5ebt8G.jpg",
+    "runtime": "141 min",
+    "trailer_url": "https://www.youtube.com/watch?v=X1HKmvSICFE",
+    "imdb_id": "tt0087644",
+    "cached_at": "2026-12-03T12:23:12.252054+00:00"
+  },
+  "the-seed-of-the-sacred-fig-at-the-ritz": {
+    "title": "The Seed of the Sacred Fig",
+    "overview": "Investigating judge Iman grapples with paranoia amid political unrest in Tehran. When his gun vanishes, he suspects his wife and daughters, imposing draconian measures that strain family ties as societal rules crumble.",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Crime"
+    ],
+    "vote_average": 7.498,
+    "vote_count": 542,
+    "director": "Mohammad Rasoulof",
+    "cast": "Soheila Golestani, Misagh Zare, Mahsa Rostami, Setareh Maleki, Niousha Akhshi, Reza Akhlaghirad",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ifOazNzv2cNJ5CQjMV7cPXG2Lmy.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/ifOazNzv2cNJ5CQjMV7cPXG2Lmy.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/zqZzYVE4DWv92xrYSCEELPcLnUP.jpg",
+    "runtime": "167 min",
+    "trailer_url": "https://www.youtube.com/watch?v=nbKLGsf1Syg",
+    "imdb_id": "tt32178949",
+    "cached_at": "2026-12-03T12:23:12.296927+00:00"
+  },
+  "sirat": {
+    "title": "Sirat",
+    "overview": "Destruction and tyranny dominate a world in perdition. To escape, a man turns into an eagle.",
+    "genres": [
+      "Animation"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Khalil Gobji",
+    "cast": "",
+    "poster_url": "",
+    "poster_large_url": "",
+    "backdrop_url": "",
+    "runtime": "6 min",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:12.728462+00:00"
   },
   "ritz-christmas-party-with-the-soul-reverend": {
     "title": "The Ritz",
@@ -1454,7 +1612,7 @@
     "runtime": "91 min",
     "trailer_url": "https://www.youtube.com/watch?v=i8GNYal5YtE",
     "imdb_id": "tt0075144",
-    "cached_at": "2026-12-02T07:43:18.083115+00:00"
+    "cached_at": "2026-12-03T12:23:12.780203+00:00"
   },
   "an-evening-of-burlesque-cabaret-at-the-ritz": {
     "title": "An Evening of Fourplay",
@@ -1472,7 +1630,7 @@
     "runtime": "",
     "trailer_url": "",
     "imdb_id": "tt0238208",
-    "cached_at": "2026-12-02T07:43:18.165189+00:00"
+    "cached_at": "2026-12-03T12:23:13.332563+00:00"
   },
   "back-to-the-80s-with-riviera-dogs-2027": {
     "title": "Back to the 80s",
@@ -1491,7 +1649,25 @@
     "runtime": "6 min",
     "trailer_url": "",
     "imdb_id": "tt7110774",
-    "cached_at": "2026-12-02T07:43:18.767429+00:00"
+    "cached_at": "2026-12-03T12:23:13.374594+00:00"
+  },
+  "princess-live": {
+    "title": "オルケリア1st LIVE「PRINCESS RESONANCE」",
+    "overview": "",
+    "genres": [
+      "Music"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "",
+    "cast": "Azusa Aoi, Yuri Fujimoto, Azusa Tachibana, Akari Kito, Miku Ito",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dx3QjEbP5rqI46ohk150EOUizE1.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/dx3QjEbP5rqI46ohk150EOUizE1.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/fcDXMPIA2kcpT0k3KDckgqlGrYo.jpg",
+    "runtime": "",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:13.381365+00:00"
   },
   "the-history-of-soul-at-the-ritz": {
     "title": "The History of Concrete",
@@ -1510,7 +1686,43 @@
     "runtime": "101 min",
     "trailer_url": "https://www.youtube.com/watch?v=O05arcJjOd0",
     "imdb_id": "tt39150234",
-    "cached_at": "2026-12-02T07:43:18.834149+00:00"
+    "cached_at": "2026-12-03T12:23:13.539325+00:00"
+  },
+  "remake": {
+    "title": "Remake",
+    "overview": "The death of his son causes McElwee, an autobiographical filmmaker, to look back on his life’s work. He eventually turns to his archive of home movies. To what extent did his camera affect their relationship when Adrian was alive? To what extent does it define that relationship now that he is gone? Meanwhile, an effort to adapt McElwee’s first feature, Sherman’s March, into a work of fiction lurches along, giving the filmmaker another perspective from which to meditate on movie making and mortality.",
+    "genres": [
+      "Documentary"
+    ],
+    "vote_average": null,
+    "vote_count": 3,
+    "director": "Ross McElwee",
+    "cast": "Ross McElwee, Adrian McElwee, Charleen Swansea",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zcN0Sv43IKkp5jrr0kNgqSkkpOk.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/zcN0Sv43IKkp5jrr0kNgqSkkpOk.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/7Q2NBPXyK0hKnE7o58sPhQ0eTQ5.jpg",
+    "runtime": "116 min",
+    "trailer_url": "https://www.youtube.com/watch?v=m013fvFSPRI",
+    "imdb_id": "tt37660544",
+    "cached_at": "2026-12-03T12:23:13.582860+00:00"
+  },
+  "la-gradiva": {
+    "title": "La Gradiva",
+    "overview": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
+    "genres": [
+      "Drama"
+    ],
+    "vote_average": 7.191,
+    "vote_count": 68,
+    "director": "Marine Atlan",
+    "cast": "Colas Quignard, Antonia Buresi, Mitia Capellier-Audat, Suzanne Gerin, Hadya Fofana, Rouge Isaac",
+    "poster_url": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
+    "runtime": "145 min",
+    "trailer_url": "https://www.youtube.com/watch?v=5yY6V9MbEoE",
+    "imdb_id": "tt36107185",
+    "cached_at": "2026-12-03T12:23:13.908648+00:00"
   },
   "hounds-of-love-at-the-ritz": {
     "title": "Hounds of Love",
@@ -1530,59 +1742,27 @@
     "runtime": "108 min",
     "trailer_url": "https://www.youtube.com/watch?v=bEK7g7qXVx0",
     "imdb_id": "tt3896738",
-    "cached_at": "2026-12-02T07:43:19.084637+00:00"
+    "cached_at": "2026-12-03T12:23:14.053890+00:00"
   },
-  "the-great-british-bake-off-musical": {
-    "title": "The Great British Drought",
-    "overview": "Documentary from 1976 that explores the drought crisis of that year, going behind the scenes to discover its impact on farming, the landscape and industrial and domestic consumers.",
+  "fanny-and-alexander": {
+    "title": "Fanny and Alexander",
+    "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
     "genres": [
-      "Documentary"
+      "Fantasy",
+      "Drama",
+      "Mystery"
     ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "",
-    "cast": "Paul Vaughan",
-    "poster_url": "https://image.tmdb.org/t/p/w500/zacy0aLyBKtvsCCwx0zqLQ9jvnV.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/zacy0aLyBKtvsCCwx0zqLQ9jvnV.jpg",
-    "backdrop_url": "",
-    "runtime": "41 min",
-    "trailer_url": "",
-    "imdb_id": "tt2394481",
-    "cached_at": "2026-12-02T07:43:19.539373+00:00"
-  },
-  "coldplace-at-the-ritz": {
-    "title": "",
-    "overview": "",
-    "genres": [],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "",
-    "cast": "",
-    "poster_url": "",
-    "poster_large_url": "",
-    "backdrop_url": "",
-    "runtime": "",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:18.283165+00:00"
-  },
-  "mark-smith-antiques-expert-on-the-road": {
-    "title": "Mark Smith: Old Smudge",
-    "overview": "Mark Smith (Russell Howard's Good News) returns to Edinburgh with a new show and Lord have mercy is he excited. Expect to hear him cram as many funny, stupid and potentially dangerous observations into the show as possible on topics as diverse as bowling, going bowling, and do you like bowling? There's also a couple of dick jokes. In a nutshell then, something for everyone.",
-    "genres": [
-      "Comedy"
-    ],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "",
-    "cast": "",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8FojROZK2gTJfC1Tm9tvvhcPghn.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/8FojROZK2gTJfC1Tm9tvvhcPghn.jpg",
-    "backdrop_url": "",
-    "runtime": "",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:19.845291+00:00"
+    "vote_average": 7.8,
+    "vote_count": 935,
+    "director": "Ingmar Bergman",
+    "cast": "Pernilla Allwin, Bertil Guve, Jan Malmsjö, Ewa Fröling, Gunn Wållgren, Börje Ahlstedt",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hINIehr41DPZ4jB0aKoymGJML4.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/hINIehr41DPZ4jB0aKoymGJML4.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/8reX3CMog1QHqGoym2Esvuk5MnK.jpg",
+    "runtime": "188 min",
+    "trailer_url": "https://www.youtube.com/watch?v=UCXoXFdNa1o",
+    "imdb_id": "tt0083922",
+    "cached_at": "2026-12-03T12:23:14.123758+00:00"
   },
   "seann-walsh-this-is-torture": {
     "title": "Seann Walsh: Kiss",
@@ -1600,7 +1780,25 @@
     "runtime": "62 min",
     "trailer_url": "",
     "imdb_id": "tt19381772",
-    "cached_at": "2026-12-02T07:43:20.156586+00:00"
+    "cached_at": "2026-12-03T12:23:14.247851+00:00"
+  },
+  "mark-smith-antiques-expert-on-the-road": {
+    "title": "Mark Smith: Old Smudge",
+    "overview": "Mark Smith (Russell Howard's Good News) returns to Edinburgh with a new show and Lord have mercy is he excited. Expect to hear him cram as many funny, stupid and potentially dangerous observations into the show as possible on topics as diverse as bowling, going bowling, and do you like bowling? There's also a couple of dick jokes. In a nutshell then, something for everyone.",
+    "genres": [
+      "Comedy"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "",
+    "cast": "",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8FojROZK2gTJfC1Tm9tvvhcPghn.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/8FojROZK2gTJfC1Tm9tvvhcPghn.jpg",
+    "backdrop_url": "",
+    "runtime": "",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:14.847495+00:00"
   },
   "sixties-chartbusters": {
     "title": "The Sixties",
@@ -1618,7 +1816,41 @@
     "runtime": "52 min",
     "trailer_url": "",
     "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:20.413193+00:00"
+    "cached_at": "2026-12-03T12:23:15.119478+00:00"
+  },
+  "coldplace-at-the-ritz": {
+    "title": "",
+    "overview": "",
+    "genres": [],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "",
+    "cast": "",
+    "poster_url": "",
+    "poster_large_url": "",
+    "backdrop_url": "",
+    "runtime": "",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:13.581413+00:00"
+  },
+  "the-great-british-bake-off-musical": {
+    "title": "The Great British Drought",
+    "overview": "Documentary from 1976 that explores the drought crisis of that year, going behind the scenes to discover its impact on farming, the landscape and industrial and domestic consumers.",
+    "genres": [
+      "Documentary"
+    ],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "",
+    "cast": "Paul Vaughan",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zacy0aLyBKtvsCCwx0zqLQ9jvnV.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/zacy0aLyBKtvsCCwx0zqLQ9jvnV.jpg",
+    "backdrop_url": "",
+    "runtime": "41 min",
+    "trailer_url": "",
+    "imdb_id": "tt2394481",
+    "cached_at": "2026-12-03T12:23:15.555889+00:00"
   },
   "falmouth-soul-sensation-at-the-ritz": {
     "title": "Off The Radar, On The Stage: Music in Falmouth",
@@ -1637,7 +1869,23 @@
     "runtime": "20 min",
     "trailer_url": "",
     "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:20.734357+00:00"
+    "cached_at": "2026-12-03T12:23:15.643033+00:00"
+  },
+  "jive-aces-at-the-ritz": {
+    "title": "Jive",
+    "overview": "Former high school classmates bump into each other at S Jeffery Blvd and E 71st Street in South Shore. They discuss how their lives have changed since high school: one is a working class construction worker for US Steel, the other teaches at Horace Mann Public School and has political aspirations. The teacher now lives at 90th St and S Bennett Ave in Pill Hill, casually mentioning celebrity neighbors like Ernie Banks and Curtis Mayfield. The construction worker still lives on 43rd Street where they grew up. Includes shots of South Shore National Bank, The Way of the Cross Community Church, King James Lounge, a shop called Equinox selling water beds, Madam Queen Reader and Advisor, and the #5 CTA bus.",
+    "genres": [],
+    "vote_average": null,
+    "vote_count": 0,
+    "director": "Richard \"Ike\" Isaac",
+    "cast": "Jon Bowman, David McKnight",
+    "poster_url": "",
+    "poster_large_url": "",
+    "backdrop_url": "",
+    "runtime": "5 min",
+    "trailer_url": "",
+    "imdb_id": "",
+    "cached_at": "2026-12-03T12:23:15.772058+00:00"
   },
   "the-magic-of-the-bee-gees-at-the-ritz": {
     "title": "The Magic of Lemon Drops",
@@ -1655,25 +1903,7 @@
     "runtime": "84 min",
     "trailer_url": "https://www.youtube.com/watch?v=hrUz11J-ztU",
     "imdb_id": "tt33057274",
-    "cached_at": "2026-12-02T07:43:20.828395+00:00"
-  },
-  "country-superstars": {
-    "title": "Country",
-    "overview": "Jewell and Gil are farmers. They seem to be working against the odds, producing no financial surplus. Gil has lost hope of ever becoming prosperous, but Jewell decides to fight for her family.",
-    "genres": [
-      "Drama"
-    ],
-    "vote_average": 6.515,
-    "vote_count": 34,
-    "director": "Richard Pearce",
-    "cast": "Jessica Lange, Sam Shepard, Wilford Brimley, Matt Clark, Theresa Graham, Levi L. Knebel",
-    "poster_url": "https://image.tmdb.org/t/p/w500/2lcDRkDJVtFt06Z1oueZtobcJJz.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/2lcDRkDJVtFt06Z1oueZtobcJJz.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w780/wR9Ftexcr9dZ8FfsCiBLRwllF1f.jpg",
-    "runtime": "105 min",
-    "trailer_url": "https://www.youtube.com/watch?v=aCK9GhpAeJM",
-    "imdb_id": "tt0087091",
-    "cached_at": "2026-12-02T07:43:21.017232+00:00"
+    "cached_at": "2026-12-03T12:23:15.975966+00:00"
   },
   "neil-brand-presents-kings-of-silent-comedy": {
     "title": "Neil",
@@ -1692,23 +1922,7 @@
     "runtime": "90 min",
     "trailer_url": "",
     "imdb_id": "tt0482554",
-    "cached_at": "2026-12-02T07:43:21.414713+00:00"
-  },
-  "very-santana-at-the-ritz": {
-    "title": "Very",
-    "overview": "The second, of these companion films (interspersed by a \"Technicolor+ countdown\") introduces The Movies (Narrative Dramatic Scenes briefly flickering midst hypnogogic-painting) in addition to the closed-eye vision and language combination of Night Mulch. \"Subversive\" and \"Liberating\" are repeated, but \"Liberating\" actually seems to be withdrawing (zooming away) in the mixture of paints. To emphasize The Movies, these is a brief tribute to the actor Michael Caine. The resolution of these contesting 'force-fields; of visual thought (as I imagine them) is a sense of distinction of hypnagogic over and above Photography (or Picture-i. e. a collector of framed named things) as well as the words/names themselves.",
-    "genres": [],
-    "vote_average": null,
-    "vote_count": 1,
-    "director": "Stan Brakhage",
-    "cast": "",
-    "poster_url": "https://image.tmdb.org/t/p/w500/1YAy3EdSt95lx4CT6reFLmy7rG.jpg",
-    "poster_large_url": "https://image.tmdb.org/t/p/w780/1YAy3EdSt95lx4CT6reFLmy7rG.jpg",
-    "backdrop_url": "",
-    "runtime": "4 min",
-    "trailer_url": "",
-    "imdb_id": "tt0339857",
-    "cached_at": "2026-12-02T07:43:21.586336+00:00"
+    "cached_at": "2026-12-03T12:23:16.461449+00:00"
   },
   "the-sounds-of-rod-stewart": {
     "title": "The Sounds Of Insanity",
@@ -1726,23 +1940,7 @@
     "runtime": "7 min",
     "trailer_url": "",
     "imdb_id": "tt35349197",
-    "cached_at": "2026-12-02T07:43:21.589409+00:00"
-  },
-  "jive-aces-at-the-ritz": {
-    "title": "Jive",
-    "overview": "Former high school classmates bump into each other at S Jeffery Blvd and E 71st Street in South Shore. They discuss how their lives have changed since high school: one is a working class construction worker for US Steel, the other teaches at Horace Mann Public School and has political aspirations. The teacher now lives at 90th St and S Bennett Ave in Pill Hill, casually mentioning celebrity neighbors like Ernie Banks and Curtis Mayfield. The construction worker still lives on 43rd Street where they grew up. Includes shots of South Shore National Bank, The Way of the Cross Community Church, King James Lounge, a shop called Equinox selling water beds, Madam Queen Reader and Advisor, and the #5 CTA bus.",
-    "genres": [],
-    "vote_average": null,
-    "vote_count": 0,
-    "director": "Richard \"Ike\" Isaac",
-    "cast": "Jon Bowman, David McKnight",
-    "poster_url": "",
-    "poster_large_url": "",
-    "backdrop_url": "",
-    "runtime": "5 min",
-    "trailer_url": "",
-    "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:21.602473+00:00"
+    "cached_at": "2026-12-03T12:23:16.682849+00:00"
   },
   "can-you-catch-a-serial-killer": {
     "title": "Catch the Dog If You Can",
@@ -1760,7 +1958,41 @@
     "runtime": "96 min",
     "trailer_url": "",
     "imdb_id": "",
-    "cached_at": "2026-12-02T07:43:21.638160+00:00"
+    "cached_at": "2026-12-03T12:23:17.274788+00:00"
+  },
+  "country-superstars": {
+    "title": "Country",
+    "overview": "Jewell and Gil are farmers. They seem to be working against the odds, producing no financial surplus. Gil has lost hope of ever becoming prosperous, but Jewell decides to fight for her family.",
+    "genres": [
+      "Drama"
+    ],
+    "vote_average": 6.515,
+    "vote_count": 34,
+    "director": "Richard Pearce",
+    "cast": "Jessica Lange, Sam Shepard, Wilford Brimley, Matt Clark, Theresa Graham, Levi L. Knebel",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2lcDRkDJVtFt06Z1oueZtobcJJz.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/2lcDRkDJVtFt06Z1oueZtobcJJz.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/wR9Ftexcr9dZ8FfsCiBLRwllF1f.jpg",
+    "runtime": "105 min",
+    "trailer_url": "https://www.youtube.com/watch?v=aCK9GhpAeJM",
+    "imdb_id": "tt0087091",
+    "cached_at": "2026-12-03T12:23:17.311311+00:00"
+  },
+  "very-santana-at-the-ritz": {
+    "title": "Very",
+    "overview": "The second, of these companion films (interspersed by a \"Technicolor+ countdown\") introduces The Movies (Narrative Dramatic Scenes briefly flickering midst hypnogogic-painting) in addition to the closed-eye vision and language combination of Night Mulch. \"Subversive\" and \"Liberating\" are repeated, but \"Liberating\" actually seems to be withdrawing (zooming away) in the mixture of paints. To emphasize The Movies, these is a brief tribute to the actor Michael Caine. The resolution of these contesting 'force-fields; of visual thought (as I imagine them) is a sense of distinction of hypnagogic over and above Photography (or Picture-i. e. a collector of framed named things) as well as the words/names themselves.",
+    "genres": [],
+    "vote_average": null,
+    "vote_count": 1,
+    "director": "Stan Brakhage",
+    "cast": "",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1YAy3EdSt95lx4CT6reFLmy7rG.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/1YAy3EdSt95lx4CT6reFLmy7rG.jpg",
+    "backdrop_url": "",
+    "runtime": "4 min",
+    "trailer_url": "",
+    "imdb_id": "tt0339857",
+    "cached_at": "2026-12-03T12:23:17.369779+00:00"
   },
   "once-in-a-lifetime-visionaries-of-the-80s": {
     "title": "Once in a Lifetime",
@@ -1780,6 +2012,26 @@
     "runtime": "96 min",
     "trailer_url": "https://www.youtube.com/watch?v=OLD7UETXPY0",
     "imdb_id": "tt0110730",
-    "cached_at": "2026-12-02T07:43:22.462546+00:00"
+    "cached_at": "2026-12-03T12:23:17.522463+00:00"
+  },
+  "morgan-wallen-at-the-ritz": {
+    "title": "Morgan",
+    "overview": "A corporate risk-management consultant must determine whether or not to terminate an artificial being's life that was made in a laboratory environment.",
+    "genres": [
+      "Horror",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "vote_average": 5.828,
+    "vote_count": 1677,
+    "director": "Luke Scott",
+    "cast": "Kate Mara, Anya Taylor-Joy, Toby Jones, Rose Leslie, Boyd Holbrook, Michelle Yeoh",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iqEFG5ldyeLIFPp7mMI7ZmS7Upm.jpg",
+    "poster_large_url": "https://image.tmdb.org/t/p/w780/iqEFG5ldyeLIFPp7mMI7ZmS7Upm.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/uub6fTaLGatAvbXHYVn3yZOgedb.jpg",
+    "runtime": "92 min",
+    "trailer_url": "https://www.youtube.com/watch?v=rqmHSR0bFU8",
+    "imdb_id": "tt4520364",
+    "cached_at": "2026-12-03T12:23:18.355782+00:00"
   }
 }

@@ -9,8 +9,25 @@ X-WR-CALNAME:Merlin Flora Cinema Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Flora Cinema
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
+UID:400533bf1d98fe64a79c63901327015b5fe3ed83@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Hail Mary @ Merlin Helston
+DESCRIPTION:Hail Mary (2h 33min)\nThriller\, Crime\, Mystery\, Action\n\nMa
+ dhu\, a school bus driver in Kochi\, whose peaceful life takes an unexpect
+ ed turn when the Kerala Police reopen a 23-year-old cold case involving a 
+ missing girl.\n\nStarring: Kunchacko Boban\, Suraj Venjaramoodu\, Jagadish
+ \, Hakkim Shajahan\, Suhasini Maniratnam\, Vinay Forrt\n\nFilm release at 
+ Merlin Cinemas Helston\nBook tickets: /film/hail-mary\n\nFilm details: htt
+ ps://evenwebb.github.io/merlin-cinemas/films/hail-mary.html
+LOCATION:Merlin Cinemas Helston
+URL:/film/hail-mary
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:8601d06fcda3f6018da15a590b9608377d5b437f@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Tabby McTat & Stick Man @ Merlin Helston
@@ -29,7 +46,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:31f704160e76cb5f3c01020887e6b82e09bfc672@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Dune: Part Three @ Merlin Helston
@@ -50,8 +67,26 @@ URL:/film/dune-part-three
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:41c362fff0df6d6ba312659864fcefd271a87de1@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Avengers: Doomsday 3D @ Merlin Helston
+DESCRIPTION:Avengers: Doomsday 3D (2h 31min)\nScience Fiction\, Action\, Ad
+ venture\n\nBeloved heroes from three distinct universes are set on a deadl
+ y collision course and face an existential threat unlike anything they've 
+ ever encountered.\n\nStarring: Robert Downey Jr.\, Chris Evans\, Chris Hem
+ sworth\, Pedro Pascal\, Paul Rudd\, Anthony Mackie\n\nFilm release at Merl
+ in Cinemas Helston\nBook tickets: /film/avengers-doomsday-3d\n\nFilm detai
+ ls: https://evenwebb.github.io/merlin-cinemas/films/avengers-doomsday-3d.h
+ tml
+LOCATION:Merlin Cinemas Helston
+URL:/film/avengers-doomsday-3d
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:0da83b95a4049cdfa59d0eac8f8a67dc78fd1547@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ Merlin Helston
@@ -68,7 +103,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:37b1c806bc62fb2078a269e1ac87fb41ad78c447@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Athimanoharam @ Merlin Helston
@@ -85,7 +120,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:25090d4d2afd69d67f7a226008a3d07d95bd60fc@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Jumanji: Open World @ Merlin Helston
@@ -103,7 +138,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:649ee6b90200a4f1c98ff00bcf0157536b16b2ab@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Angry Birds Movie 3 @ Merlin Helston
@@ -120,23 +155,23 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d659f355d194e500f19763c149a8c0a3cb309915@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin Helston
-DESCRIPTION:Werwulf (2h)\nHorror\, Fantasy\n\nA harrowing tale of devotion\
- , damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily
- -Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Ar
- zoni\n\nFilm release at Merlin Cinemas Helston\nBook tickets: /film/werwul
- f\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/werwulf
- .html
+DESCRIPTION:Werwulf (2h 1min)\nHorror\, Fantasy\n\nA harrowing tale of devo
+ tion\, damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\,
+  Lily-Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vid
+ al Arzoni\n\nFilm release at Merlin Cinemas Helston\nBook tickets: /film/w
+ erwulf\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/we
+ rwulf.html
 LOCATION:Merlin Cinemas Helston
 URL:/film/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1a6de8202bc7135245cb0c9ece3a2bcbb7b07e0b@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin Helston
@@ -153,7 +188,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:49362046e271902bb2decbaf988771064939a423@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin Helston
@@ -172,7 +207,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7259392300b1c28a6c0cc5a7957236829c3b4203@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin Helston
@@ -190,7 +225,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:23d76addc724dfcb11c48b837d87b4b8d9bf5867@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin Helston
@@ -207,7 +242,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:07bb5268f8f1eb76ab90609e41af176f44ac972d@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin Helston
@@ -226,7 +261,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2aceb94f566ce03efe482ab959cdc95c36e4e5bf@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin Helston
@@ -243,7 +278,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:74b0395ebb5227ec8518184d239e8024bc69737b@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin Helston
@@ -261,7 +296,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:17d31bada314af5a7ee9cacde7b9d80aaee79312@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin Helston
@@ -279,8 +314,26 @@ URL:/film/ice-age-boiling-point
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:1035a0085136d8cd9ecb5a54f82ce106106da75c@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Tender Loving Care @ Merlin Helston
+DESCRIPTION:Tender Loving Care (1h 48min)\nDrama\, Comedy\n\nAmy\, a govern
+ ment child protection worker\, moves back with her upbeat best friend Rosi
+ e\, a social services officer facing daily anger and resentment. Amy's agi
+ ng parents worry about her happiness while dealing with their own crisis.\
+ n\nStarring: Marion Bailey\, Paul Jesson\, Kate O'Flynn\, Alice Bailey Joh
+ nson\, Tilly Vosburgh\, Alan Williams\n\nFilm release at Merlin Cinemas He
+ lston\nBook tickets: /film/tender-loving-care\n\nFilm details: https://eve
+ nwebb.github.io/merlin-cinemas/films/tender-loving-care.html
+LOCATION:Merlin Cinemas Helston
+URL:/film/tender-loving-care
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:c79de4af1c285751ce2ff5a9ce3ed1176f311883@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin Helston
@@ -298,7 +351,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c5a9eac3a826b2a1cdd93892b0464523b737f28c@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin Helston
@@ -317,8 +370,27 @@ URL:/film/cocomelon-the-movie
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:e3f0365a51d1acb842d9702c936bcea27cee8bde@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:K-Pop: The Debut @ Merlin Helston
+DESCRIPTION:K-Pop: The Debut\nMusic\, Comedy\n\nLizzy Lee\, a young Korean-
+ American woman\, has spent her life following the path her family chose fo
+ r her\, but when she earns a spot in a globally televised competition to f
+ orm the next K-pop girl group\, she travels to Seoul\, South Korea\, to pu
+ rsue the dream she must still keep hidden.\n\nStarring: Ji-young Yoo\, Eri
+ c Nam\, Tony Revolori\, Yoo Ji-tae\, Kang So-ra\, Renata Vaca\n\nFilm rele
+ ase at Merlin Cinemas Helston\nBook tickets: /film/kpop-the-debut\n\nFilm 
+ details: https://evenwebb.github.io/merlin-cinemas/films/k-pop-the-debut.h
+ tml
+LOCATION:Merlin Cinemas Helston
+URL:/film/kpop-the-debut
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:8ac5a7ff9da920f14f5776b940b9d97ba9f6da8c@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin Helston
@@ -338,7 +410,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b78e5dcca678f131d0fc7c8880a1c76c2b73dd15@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin Helston
@@ -357,10 +429,10 @@ URL:/film/the-exorcist-martyrs
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:33f522b2327a82eed47e445434389e57c1b3179a@merlin-cinemas
-DTSTAMP:20261202T074322Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
+UID:47e06ace606841351ba86ac3bbcdc094d4ac37af@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone @ Merlin Helston
 DESCRIPTION:Not Alone\nAnimation\, Comedy\, Family\, Romance\, Science Fict
  ion\n\nWhile preparing for a revolutionary space launch\, an introverted r
@@ -375,8 +447,26 @@ URL:/film/not-alone
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:f37f81e80a9bccc0e6773e2bdf29809ec7d37964@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Star Wars: Starfighter @ Merlin Helston
+DESCRIPTION:Star Wars: Starfighter\nScience Fiction\, Adventure\, Action\n\
+ nWhen cynical rogue Kade Auberon is confronted by his mysterious past\, he
+  is hurled into a dangerous adventure across the galaxy that puts him on a
+  crash course with destiny.\n\nStarring: Ryan Gosling\, Flynn Gray\, Mia G
+ oth\, Matt Smith\, Aaron Pierre\, Jamael Westman\n\nFilm release at Merlin
+  Cinemas Helston\nBook tickets: /film/star-wars-starfighter\n\nFilm detail
+ s: https://evenwebb.github.io/merlin-cinemas/films/star-wars-starfighter.h
+ tml
+LOCATION:Merlin Cinemas Helston
+URL:/film/star-wars-starfighter
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:7063fdf94bc2707441d0f909c4d39fd9791ea40c@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin Helston

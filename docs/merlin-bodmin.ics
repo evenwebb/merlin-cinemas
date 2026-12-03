@@ -9,8 +9,25 @@ X-WR-CALNAME:Merlin Capitol Cinema Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Capitol Cinema
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
+UID:06202c6d1146324c8638f9463206d5244ca844bd@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Hail Mary @ Merlin Bodmin
+DESCRIPTION:Hail Mary (2h 33min)\nThriller\, Crime\, Mystery\, Action\n\nMa
+ dhu\, a school bus driver in Kochi\, whose peaceful life takes an unexpect
+ ed turn when the Kerala Police reopen a 23-year-old cold case involving a 
+ missing girl.\n\nStarring: Kunchacko Boban\, Suraj Venjaramoodu\, Jagadish
+ \, Hakkim Shajahan\, Suhasini Maniratnam\, Vinay Forrt\n\nFilm release at 
+ Merlin Cinemas Bodmin\nBook tickets: /film/hail-mary\n\nFilm details: http
+ s://evenwebb.github.io/merlin-cinemas/films/hail-mary.html
+LOCATION:Merlin Cinemas Bodmin
+URL:/film/hail-mary
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:432aa4c5139039c53a6f6ea5ab70177fd4af0be9@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Tabby McTat & Stick Man @ Merlin Bodmin
@@ -28,7 +45,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:10fab4e0554c825b1d237d6d273b03a3262bce76@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Dune: Part Three @ Merlin Bodmin
@@ -49,8 +66,26 @@ URL:/film/dune-part-three
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:1dfa79e55e5238e4c200dfc39851e2855e339ff9@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Avengers: Doomsday 3D @ Merlin Bodmin
+DESCRIPTION:Avengers: Doomsday 3D (2h 31min)\nScience Fiction\, Action\, Ad
+ venture\n\nBeloved heroes from three distinct universes are set on a deadl
+ y collision course and face an existential threat unlike anything they've 
+ ever encountered.\n\nStarring: Robert Downey Jr.\, Chris Evans\, Chris Hem
+ sworth\, Pedro Pascal\, Paul Rudd\, Anthony Mackie\n\nFilm release at Merl
+ in Cinemas Bodmin\nBook tickets: /film/avengers-doomsday-3d\n\nFilm detail
+ s: https://evenwebb.github.io/merlin-cinemas/films/avengers-doomsday-3d.ht
+ ml
+LOCATION:Merlin Cinemas Bodmin
+URL:/film/avengers-doomsday-3d
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:8bcde4a29b6f26e28e4bc7ccf40812c1b1ce089f@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ Merlin Bodmin
@@ -67,7 +102,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:280d3ba85536a4fecc99776a114418257f522f58@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ Merlin Bodmin
@@ -85,7 +120,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:52a1b51e3ea621c9d3d68a1124fddce04b13d5c7@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Athimanoharam @ Merlin Bodmin
@@ -102,7 +137,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0b0b5ebcdb1186a66b24f8e2782905316885b7c0@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Angry Birds Movie 3 @ Merlin Bodmin
@@ -119,23 +154,23 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d79fc68550efe38b20a230592fe7dc12ab4df3f5@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin Bodmin
-DESCRIPTION:Werwulf (2h)\nHorror\, Fantasy\n\nA harrowing tale of devotion\
- , damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily
- -Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Ar
- zoni\n\nFilm release at Merlin Cinemas Bodmin\nBook tickets: /film/werwulf
- \n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/werwulf.
- html
+DESCRIPTION:Werwulf (2h 1min)\nHorror\, Fantasy\n\nA harrowing tale of devo
+ tion\, damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\,
+  Lily-Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vid
+ al Arzoni\n\nFilm release at Merlin Cinemas Bodmin\nBook tickets: /film/we
+ rwulf\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/wer
+ wulf.html
 LOCATION:Merlin Cinemas Bodmin
 URL:/film/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:dc1a501c20f05a1b8bc32ed9ed6514ad5ccb9e10@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin Bodmin
@@ -152,7 +187,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f1e6d04939b0bf86f20d1ea1393a8eace2007603@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin Bodmin
@@ -171,7 +206,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:fb0e4f8771912d66e49f971ea4f2c274e4e6c3b6@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin Bodmin
@@ -189,7 +224,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8511c95e5723405a378f64cc82aecf32ffc2d1d9@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin Bodmin
@@ -206,7 +241,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ae950e5e0addb39e3f7628d3e365acba3ce2233b@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin Bodmin
@@ -225,7 +260,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b547f008eb6359cde11ec795253cd45c3bc54b88@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin Bodmin
@@ -242,7 +277,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:99847bb065ca31a0430303046006df01ffc1a882@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin Bodmin
@@ -260,7 +295,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7daa320f6b36cc8182f8f078ed4c10ba62927593@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin Bodmin
@@ -278,8 +313,26 @@ URL:/film/ice-age-boiling-point
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:63e597c2b388727a62c6a556c358ae3c6917ac46@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Tender Loving Care @ Merlin Bodmin
+DESCRIPTION:Tender Loving Care (1h 48min)\nDrama\, Comedy\n\nAmy\, a govern
+ ment child protection worker\, moves back with her upbeat best friend Rosi
+ e\, a social services officer facing daily anger and resentment. Amy's agi
+ ng parents worry about her happiness while dealing with their own crisis.\
+ n\nStarring: Marion Bailey\, Paul Jesson\, Kate O'Flynn\, Alice Bailey Joh
+ nson\, Tilly Vosburgh\, Alan Williams\n\nFilm release at Merlin Cinemas Bo
+ dmin\nBook tickets: /film/tender-loving-care\n\nFilm details: https://even
+ webb.github.io/merlin-cinemas/films/tender-loving-care.html
+LOCATION:Merlin Cinemas Bodmin
+URL:/film/tender-loving-care
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:45a5aace4c9cc331a8a3da5120950a60b628851a@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin Bodmin
@@ -297,7 +350,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:95bf23e2468df428f9da9502ada529cc57c10c1d@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin Bodmin
@@ -316,8 +369,27 @@ URL:/film/cocomelon-the-movie
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:bfb380d749669ae530a0c32bac04028c6e4c99fc@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:K-Pop: The Debut @ Merlin Bodmin
+DESCRIPTION:K-Pop: The Debut\nMusic\, Comedy\n\nLizzy Lee\, a young Korean-
+ American woman\, has spent her life following the path her family chose fo
+ r her\, but when she earns a spot in a globally televised competition to f
+ orm the next K-pop girl group\, she travels to Seoul\, South Korea\, to pu
+ rsue the dream she must still keep hidden.\n\nStarring: Ji-young Yoo\, Eri
+ c Nam\, Tony Revolori\, Yoo Ji-tae\, Kang So-ra\, Renata Vaca\n\nFilm rele
+ ase at Merlin Cinemas Bodmin\nBook tickets: /film/kpop-the-debut\n\nFilm d
+ etails: https://evenwebb.github.io/merlin-cinemas/films/k-pop-the-debut.ht
+ ml
+LOCATION:Merlin Cinemas Bodmin
+URL:/film/kpop-the-debut
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:09c5fb59cc77e579c80569b6e637b63dba95d988@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin Bodmin
@@ -337,7 +409,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:781717feb073ed59fc43ffd92a08aadfeeb72c87@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin Bodmin
@@ -356,10 +428,10 @@ URL:/film/the-exorcist-martyrs
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:793c2b92173291fa4c96e58256f17bb238d1c5ef@merlin-cinemas
-DTSTAMP:20261202T074322Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
+UID:1f093bc26540e2165955e7c4f71a2eecb43acab9@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone @ Merlin Bodmin
 DESCRIPTION:Not Alone\nAnimation\, Comedy\, Family\, Romance\, Science Fict
  ion\n\nWhile preparing for a revolutionary space launch\, an introverted r
@@ -374,8 +446,26 @@ URL:/film/not-alone
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:2d08b09a0443a0404c10db61d6a5bf6f47c81c19@merlin-cinemas
+DTSTAMP:20261203T122318Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Star Wars: Starfighter @ Merlin Bodmin
+DESCRIPTION:Star Wars: Starfighter\nScience Fiction\, Adventure\, Action\n\
+ nWhen cynical rogue Kade Auberon is confronted by his mysterious past\, he
+  is hurled into a dangerous adventure across the galaxy that puts him on a
+  crash course with destiny.\n\nStarring: Ryan Gosling\, Flynn Gray\, Mia G
+ oth\, Matt Smith\, Aaron Pierre\, Jamael Westman\n\nFilm release at Merlin
+  Cinemas Bodmin\nBook tickets: /film/star-wars-starfighter\n\nFilm details
+ : https://evenwebb.github.io/merlin-cinemas/films/star-wars-starfighter.ht
+ ml
+LOCATION:Merlin Cinemas Bodmin
+URL:/film/star-wars-starfighter
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:f81502369971baef9ea68e30b37fc92b24468cc3@merlin-cinemas
-DTSTAMP:20261202T074322Z
+DTSTAMP:20261203T122318Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin Bodmin
