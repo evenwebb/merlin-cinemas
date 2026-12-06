@@ -10,7 +10,7 @@ X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Capitol Cinema
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:06202c6d1146324c8638f9463206d5244ca844bd@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Hail Mary @ Merlin Bodmin
@@ -27,7 +27,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:432aa4c5139039c53a6f6ea5ab70177fd4af0be9@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Tabby McTat & Stick Man @ Merlin Bodmin
@@ -45,7 +45,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:10fab4e0554c825b1d237d6d273b03a3262bce76@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Dune: Part Three @ Merlin Bodmin
@@ -67,7 +67,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:1dfa79e55e5238e4c200dfc39851e2855e339ff9@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday 3D @ Merlin Bodmin
@@ -85,7 +85,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8bcde4a29b6f26e28e4bc7ccf40812c1b1ce089f@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ Merlin Bodmin
@@ -102,7 +102,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:280d3ba85536a4fecc99776a114418257f522f58@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ Merlin Bodmin
@@ -120,7 +120,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:52a1b51e3ea621c9d3d68a1124fddce04b13d5c7@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Athimanoharam @ Merlin Bodmin
@@ -137,40 +137,39 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0b0b5ebcdb1186a66b24f8e2782905316885b7c0@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Angry Birds Movie 3 @ Merlin Bodmin
 DESCRIPTION:The Angry Birds Movie 3 (1h 36min)\nAdventure\, Animation\, Com
- edy\, Family\n\nRed faces his greatest challenge yet—surviving fatherhood…
-  while saving the world.\n\nStarring: Jason Sudeikis\, Josh Gad\, Danny Mc
- Bride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFilm release at Merl
- in Cinemas Bodmin\nBook tickets: /film/the-angry-birds-movie-3\n\nFilm det
- ails: https://evenwebb.github.io/merlin-cinemas/films/the-angry-birds-movi
- e-3.html
+ edy\, Family\, Science Fiction\n\nRed faces his greatest challenge yet—sur
+ viving fatherhood… while saving the world.\n\nStarring: Jason Sudeikis\, J
+ osh Gad\, Danny McBride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFi
+ lm release at Merlin Cinemas Bodmin\nBook tickets: /film/the-angry-birds-m
+ ovie-3\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/th
+ e-angry-birds-movie-3.html
 LOCATION:Merlin Cinemas Bodmin
 URL:/film/the-angry-birds-movie-3
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d79fc68550efe38b20a230592fe7dc12ab4df3f5@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin Bodmin
-DESCRIPTION:Werwulf (2h 1min)\nHorror\, Fantasy\n\nA harrowing tale of devo
- tion\, damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\,
-  Lily-Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vid
- al Arzoni\n\nFilm release at Merlin Cinemas Bodmin\nBook tickets: /film/we
- rwulf\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/wer
- wulf.html
+DESCRIPTION:Werwulf\nHorror\, Fantasy\n\nA harrowing tale of devotion\, dam
+ nation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-Rose
+  Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Arzoni\
+ n\nFilm release at Merlin Cinemas Bodmin\nBook tickets: /film/werwulf\n\nF
+ ilm details: https://evenwebb.github.io/merlin-cinemas/films/werwulf.html
 LOCATION:Merlin Cinemas Bodmin
 URL:/film/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:dc1a501c20f05a1b8bc32ed9ed6514ad5ccb9e10@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin Bodmin
@@ -187,7 +186,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f1e6d04939b0bf86f20d1ea1393a8eace2007603@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin Bodmin
@@ -206,25 +205,25 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:fb0e4f8771912d66e49f971ea4f2c274e4e6c3b6@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin Bodmin
-DESCRIPTION:Children Of Blood And Bone (2h 26min)\nFantasy\, Adventure\n\nI
- n the world of Orïsha\, a young woman goes on a quest to reclaim the magic
-  that was violently stolen from her people. She and her brother ally with 
- the daughter and son of the king to fight back against his brutal rule.\n\
- nStarring: Thuso Mbedu\, Damson Idris\, Amandla Stenberg\, Tosin Cole\, Vi
- ola Davis\, Cynthia Erivo\n\nFilm release at Merlin Cinemas Bodmin\nBook t
- ickets: /film/children-of-blood-and-bone\n\nFilm details: https://evenwebb
- .github.io/merlin-cinemas/films/children-of-blood-and-bone.html
+DESCRIPTION:Children Of Blood And Bone (2h 26min)\nFantasy\, Adventure\, Ac
+ tion\n\nIn the world of Orïsha\, a young woman goes on a quest to reclaim 
+ the magic that was violently stolen from her people. She and her brother a
+ lly with the daughter and son of the king to fight back against his brutal
+  rule.\n\nStarring: Thuso Mbedu\, Damson Idris\, Amandla Stenberg\, Tosin 
+ Cole\, Viola Davis\, Cynthia Erivo\n\nFilm release at Merlin Cinemas Bodmi
+ n\nBook tickets: /film/children-of-blood-and-bone\n\nFilm details: https:/
+ /evenwebb.github.io/merlin-cinemas/films/children-of-blood-and-bone.html
 LOCATION:Merlin Cinemas Bodmin
 URL:/film/children-of-blood-and-bone
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8511c95e5723405a378f64cc82aecf32ffc2d1d9@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin Bodmin
@@ -241,7 +240,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ae950e5e0addb39e3f7628d3e365acba3ce2233b@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin Bodmin
@@ -260,7 +259,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b547f008eb6359cde11ec795253cd45c3bc54b88@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin Bodmin
@@ -277,7 +276,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:99847bb065ca31a0430303046006df01ffc1a882@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin Bodmin
@@ -295,7 +294,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7daa320f6b36cc8182f8f078ed4c10ba62927593@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin Bodmin
@@ -314,7 +313,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:63e597c2b388727a62c6a556c358ae3c6917ac46@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tender Loving Care @ Merlin Bodmin
@@ -332,7 +331,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:45a5aace4c9cc331a8a3da5120950a60b628851a@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin Bodmin
@@ -350,7 +349,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:95bf23e2468df428f9da9502ada529cc57c10c1d@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin Bodmin
@@ -370,7 +369,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb380d749669ae530a0c32bac04028c6e4c99fc@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:K-Pop: The Debut @ Merlin Bodmin
@@ -389,7 +388,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:09c5fb59cc77e579c80569b6e637b63dba95d988@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin Bodmin
@@ -409,7 +408,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:781717feb073ed59fc43ffd92a08aadfeeb72c87@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin Bodmin
@@ -429,7 +428,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1f093bc26540e2165955e7c4f71a2eecb43acab9@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone @ Merlin Bodmin
@@ -447,7 +446,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:2d08b09a0443a0404c10db61d6a5bf6f47c81c19@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Star Wars: Starfighter @ Merlin Bodmin
@@ -465,7 +464,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f81502369971baef9ea68e30b37fc92b24468cc3@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin Bodmin

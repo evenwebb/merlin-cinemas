@@ -10,7 +10,7 @@ X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Royal Cinema
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:42eca5ea853d466fc19755e75ecec923dce3ae52@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Hail Mary @ Merlin St Ives
@@ -27,7 +27,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0fd51a3463448156535ce837d73bba85ab66ccc4@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Tabby McTat & Stick Man @ Merlin St Ives
@@ -46,7 +46,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:21414c5c66c66355e2194c4a91f41ad2d7c18f8d@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Dune: Part Three @ Merlin St Ives
@@ -68,7 +68,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:87a7ff2cce9913cb8e42d24fda1cefcfcde2a4b8@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday 3D @ Merlin St Ives
@@ -86,7 +86,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b1f83522f97e174b34e4c54fb2be2db280ff4e0b@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Avengers: Doomsday @ Merlin St Ives
@@ -103,7 +103,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:38c2077933fad46cb1d7c5efa68f0d6ae4ec3ca4@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Athimanoharam @ Merlin St Ives
@@ -120,7 +120,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:450dbc36c40d10940f65ab93325c567a04509de6@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Jumanji: Open World @ Merlin St Ives
@@ -138,40 +138,39 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3a6030ec0e93a2ae403dcf2f7ee79610336c700d@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Angry Birds Movie 3 @ Merlin St Ives
 DESCRIPTION:The Angry Birds Movie 3 (1h 36min)\nAdventure\, Animation\, Com
- edy\, Family\n\nRed faces his greatest challenge yet—surviving fatherhood…
-  while saving the world.\n\nStarring: Jason Sudeikis\, Josh Gad\, Danny Mc
- Bride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFilm release at Merl
- in Cinemas St Ives\nBook tickets: /film/the-angry-birds-movie-3\n\nFilm de
- tails: https://evenwebb.github.io/merlin-cinemas/films/the-angry-birds-mov
- ie-3.html
+ edy\, Family\, Science Fiction\n\nRed faces his greatest challenge yet—sur
+ viving fatherhood… while saving the world.\n\nStarring: Jason Sudeikis\, J
+ osh Gad\, Danny McBride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFi
+ lm release at Merlin Cinemas St Ives\nBook tickets: /film/the-angry-birds-
+ movie-3\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/t
+ he-angry-birds-movie-3.html
 LOCATION:Merlin Cinemas St Ives
 URL:/film/the-angry-birds-movie-3
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d4bfe33cacaf4f83a47a31e1ffcc9165df791729@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin St Ives
-DESCRIPTION:Werwulf (2h 1min)\nHorror\, Fantasy\n\nA harrowing tale of devo
- tion\, damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\,
-  Lily-Rose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vid
- al Arzoni\n\nFilm release at Merlin Cinemas St Ives\nBook tickets: /film/w
- erwulf\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/we
- rwulf.html
+DESCRIPTION:Werwulf\nHorror\, Fantasy\n\nA harrowing tale of devotion\, dam
+ nation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-Rose
+  Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Arzoni\
+ n\nFilm release at Merlin Cinemas St Ives\nBook tickets: /film/werwulf\n\n
+ Film details: https://evenwebb.github.io/merlin-cinemas/films/werwulf.html
 LOCATION:Merlin Cinemas St Ives
 URL:/film/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:4bb332226bb50396c630764bcc0719d2eedcd142@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin St Ives
@@ -188,7 +187,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:02f6b5e34c7257a2282eb8b5a378f178dc53ab6f@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin St Ives
@@ -207,25 +206,25 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8298e03f99b4b00f0fee050ca7a30443757599cf@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin St Ives
-DESCRIPTION:Children Of Blood And Bone (2h 26min)\nFantasy\, Adventure\n\nI
- n the world of Orïsha\, a young woman goes on a quest to reclaim the magic
-  that was violently stolen from her people. She and her brother ally with 
- the daughter and son of the king to fight back against his brutal rule.\n\
- nStarring: Thuso Mbedu\, Damson Idris\, Amandla Stenberg\, Tosin Cole\, Vi
- ola Davis\, Cynthia Erivo\n\nFilm release at Merlin Cinemas St Ives\nBook 
- tickets: /film/children-of-blood-and-bone\n\nFilm details: https://evenweb
- b.github.io/merlin-cinemas/films/children-of-blood-and-bone.html
+DESCRIPTION:Children Of Blood And Bone (2h 26min)\nFantasy\, Adventure\, Ac
+ tion\n\nIn the world of Orïsha\, a young woman goes on a quest to reclaim 
+ the magic that was violently stolen from her people. She and her brother a
+ lly with the daughter and son of the king to fight back against his brutal
+  rule.\n\nStarring: Thuso Mbedu\, Damson Idris\, Amandla Stenberg\, Tosin 
+ Cole\, Viola Davis\, Cynthia Erivo\n\nFilm release at Merlin Cinemas St Iv
+ es\nBook tickets: /film/children-of-blood-and-bone\n\nFilm details: https:
+ //evenwebb.github.io/merlin-cinemas/films/children-of-blood-and-bone.html
 LOCATION:Merlin Cinemas St Ives
 URL:/film/children-of-blood-and-bone
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f47417c004070110be70121a7a40fa015eb08b9e@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin St Ives
@@ -242,7 +241,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e92b48c68670cad301261ad80a633ab0418898df@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin St Ives
@@ -261,7 +260,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:55d1bf707e8638d3f21004c72aa4e47cbd78e84d@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin St Ives
@@ -278,7 +277,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:94a319b36f10b3c618f50fa99a5ba5f57501dc43@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin St Ives
@@ -296,7 +295,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0323aa856284e917102e1b80162e1264280ee124@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin St Ives
@@ -315,7 +314,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:69b3c720ce32d680d889a97884395ab976c4f0a1@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tender Loving Care @ Merlin St Ives
@@ -333,7 +332,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d83af613eb273bb8df30da040644eda56e15bb@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin St Ives
@@ -351,7 +350,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:db86d5d3b895010f1967339d96e6a941cc66f4fd@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin St Ives
@@ -371,7 +370,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6fb607b750870b8ec4bee9bcc5af07ce7379f85d@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:K-Pop: The Debut @ Merlin St Ives
@@ -390,7 +389,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:932cb52073973afa60ea3de90e6b4845dfd1f70d@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin St Ives
@@ -410,7 +409,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:291e2fe82d9df10190545b8ec0428c716ef9de46@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin St Ives
@@ -430,7 +429,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:74b031a8250683cbccd5a383b81e78b23b6f850a@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone @ Merlin St Ives
@@ -448,7 +447,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:ad089eeb0e744c71b97caadcdbe4bca40cd5b8c2@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Star Wars: Starfighter @ Merlin St Ives
@@ -466,7 +465,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6fe743caa88efd15ba5612b7b55d39f3595b3c33@merlin-cinemas
-DTSTAMP:20261205T184148Z
+DTSTAMP:20261206T183657Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin St Ives
