@@ -10,7 +10,7 @@ X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Regal Cinema & Theatre
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 UID:3ca41c4d5fc6f819e046fac13577a9e720ec7594@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Hail Mary @ Merlin Redruth
@@ -27,7 +27,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9bacb90fe7faf3d040686cec39185318847e0da3@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Tabby McTat & Stick Man @ Merlin Redruth
@@ -45,65 +45,8 @@ URL:/film/tabby-mctat-and-stick-man-toddler-cinema
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:dba45d8d1c58087df29e2068491aa7ceb825d36a@merlin-cinemas
-DTSTAMP:20261206T183657Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Dune: Part Three @ Merlin Redruth
-DESCRIPTION:Dune: Part Three (2h 31min)\nScience Fiction\, Adventure\n\nNea
- rly two decades after he seized control of the Imperium\, Paul Atreides is
-  now a ruthless Emperor\, and must face the consequences of his reign as o
- ld allies return\, terrifying new threats emerge\, and betrayal lurks in e
- very shadow. Haunted by visions of Imperial collapse and the reappearance 
- of his long-lost love\, Paul is drawn into a sweeping conspiracy\, with Ch
- ani at the heart of its unfolding mystery. As enemies close in\, Paul must
-  confront the true cost of power and the fate of those he loves the most.\
- n\nStarring: Timothée Chalamet\, Zendaya\, Jason Momoa\, Florence Pugh\, R
- ebecca Ferguson\, Isaach de Bankolé\n\nFilm release at Merlin Cinemas Redr
- uth\nBook tickets: /film/dune-part-three\n\nFilm details: https://evenwebb
- .github.io/merlin-cinemas/films/dune-part-three.html
-LOCATION:Merlin Cinemas Redruth
-URL:/film/dune-part-three
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:8ccb47db6d91a1e6a4c63a91922b10306f90315a@merlin-cinemas
-DTSTAMP:20261206T183657Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Avengers: Doomsday 3D @ Merlin Redruth
-DESCRIPTION:Avengers: Doomsday 3D (2h 32min)\nScience Fiction\, Action\, Ad
- venture\n\nBeloved heroes from three distinct universes are set on a deadl
- y collision course and face an existential threat unlike anything they've 
- ever encountered.\n\nStarring: Robert Downey Jr.\, Chris Evans\, Chris Hem
- sworth\, Pedro Pascal\, Paul Rudd\, Anthony Mackie\n\nFilm release at Merl
- in Cinemas Redruth\nBook tickets: /film/avengers-doomsday-3d\n\nFilm detai
- ls: https://evenwebb.github.io/merlin-cinemas/films/avengers-doomsday-3d.h
- tml
-LOCATION:Merlin Cinemas Redruth
-URL:/film/avengers-doomsday-3d
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:918463f2725e5df48e5b84c6142735be2f183cdf@merlin-cinemas
-DTSTAMP:20261206T183657Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Avengers: Doomsday @ Merlin Redruth
-DESCRIPTION:Avengers: Doomsday (2h 32min)\nScience Fiction\, Action\, Adven
- ture\n\nBeloved heroes from three distinct universes are set on a deadly c
- ollision course and face an existential threat unlike anything they've eve
- r encountered.\n\nStarring: Robert Downey Jr.\, Chris Evans\, Chris Hemswo
- rth\, Pedro Pascal\, Paul Rudd\, Anthony Mackie\n\nFilm release at Merlin 
- Cinemas Redruth\nBook tickets: /film/avengers-doomsday\n\nFilm details: ht
- tps://evenwebb.github.io/merlin-cinemas/films/avengers-doomsday.html
-LOCATION:Merlin Cinemas Redruth
-URL:/film/avengers-doomsday
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
 UID:e1c29b2bad10117a147b0abea8b8d3e0d19da4a8@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ Merlin Redruth
@@ -121,7 +64,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:51347524d87c9ef2cc8fccbe4416c33739632d0b@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Athimanoharam @ Merlin Redruth
@@ -138,39 +81,40 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8875957c25f046400827fe0adc1ade7856d8bdf1@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Angry Birds Movie 3 @ Merlin Redruth
 DESCRIPTION:The Angry Birds Movie 3 (1h 36min)\nAdventure\, Animation\, Com
- edy\, Family\, Science Fiction\n\nRed faces his greatest challenge yet—sur
- viving fatherhood… while saving the world.\n\nStarring: Jason Sudeikis\, J
- osh Gad\, Danny McBride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFi
- lm release at Merlin Cinemas Redruth\nBook tickets: /film/the-angry-birds-
- movie-3\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/t
- he-angry-birds-movie-3.html
+ edy\, Family\n\nRed faces his greatest challenge yet—surviving fatherhood…
+  while saving the world.\n\nStarring: Jason Sudeikis\, Josh Gad\, Danny Mc
+ Bride\, Rachel Bloom\, Emma Myers\, Walker Scobell\n\nFilm release at Merl
+ in Cinemas Redruth\nBook tickets: /film/the-angry-birds-movie-3\n\nFilm de
+ tails: https://evenwebb.github.io/merlin-cinemas/films/the-angry-birds-mov
+ ie-3.html
 LOCATION:Merlin Cinemas Redruth
 URL:/film/the-angry-birds-movie-3
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:abc7c07c9f44d85da4ff7741b2390c8d355dae7f@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin Redruth
-DESCRIPTION:Werwulf\nHorror\, Fantasy\n\nA harrowing tale of devotion\, dam
- nation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-Rose
-  Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Arzoni\
- n\nFilm release at Merlin Cinemas Redruth\nBook tickets: /film/werwulf\n\n
- Film details: https://evenwebb.github.io/merlin-cinemas/films/werwulf.html
+DESCRIPTION:Werwulf (2h)\nHorror\, Drama\n\nA harrowing tale of devotion\, 
+ damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-R
+ ose Depp\, Willem Dafoe\, Bodhi Rae Breathnach\, Ralph Ineson\, Vidal Arzo
+ ni\n\nFilm release at Merlin Cinemas Redruth\nBook tickets: /film/werwulf\
+ n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/werwulf.h
+ tml
 LOCATION:Merlin Cinemas Redruth
 URL:/film/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:08084ac251c5ee9e17d0e40f9afbc367a0b574bb@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin Redruth
@@ -187,7 +131,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5ec34d44c9fb40a566105c5df710bc0fbc53966d@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin Redruth
@@ -206,12 +150,12 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6eb21c0fff44d4f51604a6e9bee8befd65cfcf9b@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin Redruth
-DESCRIPTION:Children Of Blood And Bone (2h 26min)\nFantasy\, Adventure\, Ac
- tion\n\nIn the world of Orïsha\, a young woman goes on a quest to reclaim 
+DESCRIPTION:Children Of Blood And Bone (2h 26min)\nFantasy\, Action\, Adven
+ ture\n\nIn the world of Orïsha\, a young woman goes on a quest to reclaim 
  the magic that was violently stolen from her people. She and her brother a
  lly with the daughter and son of the king to fight back against his brutal
   rule.\n\nStarring: Thuso Mbedu\, Damson Idris\, Amandla Stenberg\, Tosin 
@@ -224,7 +168,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6fd8094845e2c3eaa7cc54ffc581e2d0ae65a241@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin Redruth
@@ -241,26 +185,24 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a9e7caf8bc37c62b76b322223b23f7ffe525ea36@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin Redruth
-DESCRIPTION:Elsinore (1h 51min)\nDrama\n\nThe deeply emotional and inspirat
- ional true story of Ian Charleson\, a gifted actor whose greatest challeng
- e becomes his greatest triumph. Facing his own mortality with unflinching 
- honesty\, wit\, and grace\, Charleson delivers a courageous performance th
- at becomes a source of healing and inspiration for those around him.\n\nSt
- arring: Andrew Scott\, Olivia Colman\, Billie Piper\, Johnny Flynn\, Luke 
- Thompson\, David Dawson\n\nFilm release at Merlin Cinemas Redruth\nBook ti
- ckets: /film/elsinore\n\nFilm details: https://evenwebb.github.io/merlin-c
- inemas/films/elsinore.html
+DESCRIPTION:Elsinore (1h 51min)\nDrama\n\nThe true story of a gifted actor 
+ who faces his own mortality with courage\, wit and grace\, turning his gre
+ atest personal challenge into a source of strength and inspiration for tho
+ se around him.\n\nStarring: Andrew Scott\, Olivia Colman\, Billie Piper\, 
+ Johnny Flynn\, Luke Thompson\, David Dawson\n\nFilm release at Merlin Cine
+ mas Redruth\nBook tickets: /film/elsinore\n\nFilm details: https://evenweb
+ b.github.io/merlin-cinemas/films/elsinore.html
 LOCATION:Merlin Cinemas Redruth
 URL:/film/elsinore
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c4ab804fd907000714bbe3103df41bcd07aea4d0@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin Redruth
@@ -277,7 +219,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:45add96410ca0c44928b2b0eaa6ea04ff450834a@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin Redruth
@@ -295,7 +237,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a1119d6c85dfbfea9fc1a5bb0dfb289993a1a981@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin Redruth
@@ -314,7 +256,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5ecebf185a4ace8aed7d2bfc471bc0d106be7d5a@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tender Loving Care @ Merlin Redruth
@@ -332,7 +274,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2ebf8c41155e18f216fe30085a7b5ab437fd5972@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin Redruth
@@ -350,7 +292,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe963c9cb9845240064f4252d0c1380c4d129ad@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin Redruth
@@ -370,7 +312,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:32152e9923f6be3485a90050a1fbf6f812997245@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:K-Pop: The Debut @ Merlin Redruth
@@ -378,18 +320,18 @@ DESCRIPTION:K-Pop: The Debut\nMusic\, Comedy\n\nLizzy Lee\, a young Korean-
  American woman\, has spent her life following the path her family chose fo
  r her\, but when she earns a spot in a globally televised competition to f
  orm the next K-pop girl group\, she travels to Seoul\, South Korea\, to pu
- rsue the dream she must still keep hidden.\n\nStarring: Ji-young Yoo\, Eri
- c Nam\, Tony Revolori\, Yoo Ji-tae\, Kang So-ra\, Renata Vaca\n\nFilm rele
- ase at Merlin Cinemas Redruth\nBook tickets: /film/kpop-the-debut\n\nFilm 
- details: https://evenwebb.github.io/merlin-cinemas/films/k-pop-the-debut.h
- tml
+ rsue the dream she must still keep hidden.\n\nStarring: Ji-young Yoo\, Sun
+ g Joon\, Silia Kapsis\, Eric Nam\, Renata Vaca\, Tony Revolori\n\nFilm rel
+ ease at Merlin Cinemas Redruth\nBook tickets: /film/kpop-the-debut\n\nFilm
+  details: https://evenwebb.github.io/merlin-cinemas/films/k-pop-the-debut.
+ html
 LOCATION:Merlin Cinemas Redruth
 URL:/film/kpop-the-debut
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:703a8c76105f67c0422e34b81ca75c85410b139c@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin Redruth
@@ -409,7 +351,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:92d9a02200114dd6ec9fd0558accc786b9313be2@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin Redruth
@@ -429,7 +371,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:47c2159b91304e8c7e4375e92f5facec8c2545e5@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone @ Merlin Redruth
@@ -447,7 +389,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:3705717d2c9b5ce9790ccb6db755f5a7652f6f55@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Star Wars: Starfighter @ Merlin Redruth
@@ -465,7 +407,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7d0bbc8fea8cb59eb8a7b54812854453816aaae0@merlin-cinemas
-DTSTAMP:20261206T183657Z
+DTSTAMP:20261207T234119Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin Redruth
