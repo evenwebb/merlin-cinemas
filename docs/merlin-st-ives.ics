@@ -9,77 +9,8 @@ X-WR-CALNAME:Merlin Royal Cinema Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Royal Cinema
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:42eca5ea853d466fc19755e75ecec923dce3ae52@merlin-cinemas
-DTSTAMP:20261211T030821Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Hail Mary @ Merlin St Ives
-DESCRIPTION:Hail Mary (2h 33min)\nThriller\, Crime\, Mystery\, Action\n\nMa
- dhu\, a school bus driver in Kochi\, whose peaceful life takes an unexpect
- ed turn when the Kerala Police reopen a 23-year-old cold case involving a 
- missing girl.\n\nStarring: Kunchacko Boban\, Suraj Venjaramoodu\, Jagadish
- \, Hakkim Shajahan\, Suhasini Maniratnam\, Vinay Forrt\n\nFilm release at 
- Merlin Cinemas St Ives\nBook tickets: /film/hail-mary\n\nFilm details: htt
- ps://evenwebb.github.io/merlin-cinemas/films/hail-mary.html
-LOCATION:Merlin Cinemas St Ives
-URL:/film/hail-mary
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:ea60977404fa411b734499bd62937a5c205c3e1a@merlin-cinemas
-DTSTAMP:20261211T030821Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Train @ Merlin St Ives
-DESCRIPTION:Train (2h 27min)\nAction\, Thriller\, Mystery\n\nA grieving man
-  is pulled into a deadly murder investigation aboard a speeding express tr
- ain.\n\nStarring: Vijay Sethupathi\, Nassar\, Shruti Haasan\, Yugi Sethu\,
-  Narain\, K. S. Ravikumar\n\nFilm release at Merlin Cinemas St Ives\nBook 
- tickets: /film/train\n\nFilm details: https://evenwebb.github.io/merlin-ci
- nemas/films/train.html
-LOCATION:Merlin Cinemas St Ives
-URL:/film/train
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:0fd51a3463448156535ce837d73bba85ab66ccc4@merlin-cinemas
-DTSTAMP:20261211T030821Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Tabby McTat & Stick Man @ Merlin St Ives
-DESCRIPTION:Tabby McTat & Stick Man (25 min)\nFamily\, Animation\, TV Movie
- \n\nBusker Fred and his cat Tabby McTat entertain and delight passersby wi
- th music across London. One day\, Fred falls\, injures his leg\, and is wh
- isked away in an ambulance\, leaving Tabby alone on the city's streets.\n\
- nStarring: Jodie Whittaker\, Rob Brydon\, Ṣọpẹ́ Dìrísù\, Susan Wokoma\, Jo
- anna Scanlan\, Cariad Lloyd\n\nFilm release at Merlin Cinemas St Ives\nBoo
- k tickets: /film/tabby-mctat-and-stick-man-toddler-cinema\n\nFilm details:
-  https://evenwebb.github.io/merlin-cinemas/films/tabby-mctat-stick-man.htm
- l
-LOCATION:Merlin Cinemas St Ives
-URL:/film/tabby-mctat-and-stick-man-toddler-cinema
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:38c2077933fad46cb1d7c5efa68f0d6ae4ec3ca4@merlin-cinemas
-DTSTAMP:20261211T030821Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Athimanoharam @ Merlin St Ives
-DESCRIPTION:Athimanoharam\nComedy\, Drama\, Family\n\nSub-Inspector T. S. L
- ovelajan and his family navigate the grueling psychological toll of law en
- forcement as demanding professional duties directly clash with domestic li
- fe.\n\nStarring: Mohanlal\, Meera Jasmine\, Binu Pappu\, Bhama Arun\, Pram
- od Veliyanad\, Prarthana Sandeep\n\nFilm release at Merlin Cinemas St Ives
- \nBook tickets: /film/athimanoharam\n\nFilm details: https://evenwebb.gith
- ub.io/merlin-cinemas/films/athimanoharam.html
-LOCATION:Merlin Cinemas St Ives
-URL:/film/athimanoharam
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:450dbc36c40d10940f65ab93325c567a04509de6@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Jumanji: Open World @ Merlin St Ives
@@ -97,7 +28,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3a6030ec0e93a2ae403dcf2f7ee79610336c700d@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Angry Birds Movie 3 @ Merlin St Ives
@@ -114,23 +45,22 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d4bfe33cacaf4f83a47a31e1ffcc9165df791729@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin St Ives
-DESCRIPTION:Werwulf (2h)\nFantasy\, Horror\n\nA harrowing tale of devotion\
- , damnation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily
- -Rose Depp\, Willem Dafoe\, Vidal Arzoni\, Bodhi Rae Breathnach\, Ralph In
- eson\n\nFilm release at Merlin Cinemas St Ives\nBook tickets: /film/werwul
- f\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/werwulf
- .html
+DESCRIPTION:Werwulf (2h 1min)\nHorror\n\nA harrowing tale of devotion\, dam
+ nation and the devil within.\n\nStarring: Aaron Taylor-Johnson\, Lily-Rose
+  Depp\, Willem Dafoe\, Vidal Arzoni\, Bodhi Rae Breathnach\, Ralph Ineson\
+ n\nFilm release at Merlin Cinemas St Ives\nBook tickets: /film/werwulf\n\n
+ Film details: https://evenwebb.github.io/merlin-cinemas/films/werwulf.html
 LOCATION:Merlin Cinemas St Ives
 URL:/film/werwulf
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:4bb332226bb50396c630764bcc0719d2eedcd142@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin St Ives
@@ -147,7 +77,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:02f6b5e34c7257a2282eb8b5a378f178dc53ab6f@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin St Ives
@@ -166,7 +96,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8298e03f99b4b00f0fee050ca7a30443757599cf@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin St Ives
@@ -184,7 +114,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f47417c004070110be70121a7a40fa015eb08b9e@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin St Ives
@@ -201,7 +131,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:e92b48c68670cad301261ad80a633ab0418898df@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin St Ives
@@ -218,7 +148,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:55d1bf707e8638d3f21004c72aa4e47cbd78e84d@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin St Ives
@@ -235,7 +165,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:94a319b36f10b3c618f50fa99a5ba5f57501dc43@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin St Ives
@@ -253,7 +183,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:0323aa856284e917102e1b80162e1264280ee124@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin St Ives
@@ -272,7 +202,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:69b3c720ce32d680d889a97884395ab976c4f0a1@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tender Loving Care @ Merlin St Ives
@@ -290,7 +220,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d83af613eb273bb8df30da040644eda56e15bb@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin St Ives
@@ -308,7 +238,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:db86d5d3b895010f1967339d96e6a941cc66f4fd@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin St Ives
@@ -328,7 +258,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6fb607b750870b8ec4bee9bcc5af07ce7379f85d@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:K-Pop: The Debut @ Merlin St Ives
@@ -347,7 +277,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:932cb52073973afa60ea3de90e6b4845dfd1f70d@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin St Ives
@@ -367,7 +297,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:291e2fe82d9df10190545b8ec0428c716ef9de46@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin St Ives
@@ -386,8 +316,68 @@ URL:/film/the-exorcist-martyrs
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:a3ffbd9554f1f07135c4a363387a04f690f35c45@merlin-cinemas
+DTSTAMP:20261212T030631Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Sonic The Hedgehog 4 @ Merlin St Ives
+DESCRIPTION:Sonic The Hedgehog 4\nComedy\, Action\, Family\, Science Fictio
+ n\n\nJust when life in Green Hills seems back to normal\, a mysterious ham
+ mer-wielding hedgehog named Amy arrives to deliver a warning\; Sonic's arc
+ h nemesis Dr. Robotnik is alive and planning to rewrite history in order t
+ o rule the world. Now it's up to Sonic and his friends\, along with Shadow
+ \, to embark on a high-speed thrill ride through time to stop Robotnik and
+  his seemingly unstoppable new creation.\n\nStarring: Ben Schwartz\, Jim C
+ arrey\, Colleen O'Shaughnessey\, Kristen Bell\, Idris Elba\, Keanu Reeves\
+ n\nFilm release at Merlin Cinemas St Ives\nBook tickets: /film/sonic-the-h
+ edgehog-4\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films
+ /sonic-the-hedgehog-4.html
+LOCATION:Merlin Cinemas St Ives
+URL:/film/sonic-the-hedgehog-4
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:78f388e8abe59a337714c0f73035ee236fc9bba2@merlin-cinemas
+DTSTAMP:20261212T030631Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Godzilla X Kong: Supernova @ Merlin St Ives
+DESCRIPTION:Godzilla X Kong: Supernova\nScience Fiction\, Action\, Adventur
+ e\n\nWhen crystalline meteors crash to Earth\, rookie Monarch employee Jes
+ se discovers they are the first sign of a far more dangerous cosmic threat
+ . Alliances both human and Titan are tested as she convinces her superiors
+ \, including Titan veterinarian Trapper\, to join forces with Godzilla and
+  Kong against an impending global cataclysm. But when Kong is infected by 
+ an enemy hellbent on destroying Godzilla\, Earth stands on the brink of an
+ nihilation.\n\nStarring: Kaitlyn Dever\, Jack O'Connell\, Dan Stevens\, Sa
+ m Neill\, Matthew Modine\, Delroy Lindo\n\nFilm release at Merlin Cinemas 
+ St Ives\nBook tickets: /film/godzilla-x-kong-supernova\n\nFilm details: ht
+ tps://evenwebb.github.io/merlin-cinemas/films/godzilla-x-kong-supernova.ht
+ ml
+LOCATION:Merlin Cinemas St Ives
+URL:/film/godzilla-x-kong-supernova
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:0030b22be435665f3adcb854ed960cf594e1b094@merlin-cinemas
+DTSTAMP:20261212T030631Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Panic Carefully @ Merlin St Ives
+DESCRIPTION:Panic Carefully\nCrime\, Thriller\n\nInvestigators and the FBI 
+ race to stop a horse-masked cyberterrorist who threatens the world populat
+ ion\, ordering the system to be purged of elites who refuse to help the vu
+ lnerable.\n\nStarring: Julia Roberts\, Brian Tyree Henry\, Elizabeth Olsen
+ \, Eddie Redmayne\, Ben Chaplin\, Aidan Gillen\n\nFilm release at Merlin C
+ inemas St Ives\nBook tickets: /film/panic-carefully\n\nFilm details: https
+ ://evenwebb.github.io/merlin-cinemas/films/panic-carefully.html
+LOCATION:Merlin Cinemas St Ives
+URL:/film/panic-carefully
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:74b031a8250683cbccd5a383b81e78b23b6f850a@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone @ Merlin St Ives
@@ -405,7 +395,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:ad089eeb0e744c71b97caadcdbe4bca40cd5b8c2@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Star Wars: Starfighter @ Merlin St Ives
@@ -422,19 +412,41 @@ URL:/film/star-wars-starfighter
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:b9ed7274e12326194bc68a68d229d16cf0e9c063@merlin-cinemas
+DTSTAMP:20261212T030631Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Spider-Man: Beyond The Spider-Verse @ Merlin St Ives
+DESCRIPTION:Spider-Man: Beyond The Spider-Verse\nAnimation\, Action\, Adven
+ ture\, Science Fiction\n\nHunted by Miguel O'Hara's Spider Society and unc
+ ertain whether he can trust the friends who once stood beside him\, Miles 
+ finds himself trapped in a universe where he comes face-to-face with the P
+ rowler - an alternate version of himself who never became Spider-Man. With
+  his father's life at stake\, Miles has to find his way home and fight to 
+ change a future he refuses to believe is already written.\n\nStarring: Sha
+ meik Moore\, Jharrel Jerome\, Brian Tyree Henry\, Oscar Isaac\, Hailee Ste
+ infeld\, Luna Lauren Vélez\n\nFilm release at Merlin Cinemas St Ives\nBook
+  tickets: /film/spiderman-beyond-the-spiderverse\n\nFilm details: https://
+ evenwebb.github.io/merlin-cinemas/films/spider-man-beyond-the-spider-verse
+ .html
+LOCATION:Merlin Cinemas St Ives
+URL:/film/spiderman-beyond-the-spiderverse
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:6fe743caa88efd15ba5612b7b55d39f3595b3c33@merlin-cinemas
-DTSTAMP:20261211T030821Z
+DTSTAMP:20261212T030631Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin St Ives
 DESCRIPTION:Shrek 5\nComedy\, Animation\, Fantasy\, Adventure\, Family\n\nS
  hrek\, Donkey and Fiona team up for another whirlwind\, big-city adventure
- —this time\, along with their sons Fergus and Farkle\, they travel to the 
- magical city of Further\, Further Away to rescue Felicia\, who has left th
- e swamp to learn magic.\n\nStarring: Mike Myers\, Eddie Murphy\, Cameron D
- iaz\, Marcello Hernández\, Skyler Gisondo\, Zendaya\n\nFilm release at Mer
- lin Cinemas St Ives\nBook tickets: /film/shrek-5\n\nFilm details: https://
- evenwebb.github.io/merlin-cinemas/films/shrek-5.html
+ —this time\, along with Fiona and their sons Fergus and Farkle\, they trav
+ el to the magical city of Further\, Further Away to rescue Felicia\, who h
+ as left the swamp to learn magic.\n\nStarring: Mike Myers\, Eddie Murphy\,
+  Cameron Diaz\, Marcello Hernández\, Skyler Gisondo\, Zendaya\n\nFilm rele
+ ase at Merlin Cinemas St Ives\nBook tickets: /film/shrek-5\n\nFilm details
+ : https://evenwebb.github.io/merlin-cinemas/films/shrek-5.html
 LOCATION:Merlin Cinemas St Ives
 URL:/film/shrek-5
 SEQUENCE:0
