@@ -9,8 +9,40 @@ X-WR-CALNAME:Merlin Savoy Cinema Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Savoy Cinema
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
+UID:1abbb6e1691b2584d9b0f8461c60b330c1e415c6@merlin-cinemas
+DTSTAMP:20261215T072701Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Supply & Demand: Parts 2–4 + Live Q&A @ Merlin Penzance
+DESCRIPTION:Supply & Demand: Parts 2–4 + Live Q&A (4 min)\n\nAn ode to the 
+ economics of electricity and comfort in an era of abundance.\n\nFilm relea
+ se at Merlin Cinemas Penzance\nBook tickets: /film/supply-and-demand-parts
+ -24-with-live-q-and-a\n\nFilm details: https://evenwebb.github.io/merlin-c
+ inemas/films/supply-demand-parts-2-4-live-q-a.html
+LOCATION:Merlin Cinemas Penzance
+URL:/film/supply-and-demand-parts-24-with-live-q-and-a
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:9d5ede1c9f9bf21fab8e01d7173549aeaeef07a8@merlin-cinemas
+DTSTAMP:20261215T072701Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:The Angry Birds Movie 3 @ Merlin Penzance
+DESCRIPTION:The Angry Birds Movie 3 (1h 36min)\nAdventure\, Animation\, Com
+ edy\, Family\n\nRed faces his greatest challenge yet—surviving fatherhood…
+  while saving the world.\n\nStarring: Jason Sudeikis\, Josh Gad\, Rachel B
+ loom\, Emma Myers\, Walker Scobell\, Danny McBride\n\nFilm release at Merl
+ in Cinemas Penzance\nBook tickets: /film/the-angry-birds-movie-3\n\nFilm d
+ etails: https://evenwebb.github.io/merlin-cinemas/films/the-angry-birds-mo
+ vie-3.html
+LOCATION:Merlin Cinemas Penzance
+URL:/film/the-angry-birds-movie-3
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
 UID:e8c32239052daebbc09531940fefff1eb3532759@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jumanji: Open World @ Merlin Penzance
@@ -27,25 +59,8 @@ URL:/film/jumanji-open-world
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
-UID:ba91f7ea4f8edf53e89146ec59dfab2e4968c81d@merlin-cinemas
-DTSTAMP:20261214T013937Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:The Angry Birds Movie 3 @ Merlin Penzance
-DESCRIPTION:The Angry Birds Movie 3 (1h 36min)\nAdventure\, Animation\, Com
- edy\, Family\n\nRed faces his greatest challenge yet—surviving fatherhood…
-  while saving the world.\n\nStarring: Jason Sudeikis\, Josh Gad\, Rachel B
- loom\, Emma Myers\, Walker Scobell\, Danny McBride\n\nFilm release at Merl
- in Cinemas Penzance\nBook tickets: /film/the-angry-birds-movie-3\n\nFilm d
- etails: https://evenwebb.github.io/merlin-cinemas/films/the-angry-birds-mo
- vie-3.html
-LOCATION:Merlin Cinemas Penzance
-URL:/film/the-angry-birds-movie-3
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:ef6574209b4817cc39747d3ee5d905c3bdecb307@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin Penzance
@@ -60,7 +75,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6344a0456e5f256b1d0f2fd12880434bc2297ce7@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin Penzance
@@ -77,12 +92,12 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:644196cc0393f1d1d90a3ab1e0821083e0ed6294@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin Penzance
 DESCRIPTION:The Debut (1h 45min)\nMusic\, Comedy\, Drama\n\nWhen Mona Fried
- man is cast in a big part at a small community theater\, she transforms fr
+ man is cast in a bit part at a small community theater\, she transforms fr
  om a shy\, unassuming housewife into a zealous method actor willing to do 
  anything to protect the artistic integrity of her marginal role—even if it
   means waging war against the show’s domineering director.\n\nStarring: Ju
@@ -96,7 +111,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b7c5b766e1f2506047b38b3414a989148695411e@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin Penzance
@@ -114,7 +129,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:284a2dbb712dad0752611fce504641051ab10e90@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin Penzance
@@ -131,7 +146,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5f5afa2ba13475a72e3673302f92ab6534cb434a@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin Penzance
@@ -148,7 +163,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:aa4690b04a6439f43661a68153a1f1ab4757cc62@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin Penzance
@@ -165,7 +180,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:8555bc97a38ec5d646a16040e9327cce930edb4f@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin Penzance
@@ -183,7 +198,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:b884d5b93f2890f7919e979924f541508562bb80@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin Penzance
@@ -202,7 +217,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:095b00991c03c939c27920be4dac9349ae24c8e5@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tender Loving Care @ Merlin Penzance
@@ -220,7 +235,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c633cdaf5ff36aa75e5e1a7f9cce170328c0312e@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin Penzance
@@ -238,7 +253,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:52e4c623079ed88cdcd1dc95e1f6c9eecb89a574@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin Penzance
@@ -258,7 +273,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:61e74a6503a26ddfa72f9e8f89adca91e8a2bf6c@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:K-Pop: The Debut @ Merlin Penzance
@@ -277,7 +292,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:fadd9d7e9c24cb751a11cbb7ba7a58f9f5eaf3a2@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin Penzance
@@ -297,7 +312,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ca28535966e5dd927d961ac77d5b411e9d2ee9cd@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin Penzance
@@ -317,7 +332,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6cb13fc5d5f0b4a5847c45983b27bcb8790927ab@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic The Hedgehog 4 @ Merlin Penzance
@@ -338,7 +353,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:781e00d6f244ed138b194bec9b8e81101eea8dc6@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Godzilla X Kong: Supernova @ Merlin Penzance
@@ -360,7 +375,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1c5b49f897142c1102726f04a621cf448528cdee@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Panic Carefully @ Merlin Penzance
@@ -377,7 +392,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:19d755fc85c9edf426aaed95c34048fe3692b2a7@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone @ Merlin Penzance
@@ -395,7 +410,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:845e3bfe183387394c602ba44d7239ae41595084@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Star Wars: Starfighter @ Merlin Penzance
@@ -413,7 +428,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d82018b2be68e8b2d0e51a0f9e3a3349468795f3@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Spider-Man: Beyond The Spider-Verse @ Merlin Penzance
@@ -435,7 +450,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c9d4ce2439104462945c7d3814eb615bd60fe5f7@merlin-cinemas
-DTSTAMP:20261214T013937Z
+DTSTAMP:20261215T072701Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin Penzance
