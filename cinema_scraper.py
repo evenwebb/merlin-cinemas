@@ -4,8 +4,10 @@
 Scrapes upcoming film releases from Merlin Cinemas and generates per-cinema
 iCalendar feeds plus an index page for GitHub Pages.
 """
+
 from __future__ import annotations
 
+import atexit as _atexit
 import hashlib
 import json
 import logging
@@ -22,23 +24,27 @@ from itertools import groupby
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
-import atexit as _atexit
-
-warnings.filterwarnings("ignore", message=".*OpenSSL.*", category=UserWarning)
 
 import requests
 from bs4 import BeautifulSoup
 
 from html_templates import (
-    _SHARED_CSS, CSS, FILM_CSS,
-    _esc, _format_runtime_display, _stars_from_rating,
-    build_index_html, build_cinema_page, build_film_page,
-    _cert_span, _youtube_embed_url, _extract_bbfc,
-    _cert_class_name, _preferred_display_title,
-    _compute_fingerprint, _load_fingerprint, _save_fingerprint,
-    _download_cert_images, _download_poster, _download_rating_logos, _health_check,
-    write_style_css, generate_sitemap, write_robots_txt,
+    _compute_fingerprint,
+    _download_cert_images,
+    _download_poster,
+    _download_rating_logos,
+    _health_check,
+    _load_fingerprint,
+    _save_fingerprint,
+    build_cinema_page,
+    build_film_page,
+    build_index_html,
+    generate_sitemap,
+    write_robots_txt,
+    write_style_css,
 )
+
+warnings.filterwarnings("ignore", message=".*OpenSSL.*", category=UserWarning)
 
 # ── Constants ──────────────────────────────────────────────────────────────────
 HTTP_TIMEOUT = 60
@@ -71,7 +77,9 @@ MAX_SYNOPSIS_LENGTH = 500
 SYNOPSIS_SKIP_TERMS = ["cookie", "privacy", "terms", "wheelchair", "audio description"]
 MAX_WORKERS = min(4, os.cpu_count() or 4)
 
-DATE_PATTERN = re.compile(r"(?:Released|Showing)\s+(?:on\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)")
+DATE_PATTERN = re.compile(
+    r"(?:Released|Showing)\s+(?:on\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)"
+)
 ALT_DATE_PATTERN = re.compile(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)")
 RUNTIME_RE = re.compile(r"(\d+)\s*(?:minutes?|mins?)", re.IGNORECASE)
 FILM_LINK_RE = re.compile(r"/film/")
@@ -105,14 +113,23 @@ MERLIN_TITLE_CLEAN = [
 
 # Screening labels for display - derived from pattern names
 _SCREENING_LABEL_MAP = {
-    "Toddler Cinema": "Toddler Cinema", "Kids Club": "Kids Club",
-    "Silver Screen": "Silver Screen", "Mini Movie Deal": "Mini Movie Deal",
-    "Parent & Baby": "Parent & Baby", "Parent And Baby": "Parent & Baby",
-    "Autism Friendly": "Autism Friendly", "Event Cinema": "Event Cinema",
-    "Super Saver": "Super Saver", "Double Bill": "Double Bill",
-    "Triple Bill": "Triple Bill", "NT Live": "NT Live", "RBO": "RBO",
-    "with Q&A": "Q&A", "with Q and A": "Q&A",
+    "Toddler Cinema": "Toddler Cinema",
+    "Kids Club": "Kids Club",
+    "Silver Screen": "Silver Screen",
+    "Mini Movie Deal": "Mini Movie Deal",
+    "Parent & Baby": "Parent & Baby",
+    "Parent And Baby": "Parent & Baby",
+    "Autism Friendly": "Autism Friendly",
+    "Event Cinema": "Event Cinema",
+    "Super Saver": "Super Saver",
+    "Double Bill": "Double Bill",
+    "Triple Bill": "Triple Bill",
+    "NT Live": "NT Live",
+    "RBO": "RBO",
+    "with Q&A": "Q&A",
+    "with Q and A": "Q&A",
 }
+
 
 def _clean_display_title(title: str) -> str:
     """Normalise display titles from Merlin/TMDb and trim dangling separators."""
@@ -120,8 +137,6 @@ def _clean_display_title(title: str) -> str:
     cleaned = re.sub(r"^([^&]{2,40}?)\s*&\s*\1\b", r"\1", cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r"\s*[-–:|/]+\s*$", "", cleaned).strip()
     return cleaned
-
-
 
 
 def extract_screening_label(title: str):
@@ -148,8 +163,14 @@ EVENT_CINEMA_SCREENINGS = {"NT Live", "RBO", "Event Cinema", "Q&A"}
 # Extra title hints for alternative content that carries no screening label,
 # e.g. concert films ("André Rieu's Summer Concert").
 EVENT_CINEMA_TITLE_HINTS = (
-    "concert", "met opera", "royal opera", "royal ballet", "bolshoi",
-    "glyndebourne", "encore", "rieu",
+    "concert",
+    "met opera",
+    "royal opera",
+    "royal ballet",
+    "bolshoi",
+    "glyndebourne",
+    "encore",
+    "rieu",
 )
 
 
@@ -168,94 +189,180 @@ def _is_event_cinema(title: str, screening: str = "", categories=None) -> bool:
         return True
     return False
 
+
 # Non-film events to skip TMDb enrichment entirely
 MERLIN_SKIP_TMDB = [
-    "live nation", "tribute", "comedy club", "showcase", "panto",
-    "psychic", "candlelit", "mania", "mania 202", "tour", "on tour",
-    "presented by", "choir", "orchestra", "big band", "tribute show",
-    "theatre company", "pride", "adults only", "p*ssed", "music show",
-    "reunion", "dance show", "cheerleading", "boyband", "girlband",
-    "roadshow", "motown", "beatles", "elvis", "frankie valli",
-    "candlelight", "forbidden nights", "showaddywaddy", "dazzling",
-    "illegal eagles", "drifters", "dolly show", "monkees tale",
-    "80's mania", "seriously collins", "lipstick on your collar",
-    "elvis blue", "johnny cash", "oh what a night", "step into christmas",
-    "twist & shout", "beyond the barricade", "ultimate boyband",
-    "elo again", "t.rextasy", "queen of the desert", "cabaret extreme",
-    "stuart michael", "vincent simone", "nick cope", "scott bennett",
-    "marcus brigstocke", "russell kane", "flo & joan", "choose george",
-    
-    "redruth comedy", "ritz penzance", "movie magic card",
-    "cornish cheerleading", "santa's best", "good old fashioned",
-    "ritz on screen", "kizamba at the ritz", "willow hill at the ritz",
-    "a splann night", "ta-daaa", "spice girls the theatre",
-    "kpop live", "celtic nights", "another kind of magic at",
-    "a summer princess ball", "geddon pz", "golowan launch",
-    "moments & movies", "cinema craft night", "baga chipz",
-    "tom meighan", "revive 45", "swing into summer", "albi & the wolves",
-    "met opera", "ritz on screen:",
+    "live nation",
+    "tribute",
+    "comedy club",
+    "showcase",
+    "panto",
+    "psychic",
+    "candlelit",
+    "mania",
+    "mania 202",
+    "tour",
+    "on tour",
+    "presented by",
+    "choir",
+    "orchestra",
+    "big band",
+    "tribute show",
+    "theatre company",
+    "pride",
+    "adults only",
+    "p*ssed",
+    "music show",
+    "reunion",
+    "dance show",
+    "cheerleading",
+    "boyband",
+    "girlband",
+    "roadshow",
+    "motown",
+    "beatles",
+    "elvis",
+    "frankie valli",
+    "candlelight",
+    "forbidden nights",
+    "showaddywaddy",
+    "dazzling",
+    "illegal eagles",
+    "drifters",
+    "dolly show",
+    "monkees tale",
+    "80's mania",
+    "seriously collins",
+    "lipstick on your collar",
+    "elvis blue",
+    "johnny cash",
+    "oh what a night",
+    "step into christmas",
+    "twist & shout",
+    "beyond the barricade",
+    "ultimate boyband",
+    "elo again",
+    "t.rextasy",
+    "queen of the desert",
+    "cabaret extreme",
+    "stuart michael",
+    "vincent simone",
+    "nick cope",
+    "scott bennett",
+    "marcus brigstocke",
+    "russell kane",
+    "flo & joan",
+    "choose george",
+    "redruth comedy",
+    "ritz penzance",
+    "movie magic card",
+    "cornish cheerleading",
+    "santa's best",
+    "good old fashioned",
+    "ritz on screen",
+    "kizamba at the ritz",
+    "willow hill at the ritz",
+    "a splann night",
+    "ta-daaa",
+    "spice girls the theatre",
+    "kpop live",
+    "celtic nights",
+    "another kind of magic at",
+    "a summer princess ball",
+    "geddon pz",
+    "golowan launch",
+    "moments & movies",
+    "cinema craft night",
+    "baga chipz",
+    "tom meighan",
+    "revive 45",
+    "swing into summer",
+    "albi & the wolves",
+    "met opera",
+    "ritz on screen:",
     "the hollies story",
-    "michael: starring", "dom joly", "penzance comedy", "penzance musical",
-    "mark steel", "biglove presents",
-    "a night to remember motown", "the abba reunion",
+    "michael: starring",
+    "dom joly",
+    "penzance comedy",
+    "penzance musical",
+    "mark steel",
+    "biglove presents",
+    "a night to remember motown",
+    "the abba reunion",
     "oh what a night at the",
-    "a night to remember", "the cavern club", "the fm songbook",
-    "frozen presented by", "we will rock you presented by",
-    "pennoweth presents", "jack and the beanstalk presented",
-    "the addams family presented", 
+    "a night to remember",
+    "the cavern club",
+    "the fm songbook",
+    "frozen presented by",
+    "we will rock you presented by",
+    "pennoweth presents",
+    "jack and the beanstalk presented",
+    "the addams family presented",
 ]
 
 # Strip anniversary / special-edition suffixes before TMDb search so
 # "Shrek - 25th Anniversary" resolves to the original film
-TMDB_SEARCH_STRIP_RE = re.compile(
-    r"\s*[-–]\s*\d+(?:st|nd|rd|th)?\s*[Aa]nniversary\b.*$"
-)
+TMDB_SEARCH_STRIP_RE = re.compile(r"\s*[-–]\s*\d+(?:st|nd|rd|th)?\s*[Aa]nniversary\b.*$")
 
 CINEMAS: Dict[str, dict] = {
     "bodmin": {
-        "enabled": True, "name": "Capitol Cinema", "location": "Bodmin",
+        "enabled": True,
+        "name": "Capitol Cinema",
+        "location": "Bodmin",
         "subdomain": "bodmin",
         "url": "https://bodmin.merlincinemas.co.uk/coming-soon",
         "whats_on_url": "https://bodmin.merlincinemas.co.uk/whats-on",
         "booking_domain": "merlinbodmin",
     },
     "helston": {
-        "enabled": True, "name": "Flora Cinema", "location": "Helston",
+        "enabled": True,
+        "name": "Flora Cinema",
+        "location": "Helston",
         "subdomain": "helston",
         "url": "https://helston.merlincinemas.co.uk/coming-soon",
         "whats_on_url": "https://helston.merlincinemas.co.uk/whats-on",
         "booking_domain": "merlinhelston",
     },
     "falmouth": {
-        "enabled": True, "name": "Phoenix Cinema", "location": "Falmouth",
+        "enabled": True,
+        "name": "Phoenix Cinema",
+        "location": "Falmouth",
         "subdomain": "falmouth",
         "url": "https://falmouth.merlincinemas.co.uk/coming-soon",
         "whats_on_url": "https://falmouth.merlincinemas.co.uk/whats-on",
         "booking_domain": "merlinfalmouth",
     },
     "redruth": {
-        "enabled": True, "name": "Regal Cinema & Theatre", "location": "Redruth",
+        "enabled": True,
+        "name": "Regal Cinema & Theatre",
+        "location": "Redruth",
         "subdomain": "redruth",
         "url": "https://redruth.merlincinemas.co.uk/coming-soon",
         "whats_on_url": "https://redruth.merlincinemas.co.uk/whats-on",
         "booking_domain": "merlinredruth",
     },
     "st-ives": {
-        "enabled": True, "name": "Royal Cinema", "location": "St Ives",
+        "enabled": True,
+        "name": "Royal Cinema",
+        "location": "St Ives",
         "subdomain": "st-ives",
         "url": "https://st-ives.merlincinemas.co.uk/coming-soon",
         "whats_on_url": "https://st-ives.merlincinemas.co.uk/whats-on",
         "booking_domain": "merlinstives",
     },
     "penzance-savoy": {
-        "enabled": True, "name": "Savoy Cinema", "location": "Penzance",
+        "enabled": True,
+        "name": "Savoy Cinema",
+        "location": "Penzance",
         "subdomain": "penzance",
         "url": "https://penzance.merlincinemas.co.uk/coming-soon",
         "whats_on_url": "https://penzance.merlincinemas.co.uk/whats-on",
         "booking_domain": "merlinpenzance",
     },
     "penzance-ritz": {
-        "enabled": True, "name": "The Ritz", "location": "Penzance",
+        "enabled": True,
+        "name": "The Ritz",
+        "location": "Penzance",
         "subdomain": "ritz",
         "url": "https://ritz.merlincinemas.co.uk/coming-soon",
         "whats_on_url": "https://ritz.merlincinemas.co.uk/whats-on",
@@ -312,9 +419,13 @@ CINEMA_ADDRESSES = {
 
 # Cinema name to location for display
 CINEMA_LOCATION_MAP = {
-    "Capitol Cinema": "Bodmin", "Flora Cinema": "Helston",
-    "Phoenix Cinema": "Falmouth", "Regal Cinema & Theatre": "Redruth",
-    "Royal Cinema": "St Ives", "Savoy Cinema": "Penzance", "The Ritz": "Penzance",
+    "Capitol Cinema": "Bodmin",
+    "Flora Cinema": "Helston",
+    "Phoenix Cinema": "Falmouth",
+    "Regal Cinema & Theatre": "Redruth",
+    "Royal Cinema": "St Ives",
+    "Savoy Cinema": "Penzance",
+    "The Ritz": "Penzance",
 }
 
 # Health check minimums (env-configurable)
@@ -322,11 +433,25 @@ HEALTH_MIN_FILMS = int(os.getenv("HEALTH_MIN_FILMS", "1"))
 HEALTH_MIN_CINEMAS = int(os.getenv("HEALTH_MIN_CINEMAS", "1"))
 
 TMDB_GENRE_MAP = {
-    28: "Action", 12: "Adventure", 16: "Animation", 35: "Comedy",
-    80: "Crime", 99: "Documentary", 18: "Drama", 10751: "Family",
-    14: "Fantasy", 36: "History", 27: "Horror", 10402: "Music",
-    9648: "Mystery", 10749: "Romance", 878: "Science Fiction",
-    10770: "TV Movie", 53: "Thriller", 10752: "War", 37: "Western",
+    28: "Action",
+    12: "Adventure",
+    16: "Animation",
+    35: "Comedy",
+    80: "Crime",
+    99: "Documentary",
+    18: "Drama",
+    10751: "Family",
+    14: "Fantasy",
+    36: "History",
+    27: "Horror",
+    10402: "Music",
+    9648: "Mystery",
+    10749: "Romance",
+    878: "Science Fiction",
+    10770: "TV Movie",
+    53: "Thriller",
+    10752: "War",
+    37: "Western",
 }
 
 # ── Logging ────────────────────────────────────────────────────────────────────
@@ -336,9 +461,12 @@ Path("logs").mkdir(exist_ok=True)
 err_handler = logging.FileHandler("logs/cinema.log", delay=True)
 err_handler.setLevel(logging.WARNING)
 logger.addHandler(err_handler)
+
+
 @_atexit.register
 def _close_log_handler():
     err_handler.close()
+
 
 try:
     UK_TZ = ZoneInfo(CALENDAR_TIMEZONE)
@@ -412,8 +540,6 @@ def _utc_iso_now() -> str:
 def _site_timestamp(dt: Optional[datetime] = None) -> str:
     current = dt or _utc_now()
     return current.astimezone(UK_TZ).strftime("%Y-%m-%d %H:%M %Z")
-
-
 
 
 def _load_json_cache(path: str, ttl_days: int, label: str = "") -> Dict[str, dict]:
@@ -673,7 +799,12 @@ def extract_films(
         cert_rating = ""
         cert_div = card.select_one(".cert, [data-cert]")
         if cert_div:
-            cert_rating = (cert_div.get("data-cert", "") or "").replace(" TBC", "").replace(" AS LIVE", "").strip()
+            cert_rating = (
+                (cert_div.get("data-cert", "") or "")
+                .replace(" TBC", "")
+                .replace(" AS LIVE", "")
+                .strip()
+            )
             if cert_rating.upper() == "TBC":
                 cert_rating = ""
 
@@ -683,7 +814,15 @@ def extract_films(
         if release_date and clean_title:
             key = (release_date, clean_title, cinema_name, film_url)
             if key not in seen:
-                details = {"runtime": "", "cast": "", "synopsis": "", "director": "", "screening": screening, "bbfc": cert_rating, "poster_url": poster_url}
+                details = {
+                    "runtime": "",
+                    "cast": "",
+                    "synopsis": "",
+                    "director": "",
+                    "screening": screening,
+                    "bbfc": cert_rating,
+                    "poster_url": poster_url,
+                }
                 films.append((release_date, clean_title, cinema_name, film_url, details))
                 seen.add(key)
                 logger.info("  %s - %s (%s)", clean_title, release_date, cinema_name)
@@ -698,7 +837,6 @@ def scrape_cinema_whats_on(
 ) -> List[Dict[str, Any]]:
     """Scrape a Merlin cinema film page for all films with showtime schedules."""
     url = CINEMAS[cinema_id]["whats_on_url"]
-    info = CINEMAS[cinema_id]
     logger.info("Scraping whats-on: %s (%s)", url, cinema_name)
     resp = fetch_with_retries(url, session=session)
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -707,12 +845,18 @@ def scrape_cinema_whats_on(
     today_scrape = date.today()
 
     icon_map = {
-        "access": ("wheelchair access", "WA", "Wheelchair Access"), "licensed": ("licensed", "LIC", "Licensed venue"),
-        "subtitled": ("subtitles", "CC", "Subtitles"), "saver": ("saver", "SAV", "Super Saver"),
-        "mm": ("mini movie deal", "MM", "Mini Movie Deal"), "minimer": ("mini movie deal", "MM", "Mini Movie Deal"),
-        "audio": ("audio description", "AD", "Audio Description"), "autism": ("autism friendly", "AF", "Autism Friendly"),
-        "fls": ("fls", "FLS", "FLS"), "event_cinema": ("event cinema", "EV", "Event Cinema"),
-        "advanced_screening": ("advanced screening", "AS", "Advanced Screening"), "baby": ("parent & baby", "PB", "Parent & Baby"),
+        "access": ("wheelchair access", "WA", "Wheelchair Access"),
+        "licensed": ("licensed", "LIC", "Licensed venue"),
+        "subtitled": ("subtitles", "CC", "Subtitles"),
+        "saver": ("saver", "SAV", "Super Saver"),
+        "mm": ("mini movie deal", "MM", "Mini Movie Deal"),
+        "minimer": ("mini movie deal", "MM", "Mini Movie Deal"),
+        "audio": ("audio description", "AD", "Audio Description"),
+        "autism": ("autism friendly", "AF", "Autism Friendly"),
+        "fls": ("fls", "FLS", "FLS"),
+        "event_cinema": ("event cinema", "EV", "Event Cinema"),
+        "advanced_screening": ("advanced screening", "AS", "Advanced Screening"),
+        "baby": ("parent & baby", "PB", "Parent & Baby"),
     }
 
     # Detect Event Cinema cards
@@ -723,7 +867,9 @@ def scrape_cinema_whats_on(
         parts = data_film.split("-", 1)
         film_slug = parts[1] if len(parts) > 1 else data_film
         if film_slug in films:
-            films[film_slug]["categories"] = films[film_slug].get("categories", []) + ["Event Cinema"]
+            films[film_slug]["categories"] = films[film_slug].get("categories", []) + [
+                "Event Cinema"
+            ]
 
     # Detect Booking Soon films (cards with no showtime listings)
     for bs_card in soup.select(".filmCard"):
@@ -739,15 +885,22 @@ def scrape_cinema_whats_on(
                 h2 = bs_card.find("h2")
                 title = TITLE_CLEAN_RE.sub("", h2.get_text(strip=True)) if h2 else "Unknown"
                 films[film_slug] = {
-                    "title": title, "film_url": f"/film/{film_slug}",
-                    "cinema_id": cinema_id, "cinema_name": cinema_name,
-                    "poster_url": "", "screening": "", "bbfc": "",
-                    "showtimes": [], "booking_soon": True,
+                    "title": title,
+                    "film_url": f"/film/{film_slug}",
+                    "cinema_id": cinema_id,
+                    "cinema_name": cinema_name,
+                    "poster_url": "",
+                    "screening": "",
+                    "bbfc": "",
+                    "showtimes": [],
+                    "booking_soon": True,
                 }
 
     # Detect SOLD OUT showtimes
     sold_out_count = 0
-    for a_tag in soup.select("a.sold_out, a[class*='sold'], .btn--sold, a[href*='admit-one']:has(.sold_out)"):
+    for a_tag in soup.select(
+        "a.sold_out, a[class*='sold'], .btn--sold, a[href*='admit-one']:has(.sold_out)"
+    ):
         sold_out_count += 1
     # Also check buttons/links with sold-out text
     for a_tag in soup.find_all("a", href=True):
@@ -789,7 +942,12 @@ def scrape_cinema_whats_on(
             cert_div = card.select_one(".cert, [data-cert]")
             cert_rating = ""
             if cert_div:
-                cert_rating = (cert_div.get("data-cert", "") or "").replace(" TBC", "").replace(" AS LIVE", "").strip()
+                cert_rating = (
+                    (cert_div.get("data-cert", "") or "")
+                    .replace(" TBC", "")
+                    .replace(" AS LIVE", "")
+                    .strip()
+                )
                 if cert_rating.upper() == "TBC":
                     cert_rating = ""
 
@@ -797,7 +955,9 @@ def scrape_cinema_whats_on(
             poster_url = img_div.get("data-src", "") if img_div else ""
 
             if film_slug not in films:
-                clean_title, clean_screening = extract_screening_label(TITLE_CLEAN_RE.sub("", title).strip())
+                clean_title, clean_screening = extract_screening_label(
+                    TITLE_CLEAN_RE.sub("", title).strip()
+                )
                 films[film_slug] = {
                     "title": clean_title,
                     "film_url": film_url,
@@ -845,11 +1005,17 @@ def scrape_cinema_whats_on(
                     if is_sold_out:
                         tags.append("SOLD")
 
-                    films[film_slug]["showtimes"].append({
-                        "date": parsed_date, "time": time_str, "screen": 1,
-                        "booking_url": href if not is_sold_out else "", "tags": tags,
-                        "cinema_name": cinema_name, "sold_out": is_sold_out,
-                    })
+                    films[film_slug]["showtimes"].append(
+                        {
+                            "date": parsed_date,
+                            "time": time_str,
+                            "screen": 1,
+                            "booking_url": href if not is_sold_out else "",
+                            "tags": tags,
+                            "cinema_name": cinema_name,
+                            "sold_out": is_sold_out,
+                        }
+                    )
 
     # Deduplicate and sort
     for slug in films:
@@ -867,13 +1033,16 @@ def scrape_cinema_whats_on(
     logger.info("  whats-on %s: %d films with showtimes", cinema_name, len(result))
     return result
 
+
 def _normalize_title_for_match(title: str) -> str:
     if not title:
         return ""
     return re.sub(r"[\s\-:]+", " ", title.lower()).strip()
 
 
-def _pick_best_tmdb_result(results: List[Dict], search_title: str, release_year: Optional[int] = None) -> Optional[Dict]:
+def _pick_best_tmdb_result(
+    results: List[Dict], search_title: str, release_year: Optional[int] = None
+) -> Optional[Dict]:
     if not results or not search_title:
         return results[0] if results else None
     norm_search = _normalize_title_for_match(search_title)
@@ -973,6 +1142,7 @@ def enrich_film_tmdb(
 
     s = session or _session()
     time.sleep(TMDB_DELAY_SEC)
+
     # Rate-limit-aware GET helper for TMDb
     def _tmdb_get(url: str, params: dict, max_tries: int = 3) -> dict:
         for attempt in range(max_tries):
@@ -983,18 +1153,27 @@ def enrich_film_tmdb(
                 time.sleep(retry_after)
                 continue
             if 500 <= resp.status_code < 600 and attempt < max_tries - 1:
-                time.sleep(2 ** attempt)
+                time.sleep(2**attempt)
                 continue
             resp.raise_for_status()
             return resp.json()
         raise RuntimeError(f"TMDb request failed: {url}")
+
     empty_result = {
         "title": "",
-        "overview": "", "genres": [], "vote_average": None, "vote_count": 0,
-        "director": "", "cast": "",
-        "poster_url": "", "poster_large_url": "", "backdrop_url": "",
-        "runtime": "", "trailer_url": "", "imdb_id": "",
-            "cached_at": _utc_iso_now(),
+        "overview": "",
+        "genres": [],
+        "vote_average": None,
+        "vote_count": 0,
+        "director": "",
+        "cast": "",
+        "poster_url": "",
+        "poster_large_url": "",
+        "backdrop_url": "",
+        "runtime": "",
+        "trailer_url": "",
+        "imdb_id": "",
+        "cached_at": _utc_iso_now(),
     }
 
     try:
@@ -1002,7 +1181,7 @@ def enrich_film_tmdb(
             "https://api.themoviedb.org/3/search/movie",
             {"api_key": api_key, "query": search_title, "language": "en-GB"},
         )
-        results = (sr.get("results") or [])
+        results = sr.get("results") or []
 
         chosen = _pick_best_tmdb_result(results, search_title)
 
@@ -1023,7 +1202,7 @@ def enrich_film_tmdb(
                     "https://api.themoviedb.org/3/search/movie",
                     {"api_key": api_key, "query": shorter, "language": "en-GB"},
                 )
-                r2 = (sr2.get("results") or [])
+                r2 = sr2.get("results") or []
                 candidate = _pick_best_tmdb_result(r2, shorter)
                 if candidate and candidate.get("id"):
                     chosen = candidate
@@ -1056,11 +1235,7 @@ def enrich_film_tmdb(
             if (c.get("job") or "").strip() == "Director"
         ]
         director_str = ", ".join(list(dict.fromkeys(directors))[:3])
-        cast_names = [
-            c["name"].strip()
-            for c in (credits.get("cast") or [])[:6]
-            if c.get("name")
-        ]
+        cast_names = [c["name"].strip() for c in (credits.get("cast") or [])[:6] if c.get("name")]
         cast_str = ", ".join(cast_names)
 
         poster_path = (movie.get("poster_path") or "").lstrip("/")
@@ -1073,7 +1248,7 @@ def enrich_film_tmdb(
         runtime_tmdb = movie.get("runtime") or 0
 
         trailer_key = None
-        for v in (movie.get("videos", {}).get("results") or []):
+        for v in movie.get("videos", {}).get("results") or []:
             if v.get("site") == "YouTube":
                 vtype = v.get("type", "").lower()
                 yt_key = v.get("key")
@@ -1089,7 +1264,9 @@ def enrich_film_tmdb(
         imdb_id = movie.get("imdb_id") or ""
 
         result = {
-            "title": _clean_display_title(movie.get("title") or chosen.get("title") or search_title),
+            "title": _clean_display_title(
+                movie.get("title") or chosen.get("title") or search_title
+            ),
             "overview": overview,
             "genres": genres,
             "vote_average": vote_average if vote_count >= MIN_TMDB_VOTES else None,
@@ -1172,15 +1349,17 @@ def _cast_clean(cast_str: str) -> str:
 
 def escape_and_fold_ical_text(text: str, prefix: str = "") -> str:
     """Escape and RFC 5545 line-fold iCalendar text values."""
-    escaped = text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+    escaped = (
+        text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+    )
     line = prefix + escaped
     if len(line) <= ICAL_LINE_LENGTH:
         return line
     parts = [line[:ICAL_LINE_LENGTH]]
     remain = line[ICAL_LINE_LENGTH:]
     while remain:
-        parts.append(" " + remain[:ICAL_LINE_LENGTH - 1])
-        remain = remain[ICAL_LINE_LENGTH - 1:]
+        parts.append(" " + remain[: ICAL_LINE_LENGTH - 1])
+        remain = remain[ICAL_LINE_LENGTH - 1 :]
     return ICAL_NEWLINE.join(parts)
 
 
@@ -1201,14 +1380,16 @@ def _make_alarm(alarm: Dict[str, Any], release_date: date) -> str:
         trigger_dt -= timedelta(days=days)
         trigger = trigger_dt.strftime("%Y%m%dT%H%M%S")
         trigger_line = f"TRIGGER;VALUE=DATE-TIME:{trigger}"
-    return ICAL_NEWLINE.join([
-        "BEGIN:VALARM",
-        "ACTION:DISPLAY",
-        f"DESCRIPTION:{alarm.get('description', 'Film Release Reminder')}",
-        trigger_line,
-        "END:VALARM",
-        "",
-    ])
+    return ICAL_NEWLINE.join(
+        [
+            "BEGIN:VALARM",
+            "ACTION:DISPLAY",
+            f"DESCRIPTION:{alarm.get('description', 'Film Release Reminder')}",
+            trigger_line,
+            "END:VALARM",
+            "",
+        ]
+    )
 
 
 def _event_uid(release_date: date, film_title: str, cinema_name: str, film_url: str) -> str:
@@ -1226,22 +1407,32 @@ def _calendars_match(out_dir: Path, films_by_cinema: dict, enabled_cinemas: dict
             logger.warning("Calendar unreadable: %s", path)
             return False
         expected = Counter(
-            (_event_uid(day, title, cinema, url), day.strftime("%Y%m%d"),
-             (day + timedelta(days=1)).strftime("%Y%m%d"))
+            (
+                _event_uid(day, title, cinema, url),
+                day.strftime("%Y%m%d"),
+                (day + timedelta(days=1)).strftime("%Y%m%d"),
+            )
             for day, title, cinema, url, _, _ in films_by_cinema.get(cid, [])
         )
         blocks = re.findall(r"(?ms)^BEGIN:VEVENT\n(.*?)^END:VEVENT$", "\n".join(lines))
         actual = Counter()
         for block in blocks:
-            fields = [re.findall(rf"(?m)^{key}:(.*)$", block)
-                      for key in ("UID", "DTSTART;VALUE=DATE", "DTEND;VALUE=DATE")]
+            fields = [
+                re.findall(rf"(?m)^{key}:(.*)$", block)
+                for key in ("UID", "DTSTART;VALUE=DATE", "DTEND;VALUE=DATE")
+            ]
             if any(len(field) != 1 for field in fields):
                 logger.warning("Calendar has incomplete event: %s", path)
                 return False
             actual[tuple(field[0] for field in fields)] += 1
-        if (not lines or lines[0] != "BEGIN:VCALENDAR" or lines[-1] != "END:VCALENDAR"
-                or len(blocks) != lines.count("BEGIN:VEVENT")
-                or len(blocks) != lines.count("END:VEVENT") or actual != expected):
+        if (
+            not lines
+            or lines[0] != "BEGIN:VCALENDAR"
+            or lines[-1] != "END:VCALENDAR"
+            or len(blocks) != lines.count("BEGIN:VEVENT")
+            or len(blocks) != lines.count("END:VEVENT")
+            or actual != expected
+        ):
             logger.warning("Calendar does not match current scrape: %s", path)
             return False
     return True
@@ -1265,7 +1456,8 @@ def make_ics_event(
     # Layout B if TMDb data present
     v = details.get("vote_average")
     has_tmdb = bool(
-        details.get("genres") or details.get("overview")
+        details.get("genres")
+        or details.get("overview")
         or (v is not None and isinstance(v, (int, float)))
     )
 
@@ -1277,7 +1469,9 @@ def make_ics_event(
             parts.append(stars)
         genres = details.get("genres")
         if genres:
-            gs = ", ".join(str(g).strip() for g in (genres if isinstance(genres, list) else [genres]) if g)
+            gs = ", ".join(
+                str(g).strip() for g in (genres if isinstance(genres, list) else [genres]) if g
+            )
             if gs:
                 parts.append(gs)
 
@@ -1296,7 +1490,9 @@ def make_ics_event(
     if film_url:
         parts.append("Book tickets: " + film_url)
     film_slug = _tmdb_cache_key(film_title)
-    parts.append(f"\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/{film_slug}.html")
+    parts.append(
+        f"\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/{film_slug}.html"
+    )
 
     description = "\n".join(parts)
 
@@ -1365,18 +1561,12 @@ def validate_configuration() -> None:
     if NOTIFICATIONS.get("enabled") and NOTIFICATIONS.get("alarms"):
         tp = re.compile(r"^([01]?\d|2[0-3]):[0-5]\d$")
         if not tp.match(NOTIFICATION_TIME):
-            raise ValueError(
-                f"Invalid NOTIFICATION_TIME '{NOTIFICATION_TIME}'. Must be HH:MM."
-            )
+            raise ValueError(f"Invalid NOTIFICATION_TIME '{NOTIFICATION_TIME}'. Must be HH:MM.")
         for alarm in NOTIFICATIONS["alarms"]:
             if "time" in alarm and not tp.match(alarm["time"]):
-                raise ValueError(
-                    f"Invalid alarm time '{alarm['time']}'. Must be HH:MM."
-                )
+                raise ValueError(f"Invalid alarm time '{alarm['time']}'. Must be HH:MM.")
             if "days_before" not in alarm and "hours_before" not in alarm:
-                raise ValueError(
-                    "Each alarm must have 'days_before' or 'hours_before'."
-                )
+                raise ValueError("Each alarm must have 'days_before' or 'hours_before'.")
 
     if CACHE_EXPIRY_DAYS < 1:
         raise ValueError(f"CACHE_EXPIRY_DAYS must be >= 1, got {CACHE_EXPIRY_DAYS}")
@@ -1399,8 +1589,10 @@ def main() -> None:
         sys.exit(1)
 
     start_time = _utc_now()
-    print(f"Scraping {len(enabled_cinemas)} cinema(s): "
-          f"{', '.join(c['name'] for c in enabled_cinemas.values())}\n")
+    print(
+        f"Scraping {len(enabled_cinemas)} cinema(s): "
+        f"{', '.join(c['name'] for c in enabled_cinemas.values())}\n"
+    )
 
     # Load film-detail cache (shared across threads)
     cache = load_cache()
@@ -1422,7 +1614,9 @@ def main() -> None:
         return results
 
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
-        futures = {ex.submit(scrape_cinema, cid, info): cid for cid, info in enabled_cinemas.items()}
+        futures = {
+            ex.submit(scrape_cinema, cid, info): cid for cid, info in enabled_cinemas.items()
+        }
         for fut in as_completed(futures, timeout=HTTP_TIMEOUT * 3):
             cid = futures[fut]
             try:
@@ -1448,7 +1642,9 @@ def main() -> None:
 
     whats_on_data: Dict[str, List[Dict]] = {}  # normalized_title -> [showtime dicts]
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as wex:
-        wfutures = {wex.submit(scrape_whats_on, cid, info): cid for cid, info in enabled_cinemas.items()}
+        wfutures = {
+            wex.submit(scrape_whats_on, cid, info): cid for cid, info in enabled_cinemas.items()
+        }
         for fut in as_completed(wfutures, timeout=HTTP_TIMEOUT * 3):
             cid = wfutures[fut]
             try:
@@ -1479,7 +1675,10 @@ def main() -> None:
                 val = tc.get(field)
                 if val and not fdetails.get(field):
                     if field == "vote_average":
-                        if float(val) == 0.0 or tc.get("vote_count", MIN_TMDB_VOTES) < MIN_TMDB_VOTES:
+                        if (
+                            float(val) == 0.0
+                            or tc.get("vote_count", MIN_TMDB_VOTES) < MIN_TMDB_VOTES
+                        ):
                             continue
                     fdetails[field] = val
             _apply_poster_fallback(fdetails)
@@ -1539,11 +1738,16 @@ def main() -> None:
                         extra = {}
                     if extra:
                         with _tmdb_cache_lock:
-                            tmdb_cache.setdefault(k, {}).update({**extra, "cached_at": _utc_iso_now()})
+                            tmdb_cache.setdefault(k, {}).update(
+                                {**extra, "cached_at": _utc_iso_now()}
+                            )
         sess.close()
         save_tmdb_cache(tmdb_cache)
-        logger.info("TMDb enrichment done: %d coming-soon + %d whats-on unique films",
-                     len(unique_by_key), len(whats_on_unique))
+        logger.info(
+            "TMDb enrichment done: %d coming-soon + %d whats-on unique films",
+            len(unique_by_key),
+            len(whats_on_unique),
+        )
     else:
         save_tmdb_cache(tmdb_cache)
     if not all_films:
@@ -1565,8 +1769,11 @@ def main() -> None:
     for film in all_films:
         films_by_cinema.setdefault(film[5], []).append(film)
 
-    if (fp == _load_fingerprint() and not os.environ.get("FORCE_REBUILD")
-            and _calendars_match(out_dir, films_by_cinema, enabled_cinemas)):
+    if (
+        fp == _load_fingerprint()
+        and not os.environ.get("FORCE_REBUILD")
+        and _calendars_match(out_dir, films_by_cinema, enabled_cinemas)
+    ):
         elapsed = (_utc_now() - start_time).total_seconds()
         print(f"\nFingerprint unchanged - nothing new. ({elapsed:.1f}s)")
         return
@@ -1601,7 +1808,12 @@ def main() -> None:
         ]
         if CALENDAR_TIMEZONE.strip():
             header.append(f"X-WR-TIMEZONE:{CALENDAR_TIMEZONE.strip()}")
-        ics = ICAL_NEWLINE.join(header) + ICAL_NEWLINE + "".join(events) + f"END:VCALENDAR{ICAL_NEWLINE}"
+        ics = (
+            ICAL_NEWLINE.join(header)
+            + ICAL_NEWLINE
+            + "".join(events)
+            + f"END:VCALENDAR{ICAL_NEWLINE}"
+        )
         (out_dir / f"merlin-{cid}.ics").write_text(ics, encoding="utf-8")
         logger.info("Wrote %s (%d events)", f"merlin-{cid}.ics", len(events))
 
@@ -1627,7 +1839,11 @@ def main() -> None:
     stats = {
         "past_30_days": sum(1 for d, _ in release_history if past_30 <= d <= today),
         "ytd_past": sum(1 for d, _ in release_history if d.year == today.year and d < today),
-        "this_month": sum(1 for d, _ in unique_releases if d.year == today.year and d.month == today.month and d >= today),
+        "this_month": sum(
+            1
+            for d, _ in unique_releases
+            if d.year == today.year and d.month == today.month and d >= today
+        ),
         "this_year": sum(1 for d, _ in unique_releases if d.year == today.year and d >= today),
         "total_upcoming": sum(1 for d, _ in unique_releases if d >= today),
     }
@@ -1643,7 +1859,6 @@ def main() -> None:
             continue
         # Film is "now showing" if it has any showtimes this week
         min_date = min(st["date"] for st in all_st)
-        max_date = max(st["date"] for st in all_st)
         has_screening = bool(wf_list[0].get("screening", ""))
         if min_date > today + timedelta(days=7) and not has_screening:
             continue
@@ -1670,17 +1885,21 @@ def main() -> None:
         screening = wf_list[0].get("screening", "")
         categories = wf_list[0].get("categories", []) or []
         is_event = _is_event_cinema(wf_list[0]["title"], screening, categories)
-        now_showing_films.append({
-            "title": wf_list[0]["title"],
-            "display_title": _clean_display_title((tmdb_cache.get(slug) or {}).get("title") or wf_list[0]["title"]),
-            "slug": slug,
-            "cinemas": cinemas_set,
-            "showtimes": all_st,
-            "min_date": min_date,
-            "poster": poster,
-            "screening": screening,
-            "is_event": is_event,
-        })
+        now_showing_films.append(
+            {
+                "title": wf_list[0]["title"],
+                "display_title": _clean_display_title(
+                    (tmdb_cache.get(slug) or {}).get("title") or wf_list[0]["title"]
+                ),
+                "slug": slug,
+                "cinemas": cinemas_set,
+                "showtimes": all_st,
+                "min_date": min_date,
+                "poster": poster,
+                "screening": screening,
+                "is_event": is_event,
+            }
+        )
     now_showing_films.sort(key=lambda f: (f["min_date"], f["title"]))
 
     # ── Special Events / Hollywood split ─────────────────────────────────────
@@ -1692,10 +1911,14 @@ def main() -> None:
     sys.modules["html_templates"].CINEMAS = CINEMAS
 
     # Write index.html
-    html = build_index_html(enabled_cinemas, films_by_cinema, stats=stats,
-                            now_showing_live=now_showing_hollywood,
-                            special_events=special_events,
-                            new_slugs=new_slugs)
+    html = build_index_html(
+        enabled_cinemas,
+        films_by_cinema,
+        stats=stats,
+        now_showing_live=now_showing_hollywood,
+        special_events=special_events,
+        new_slugs=new_slugs,
+    )
     (out_dir / "index.html").write_text(html, encoding="utf-8")
     logger.info("Wrote %s/index.html", OUTPUT_DIR)
 
@@ -1710,13 +1933,25 @@ def main() -> None:
             # Copy to avoid mutating all_films entries
             merged = dict(fdetails)
             film_pages[slug] = {
-                "title": title, "details": merged, "cinemas": [],
+                "title": title,
+                "details": merged,
+                "cinemas": [],
                 "release_date": rd,
             }
         film_pages[slug]["cinemas"].append((cname, furl, rd, cid))
         # Merge details from entries with more data (operate on our copy)
         existing = film_pages[slug]["details"]
-        for key in ("title", "overview", "poster_url", "poster_large_url", "backdrop_url", "trailer_url", "director", "cast", "runtime"):
+        for key in (
+            "title",
+            "overview",
+            "poster_url",
+            "poster_large_url",
+            "backdrop_url",
+            "trailer_url",
+            "director",
+            "cast",
+            "runtime",
+        ):
             if not existing.get(key) and fdetails.get(key):
                 existing[key] = fdetails[key]
 
@@ -1727,7 +1962,8 @@ def main() -> None:
             slug = _tmdb_cache_key(wf["title"])
             if slug not in now_showing_entries:
                 now_showing_entries[slug] = {
-                    "title": wf["title"], "slug": slug,
+                    "title": wf["title"],
+                    "slug": slug,
                     "details": {
                         "screening": wf.get("screening", ""),
                         "screening_feature": wf.get("screening_feature", ""),
@@ -1761,7 +1997,10 @@ def main() -> None:
                 val = tc.get(field)
                 if val and not page["details"].get(field):
                     if field == "vote_average":
-                        if float(val) == 0.0 or tc.get("vote_count", MIN_TMDB_VOTES) < MIN_TMDB_VOTES:
+                        if (
+                            float(val) == 0.0
+                            or tc.get("vote_count", MIN_TMDB_VOTES) < MIN_TMDB_VOTES
+                        ):
                             continue
                     page["details"][field] = val
 
@@ -1772,11 +2011,10 @@ def main() -> None:
     for slug, page in film_pages.items():
         film_showtimes = sorted(
             showtimes_by_slug.get(slug, []),
-            key=lambda s: (s["date"], s["time"], s.get("cinema_name", ""))
+            key=lambda s: (s["date"], s["time"], s.get("cinema_name", "")),
         )
         page_html = build_film_page(
-            page["title"], slug, page["details"], page["cinemas"],
-            showtimes=film_showtimes or None
+            page["title"], slug, page["details"], page["cinemas"], showtimes=film_showtimes or None
         )
         (films_dir / f"{slug}.html").write_text(page_html, encoding="utf-8")
     current_film_slugs = set(film_pages.keys())
@@ -1796,7 +2034,10 @@ def main() -> None:
                 slug_to_page[slug] = (poster_url, page)
         if slug_to_page:
             with ThreadPoolExecutor(max_workers=min(4, MAX_WORKERS)) as pex:
-                futures = {pex.submit(_download_poster, url, slug, poster_sess): slug for slug, (url, _) in slug_to_page.items()}
+                futures = {
+                    pex.submit(_download_poster, url, slug, poster_sess): slug
+                    for slug, (url, _) in slug_to_page.items()
+                }
                 updated_slugs: set = set()
                 for fut in as_completed(futures):
                     slug = futures[fut]
@@ -1812,10 +2053,15 @@ def main() -> None:
                 page = film_pages[slug]
                 film_showtimes = sorted(
                     showtimes_by_slug.get(slug, []),
-                    key=lambda s: (s["date"], s["time"], s.get("cinema_name", ""))
+                    key=lambda s: (s["date"], s["time"], s.get("cinema_name", "")),
                 )
-                page_html = build_film_page(page["title"], slug, page["details"], page["cinemas"],
-                    showtimes=film_showtimes or None)
+                page_html = build_film_page(
+                    page["title"],
+                    slug,
+                    page["details"],
+                    page["cinemas"],
+                    showtimes=film_showtimes or None,
+                )
                 (films_dir / f"{slug}.html").write_text(page_html, encoding="utf-8")
     finally:
         poster_sess.close()
@@ -1840,16 +2086,18 @@ def main() -> None:
             slug = _tmdb_cache_key(title)
             if slug not in _film_entries:
                 _film_entries[slug] = {
-                    "title": title, "release_date": rd, "slug": slug,
-                    "details": fdetails, "cinemas": {},
+                    "title": title,
+                    "release_date": rd,
+                    "slug": slug,
+                    "details": fdetails,
+                    "cinemas": {},
                 }
             _film_entries[slug]["cinemas"][cname] = (furl, rd)
             if rd < _film_entries[slug]["release_date"]:
                 _film_entries[slug]["release_date"] = rd
     _all_films_list = sorted(_film_entries.values(), key=lambda f: f["release_date"])
     cs_films_sorted = sorted(
-        [f for f in _all_films_list if f["release_date"] > today],
-        key=lambda f: f["release_date"]
+        [f for f in _all_films_list if f["release_date"] > today], key=lambda f: f["release_date"]
     )
     for cid, info in enabled_cinemas.items():
         page_html = build_cinema_page(cid, info, now_showing_films, cs_films_sorted)
@@ -1867,7 +2115,9 @@ def main() -> None:
     _save_fingerprint(fp)
 
     elapsed = (_utc_now() - start_time).total_seconds()
-    print(f"\n✓ Created {OUTPUT_DIR}/ with {len(films_by_cinema)} calendar(s), {len(film_pages)} film page(s), {len(enabled_cinemas)} cinema page(s), sitemap.xml, and index page ({elapsed:.1f}s)\n")
+    print(
+        f"\n✓ Created {OUTPUT_DIR}/ with {len(films_by_cinema)} calendar(s), {len(film_pages)} film page(s), {len(enabled_cinemas)} cinema page(s), sitemap.xml, and index page ({elapsed:.1f}s)\n"
+    )
 
     for d, group in groupby(all_films, key=lambda x: x[0]):
         print(f"{d.strftime('%d %B %Y')}:")
