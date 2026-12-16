@@ -538,22 +538,18 @@ def parse_uk_date(text: str, scrape_date: date) -> Optional[date]:
         return today
     if "tomorrow" in text.lower():
         return today + timedelta(days=1)
-    m = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})", text)
-    if m:
-        day, month_str, year = int(m.group(1)), m.group(2), int(m.group(3))
+    match = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)(?:\s+(\d{4})\b)?", text)
+    if not match:
+        return None
+    day, month_name, explicit_year = match.groups()
+    year = int(explicit_year) if explicit_year else scrape_date.year
+    for fmt in ("%B", "%b"):
         try:
-            return datetime.strptime(f"{day} {month_str} {year}", "%d %B %Y").date()
-        except ValueError:
-            pass
-    m = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)(?:\s|$)", text)
-    if m:
-        day, month_str = int(m.group(1)), m.group(2)
-        year = scrape_date.year
-        try:
-            dt = datetime.strptime(f"{day} {month_str} {year}", "%d %B %Y").date()
-            if dt < today:
-                dt = datetime.strptime(f"{day} {month_str} {year + 1}", "%d %B %Y").date()
-            return dt
+            month = datetime.strptime(month_name, fmt).month
+            parsed = date(year, month, int(day))
+            if not explicit_year and parsed < today:
+                parsed = date(year + 1, month, int(day))
+            return parsed
         except ValueError:
             pass
     return None

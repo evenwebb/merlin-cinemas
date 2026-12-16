@@ -38,6 +38,9 @@ jobs:
           UV_SYSTEM_PYTHON: 1
         run: uv pip install -r requirements.txt
 
+      - name: Run regression tests
+        run: python -m unittest discover -s tests
+
       - name: Restore scraper caches
         uses: actions/cache@v4
         with:
@@ -52,6 +55,7 @@ jobs:
 
       - name: Run scraper (with retries)
         id: scraped
+        shell: bash
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           SCRAPER_RUN_ATTEMPTS: ${{ vars.SCRAPER_RUN_ATTEMPTS || '2' }}
@@ -76,6 +80,7 @@ jobs:
             attempt=$((attempt + 1))
           done
           echo "SCRAPER_OK=false" >> "$GITHUB_OUTPUT"
+          exit 1
 
       - name: Commit and push changes
         if: steps.scraped.outputs.SCRAPER_OK == 'true'
@@ -93,7 +98,8 @@ jobs:
           FOUND=0
           for f in docs/merlin-*.ics; do
             if [ -f "$f" ]; then
-              FOUND=$((FOUND + $(grep -c 'BEGIN:VEVENT' "$f" 2>/dev/null || echo 0)))
+              COUNT=$(grep -c 'BEGIN:VEVENT' "$f" || test "$?" -eq 1)
+              FOUND=$((FOUND + COUNT))
             fi
           done
           PAGES=$(find docs/films -maxdepth 1 -name '*.html' 2>/dev/null | wc -l)
@@ -111,7 +117,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Create or update failure issue
-        if: steps.scraped.outputs.SCRAPER_OK != 'true' && env.CREATE_FAILURE_ISSUE == 'true'
+        if: failure() && steps.scraped.outputs.SCRAPER_OK == 'false' && env.CREATE_FAILURE_ISSUE == 'true'
         uses: actions/github-script@v7
         with:
           script: |
