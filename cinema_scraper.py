@@ -15,6 +15,7 @@ import sys
 import threading
 import time
 import warnings
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
 from itertools import groupby
@@ -1210,6 +1211,42 @@ def _make_alarm(alarm: Dict[str, Any], release_date: date) -> str:
     ])
 
 
+def _event_uid(release_date: date, film_title: str, cinema_name: str, film_url: str) -> str:
+    seed = f"{release_date.isoformat()}|{film_title}|{cinema_name}|{film_url or ''}"
+    return f"{hashlib.sha1(seed.encode()).hexdigest()}@merlin-cinemas"
+
+
+def _calendars_match(out_dir: Path, films_by_cinema: dict, enabled_cinemas: dict) -> bool:
+    """Check each feed against the freshly scraped premiere dates and identities."""
+    for cid in enabled_cinemas:
+        path = out_dir / f"merlin-{cid}.ics"
+        try:
+            lines = path.read_text(encoding="utf-8").splitlines()
+        except (OSError, UnicodeError):
+            logger.warning("Calendar unreadable: %s", path)
+            return False
+        expected = Counter(
+            (_event_uid(day, title, cinema, url), day.strftime("%Y%m%d"),
+             (day + timedelta(days=1)).strftime("%Y%m%d"))
+            for day, title, cinema, url, _, _ in films_by_cinema.get(cid, [])
+        )
+        blocks = re.findall(r"(?ms)^BEGIN:VEVENT\n(.*?)^END:VEVENT$", "\n".join(lines))
+        actual = Counter()
+        for block in blocks:
+            fields = [re.findall(rf"(?m)^{key}:(.*)$", block)
+                      for key in ("UID", "DTSTART;VALUE=DATE", "DTEND;VALUE=DATE")]
+            if any(len(field) != 1 for field in fields):
+                logger.warning("Calendar has incomplete event: %s", path)
+                return False
+            actual[tuple(field[0] for field in fields)] += 1
+        if (not lines or lines[0] != "BEGIN:VCALENDAR" or lines[-1] != "END:VCALENDAR"
+                or len(blocks) != lines.count("BEGIN:VEVENT")
+                or len(blocks) != lines.count("END:VEVENT") or actual != expected):
+            logger.warning("Calendar does not match current scrape: %s", path)
+            return False
+    return True
+
+
 def make_ics_event(
     release_date: date,
     film_title: str,
@@ -1219,8 +1256,7 @@ def make_ics_event(
 ) -> str:
     """Build a single VEVENT iCalendar block."""
     dtend = release_date + timedelta(days=1)
-    uid_seed = f"{release_date.isoformat()}|{film_title}|{cinema_name}|{film_url or ''}"
-    uid = f"{hashlib.sha1(uid_seed.encode()).hexdigest()}@merlin-cinemas"
+    uid = _event_uid(release_date, film_title, cinema_name, film_url)
     dtstamp = _utc_now().strftime("%Y%m%dT%H%M%SZ")
     details = film_details or {}
 
@@ -1380,7 +1416,7 @@ def main() -> None:
                 results.append((*f, cid))
         except Exception as e:
             logger.error("Error scraping %s: %s", info["location"], e)
-            print(f"✗ {info['name']}: Error - {e}")
+            raise
         finally:
             sess.close()
         return results
@@ -1395,7 +1431,7 @@ def main() -> None:
                 print(f"✓ {enabled_cinemas[cid]['name']}: Found {len(films)} film(s)")
             except Exception as e:
                 logger.error("Thread failed for %s: %s", enabled_cinemas[cid]["name"], e)
-                print(f"✗ {enabled_cinemas[cid]['name']}: Error - {e}")
+                raise
 
     save_cache(cache)
 
@@ -1406,8 +1442,7 @@ def main() -> None:
             return scrape_cinema_whats_on(cid, info["location"], session=sess)
         except Exception as e:
             logger.error("Error scraping whats-on %s: %s", info["location"], e)
-            print(f"✗ {info['name']} whats-on: Error - {e}")
-            return []
+            raise
         finally:
             sess.close()
 
@@ -1426,7 +1461,7 @@ def main() -> None:
                 print(f"✓ {enabled_cinemas[cid]['name']} whats-on: Found {len(wfilms)} film(s)")
             except Exception as e:
                 logger.error("Whats-on thread failed for %s: %s", enabled_cinemas[cid]["name"], e)
-                print(f"✗ {enabled_cinemas[cid]['name']} whats-on: Error - {e}")
+                raise
 
     # ── TMDb enrichment ───────────────────────────────────────────────────
     api_key = (os.environ.get("TMDB_API_KEY") or "").strip()
@@ -1522,23 +1557,20 @@ def main() -> None:
         print("Error: Health check failed. Check cinema_log.txt for details.")
         sys.exit(1)
 
-    # ── Fingerprint check ────────────────────────────────────────────────────
+    # A matching fingerprint alone cannot certify the checked-in artifact.
     fp = _compute_fingerprint(all_films)
-    prev_fp = _load_fingerprint()
-    if fp == prev_fp and not os.environ.get("FORCE_REBUILD"):
+    out_dir = Path(OUTPUT_DIR)
+    all_films.sort(key=lambda x: (x[0], x[2]))
+    films_by_cinema: Dict[str, List] = {}
+    for film in all_films:
+        films_by_cinema.setdefault(film[5], []).append(film)
+
+    if (fp == _load_fingerprint() and not os.environ.get("FORCE_REBUILD")
+            and _calendars_match(out_dir, films_by_cinema, enabled_cinemas)):
         elapsed = (_utc_now() - start_time).total_seconds()
         print(f"\nFingerprint unchanged - nothing new. ({elapsed:.1f}s)")
         return
 
-    # Sort by date then cinema
-    all_films.sort(key=lambda x: (x[0], x[2]))
-
-    # Group by cinema
-    films_by_cinema: Dict[str, List] = {}
-    for f in all_films:
-        films_by_cinema.setdefault(f[5], []).append(f)
-
-    out_dir = Path(OUTPUT_DIR)
     out_dir.mkdir(parents=True, exist_ok=True)
 
     write_style_css(out_dir)
@@ -1573,6 +1605,8 @@ def main() -> None:
         (out_dir / f"merlin-{cid}.ics").write_text(ics, encoding="utf-8")
         logger.info("Wrote %s (%d events)", f"merlin-{cid}.ics", len(events))
 
+    if not _calendars_match(out_dir, films_by_cinema, enabled_cinemas):
+        raise RuntimeError("Generated premiere calendars failed validation")
     _save_sequence_state()
 
     # ── Release stats ─────────────────────────────────────────────────────
