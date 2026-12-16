@@ -140,6 +140,15 @@ TMDB_API_KEY=your_key_here python3 cinema_scraper.py
 
 ---
 
+## Repository layout
+
+- `cinema_scraper.py`: scraper and command-line entry point.
+- `html_templates.py`: shared rendering and presentation helpers.
+- `data/`: checked-in scrape cache, release history, fingerprint and calendar revision state.
+- `docs/`: published site and calendar feeds.
+- `tests/`: automated regression tests (`python -m unittest discover -s tests`).
+- `logs/`: local runtime logs, excluded from version control.
+
 ## GitHub Pages
 
 1. Settings → Pages → Deploy from a branch
@@ -151,7 +160,7 @@ TMDB_API_KEY=your_key_here python3 cinema_scraper.py
 Workflow at `.github/workflows/scrape.yml`:
 - Schedule: daily 09:00 UTC, manual trigger
 - Timeout: 15 minutes, 2 retries with escalating delays
-- Restores caches between runs, auto-commits changes
+- Uses the latest checked-in state and auto-commits changes
 - Optional failure issue creation
 
 ## Dependencies

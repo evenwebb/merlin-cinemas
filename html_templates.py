@@ -26,7 +26,7 @@ CERT_IMAGES = {"U": "cert-u.png", "PG": "cert-pg.png", "12": "cert-12.png",
                "12A": "cert-12a.png", "15": "cert-15.png", "18": "cert-18.png"}
 CERTS_DIR = "docs/certs"
 POSTERS_DIR = "docs/posters"
-FINGERPRINT_FILE = ".scrape_fingerprint"
+FINGERPRINT_FILE = "data/scrape-fingerprint.txt"
 MERLIN_SKIP_TMDB = [
     "live nation", "tribute", "comedy club", "pantomime", "panto",
     "psychic", "candlelit", "on tour", "presented by", "choir", "orchestra",

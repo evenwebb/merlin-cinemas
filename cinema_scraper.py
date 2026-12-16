@@ -54,11 +54,11 @@ ICAL_LINE_LENGTH = 75
 ICAL_NEWLINE = "\r\n"
 CALENDAR_TIMEZONE = os.getenv("CALENDAR_TIMEZONE", "Europe/London")
 OUTPUT_DIR = "docs"
-RELEASE_HISTORY_PATH = ".release_history.json"
+RELEASE_HISTORY_PATH = "data/release-history.json"
 RELEASE_HISTORY_MAX_DAYS = 730
-CACHE_FILE = ".film_cache.json"
+CACHE_FILE = "data/film-cache.json"
 CACHE_EXPIRY_DAYS = 7
-TMDB_CACHE_FILE = ".tmdb_cache.json"
+TMDB_CACHE_FILE = "data/tmdb-cache.json"
 TMDB_CACHE_DAYS = 30
 TMDB_DELAY_SEC = 0.2
 # TMDb ratings from fewer votes swing wildly (a 3-vote film can show 10/10)
@@ -66,7 +66,6 @@ MIN_TMDB_VOTES = 30
 POSTERS_DIR = "docs/posters"
 CERTS_DIR = "docs/certs"
 RATINGS_DIR = "docs/ratings"
-FINGERPRINT_FILE = ".scrape_fingerprint"
 MIN_SYNOPSIS_LENGTH = 50
 MAX_SYNOPSIS_LENGTH = 500
 SYNOPSIS_SKIP_TERMS = ["cookie", "privacy", "terms", "wheelchair", "audio description"]
@@ -333,7 +332,8 @@ TMDB_GENRE_MAP = {
 # ── Logging ────────────────────────────────────────────────────────────────────
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
-err_handler = logging.FileHandler("cinema_log.txt")
+Path("logs").mkdir(exist_ok=True)
+err_handler = logging.FileHandler("logs/cinema.log", delay=True)
 err_handler.setLevel(logging.WARNING)
 logger.addHandler(err_handler)
 @_atexit.register
@@ -1322,7 +1322,7 @@ def make_ics_event(
 
 
 # ── Dynamic SEQUENCE management (#3) ──────────────────────────────────────────
-_SEQ_STATE_FILE = ".ics_sequence.json"
+_SEQ_STATE_FILE = "data/ics-sequence.json"
 _seq_state_cache: Optional[Dict[str, dict]] = None
 
 
@@ -1554,7 +1554,7 @@ def main() -> None:
     # ── Health check (run before fingerprint so broken scrapes are always caught) ─
     if not _health_check(all_films, enabled_cinemas):
         logger.error("Health check failed - exiting before generating output")
-        print("Error: Health check failed. Check cinema_log.txt for details.")
+        print("Error: Health check failed. Check logs/cinema.log for details.")
         sys.exit(1)
 
     # A matching fingerprint alone cannot certify the checked-in artifact.

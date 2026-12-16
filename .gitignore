@@ -15,6 +15,11 @@ env/
 .env.*
 
 # Runtime logs
+logs/
 cinema_log.txt
 *.log
 
+# Local test output and interrupted writes
+.pytest_cache/
+.coverage
+*.tmp
