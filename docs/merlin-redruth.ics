@@ -9,8 +9,25 @@ X-WR-CALNAME:Merlin Regal Cinema & Theatre Movie Premieres
 X-WR-CALDESC:Upcoming movie premieres at Merlin Cinemas Regal Cinema & Theatre
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
+UID:07451cc37c3b3452b3306e4c1342df5cd713aabb@merlin-cinemas
+DTSTAMP:20261218T160705Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bring Your Own Baby Screening: Dune: Part Three @ Merlin Redruth
+DESCRIPTION:Bring Your Own Baby Screening: Dune: Part Three (2h)\nDocumenta
+ ry\n\nAn investigation into our landscape's hidden fire stories and on-the
+ -ground experiences of firefighters and residents struggling through deadl
+ y fires.\n\nStarring: Marily Woodhouse\n\nFilm release at Merlin Cinemas R
+ edruth\nBook tickets: /film/dune-part-three-byob\n\nFilm details: https://
+ evenwebb.github.io/merlin-cinemas/films/bring-your-own-baby-screening-dune
+ -part-three.html
+LOCATION:Merlin Cinemas Redruth
+URL:/film/dune-part-three-byob
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:156bb83849f451fc93280086c1259bbf925066fc@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Supply & Demand: Parts 2–4 + Live Q&A @ Merlin Redruth
@@ -24,43 +41,8 @@ URL:/film/supply-and-demand-parts-24-with-live-q-and-a
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:36c999676d693eacf463dd76ce892ed952c69b80@merlin-cinemas
-DTSTAMP:20261217T162119Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:The Angry Birds Movie 3 @ Merlin Redruth
-DESCRIPTION:The Angry Birds Movie 3 (1h 36min)\nAdventure\, Animation\, Com
- edy\, Family\, Science Fiction\n\nRed faces his greatest challenge yet—sur
- viving fatherhood… while saving the world.\n\nStarring: Jason Sudeikis\, J
- osh Gad\, Rachel Bloom\, Emma Myers\, Walker Scobell\, Danny McBride\n\nFi
- lm release at Merlin Cinemas Redruth\nBook tickets: /film/the-angry-birds-
- movie-3\n\nFilm details: https://evenwebb.github.io/merlin-cinemas/films/t
- he-angry-birds-movie-3.html
-LOCATION:Merlin Cinemas Redruth
-URL:/film/the-angry-birds-movie-3
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:e1c29b2bad10117a147b0abea8b8d3e0d19da4a8@merlin-cinemas
-DTSTAMP:20261217T162119Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Jumanji: Open World @ Merlin Redruth
-DESCRIPTION:Jumanji: Open World (2h 1min)\nAdventure\, Comedy\, Fantasy\n\n
- Our heroes have escaped the ever-changing jungles of Jumanji before\, but 
- this time\, the game comes home—as Jumanji breaks free of its console\, un
- leashing its chaos into our world.\n\nStarring: Dwayne Johnson\, Kevin Har
- t\, Jack Black\, Karen Gillan\, Alex Wolff\, Morgan Turner\n\nFilm release
-  at Merlin Cinemas Redruth\nBook tickets: /film/jumanji-open-world\n\nFilm
-  details: https://evenwebb.github.io/merlin-cinemas/films/jumanji-open-wor
- ld.html
-LOCATION:Merlin Cinemas Redruth
-URL:/film/jumanji-open-world
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
 UID:abc7c07c9f44d85da4ff7741b2390c8d355dae7f@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Werwulf @ Merlin Redruth
@@ -75,7 +57,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:08084ac251c5ee9e17d0e40f9afbc367a0b574bb@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ink @ Merlin Redruth
@@ -91,8 +73,25 @@ URL:/film/ink
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:b6d73fb88af4e55db042aa9acbc0f7c6e9bc4766@merlin-cinemas
+DTSTAMP:20261218T160705Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:The Beekeeper 2 @ Merlin Redruth
+DESCRIPTION:The Beekeeper 2 (1h 56min)\nAction\, Crime\, Thriller\n\nPulled
+  back into the fight when the Beekeeper organization goes rogue and sets i
+ ts sights on controlling the government\, Clay must take on the very group
+  that made him.\n\nStarring: Jason Statham\, Jeremy Irons\, Yara Shahidi\,
+  Emmy Raver-Lampman\, Bobby Naderi\, Jemma Redgrave\n\nFilm release at Mer
+ lin Cinemas Redruth\nBook tickets: /film/the-beekeeper-2\n\nFilm details: 
+ https://evenwebb.github.io/merlin-cinemas/films/the-beekeeper-2.html
+LOCATION:Merlin Cinemas Redruth
+URL:/film/the-beekeeper-2
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:5ec34d44c9fb40a566105c5df710bc0fbc53966d@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Debut @ Merlin Redruth
@@ -111,7 +110,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6eb21c0fff44d4f51604a6e9bee8befd65cfcf9b@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Children Of Blood And Bone @ Merlin Redruth
@@ -129,7 +128,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:6fd8094845e2c3eaa7cc54ffc581e2d0ae65a241@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:The Rescue @ Merlin Redruth
@@ -146,7 +145,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a9e7caf8bc37c62b76b322223b23f7ffe525ea36@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Elsinore @ Merlin Redruth
@@ -163,7 +162,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:c4ab804fd907000714bbe3103df41bcd07aea4d0@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King @ Merlin Redruth
@@ -180,7 +179,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:45add96410ca0c44928b2b0eaa6ea04ff450834a@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain @ Merlin Redruth
@@ -198,7 +197,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:a1119d6c85dfbfea9fc1a5bb0dfb289993a1a981@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point @ Merlin Redruth
@@ -217,7 +216,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:5ecebf185a4ace8aed7d2bfc471bc0d106be7d5a@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Tender Loving Care @ Merlin Redruth
@@ -235,7 +234,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:2ebf8c41155e18f216fe30085a7b5ab437fd5972@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew @ Merlin Redruth
@@ -253,7 +252,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe963c9cb9845240064f4252d0c1380c4d129ad@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:CoComelon: The Movie @ Merlin Redruth
@@ -273,7 +272,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:32152e9923f6be3485a90050a1fbf6f812997245@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:K-Pop: The Debut @ Merlin Redruth
@@ -292,7 +291,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:703a8c76105f67c0422e34b81ca75c85410b139c@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto @ Merlin Redruth
@@ -312,7 +311,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:92d9a02200114dd6ec9fd0558accc786b9313be2@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs @ Merlin Redruth
@@ -332,7 +331,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:f81b85988bbab99d9b10cf9cbc1d3b07cb66844f@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic The Hedgehog 4 @ Merlin Redruth
@@ -353,7 +352,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:52c08d74d4a9538ff56635fc694312147d7ff043@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Godzilla X Kong: Supernova @ Merlin Redruth
@@ -375,7 +374,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:9a1f09cdee54ba04895e94c53747c07222f66a56@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Panic Carefully @ Merlin Redruth
@@ -392,7 +391,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:47c2159b91304e8c7e4375e92f5facec8c2545e5@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone @ Merlin Redruth
@@ -410,7 +409,7 @@ SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:ceb2c58a0d5f134c4a40a3dbbaab7f56fbfb55dd@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:How To Train Your Dragon 2 @ Merlin Redruth
@@ -433,7 +432,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:3705717d2c9b5ce9790ccb6db755f5a7652f6f55@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Star Wars: Starfighter @ Merlin Redruth
@@ -451,7 +450,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:caa64087c600561cae7692fa8444e408b5d1d073@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Spider-Man: Beyond The Spider-Verse @ Merlin Redruth
@@ -473,7 +472,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:7d0bbc8fea8cb59eb8a7b54812854453816aaae0@merlin-cinemas
-DTSTAMP:20261217T162119Z
+DTSTAMP:20261218T160705Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Shrek 5 @ Merlin Redruth
