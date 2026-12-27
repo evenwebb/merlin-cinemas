@@ -9,6 +9,31 @@ import requests
 import cinema_scraper as scraper
 
 
+class TmdbCacheUpdateTests(TestCase):
+    def test_unchanged_entry_keeps_original_timestamp(self):
+        cache = {
+            "film": {
+                "title": "Film",
+                "overview": "Plot",
+                "cached_at": "2026-12-01T00:00:00+00:00",
+            }
+        }
+        changed = scraper.update_tmdb_cache_entry(
+            cache, "film", {"title": "Film", "overview": "Plot"}
+        )
+        self.assertFalse(changed)
+        self.assertEqual(cache["film"]["cached_at"], "2026-12-01T00:00:00+00:00")
+
+    def test_new_and_changed_entries_are_stored_with_fresh_timestamp(self):
+        cache = {}
+        self.assertTrue(scraper.update_tmdb_cache_entry(cache, "film", {"title": "Film"}))
+        self.assertIn("cached_at", cache["film"])
+        with patch.object(scraper, "_utc_iso_now", return_value="2026-12-27T00:00:00+00:00"):
+            self.assertTrue(scraper.update_tmdb_cache_entry(cache, "film", {"title": "Film 2"}))
+        self.assertEqual(cache["film"]["title"], "Film 2")
+        self.assertEqual(cache["film"]["cached_at"], "2026-12-27T00:00:00+00:00")
+
+
 class CalendarValidationTests(TestCase):
     def test_source_year_and_sparse_cinema_match_feed(self):
         html = """

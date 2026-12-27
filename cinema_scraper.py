@@ -584,6 +584,26 @@ def save_tmdb_cache(cache: Dict[str, dict]) -> None:
     _save_json_cache(TMDB_CACHE_FILE, cache, "TMDb cache")
 
 
+def update_tmdb_cache_entry(cache: Dict[str, dict], key: str, extra: Dict[str, Any]) -> bool:
+    """Store an enriched TMDb entry only when it is new or actually changed.
+
+    Refreshing cached_at on every run kept old entries from ever expiring and
+    made the cache file change daily even when nothing had changed.
+    """
+    if not extra:
+        return False
+    comparable = {field: value for field, value in extra.items() if field != "cached_at"}
+    existing = cache.get(key)
+    if existing is not None:
+        if all(existing.get(field) == value for field, value in comparable.items()):
+            return False
+        existing.update(comparable)
+        existing["cached_at"] = _utc_iso_now()
+        return True
+    cache[key] = {**comparable, "cached_at": _utc_iso_now()}
+    return True
+
+
 def load_release_history() -> set:
     path = Path(RELEASE_HISTORY_PATH)
     if not path.is_file():
@@ -1738,9 +1758,7 @@ def main() -> None:
                         extra = {}
                     if extra:
                         with _tmdb_cache_lock:
-                            tmdb_cache.setdefault(k, {}).update(
-                                {**extra, "cached_at": _utc_iso_now()}
-                            )
+                            update_tmdb_cache_entry(tmdb_cache, k, extra)
         sess.close()
         save_tmdb_cache(tmdb_cache)
         logger.info(

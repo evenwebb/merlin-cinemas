@@ -26,17 +26,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
       PIP_DISABLE_PIP_VERSION_CHECK: "1"
       CREATE_FAILURE_ISSUE: ${{ vars.CREATE_FAILURE_ISSUE || 'true' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
-      - uses: astral-sh/setup-uv@v4
+      - uses: astral-sh/setup-uv@v10
         with:
           enable-cache: true
           cache-dependency-glob: |
@@ -63,6 +62,7 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           SCRAPER_RUN_ATTEMPTS: ${{ vars.SCRAPER_RUN_ATTEMPTS || '2' }}
         run: |
+          set -o pipefail
           mkdir -p logs
           ATTEMPTS="${SCRAPER_RUN_ATTEMPTS:-2}"
           if [ "$ATTEMPTS" -lt 1 ]; then ATTEMPTS=1; fi
@@ -96,21 +96,35 @@ jobs:
             echo "No changes to commit."
             exit 0
           fi
-          FOUND=0
-          for f in docs/merlin-*.ics; do
-            if [ -f "$f" ]; then
-              COUNT=$(grep -c 'BEGIN:VEVENT' "$f" || test "$?" -eq 1)
-              FOUND=$((FOUND + COUNT))
+          if git diff --cached --quiet -- docs/; then
+            git commit -m "Update caches - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          else
+            FOUND=0
+            for f in docs/merlin-*.ics; do
+              if [ -f "$f" ]; then
+                COUNT=$(grep -c 'BEGIN:VEVENT' "$f" || test "$?" -eq 1)
+                FOUND=$((FOUND + COUNT))
+              fi
+            done
+            PAGES=$(find docs/films -maxdepth 1 -name '*.html' 2>/dev/null | wc -l)
+            CINEMAS=$(find docs -maxdepth 1 -name '*.html' ! -name 'index.html' 2>/dev/null | wc -l)
+            git commit -m "Update: ${FOUND} premieres, ${PAGES} film pages, ${CINEMAS} cinema pages — $(date -u +'%Y-%m-%d %H:%M UTC')"
+          fi
+          for attempt in 1 2 3; do
+            if git push; then
+              break
             fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "::error::Could not push updates after three attempts"
+              exit 1
+            fi
+            echo "Push attempt $attempt failed; rebasing on origin/main..."
+            git pull --rebase origin main
           done
-          PAGES=$(find docs/films -maxdepth 1 -name '*.html' 2>/dev/null | wc -l)
-          CINEMAS=$(find docs -maxdepth 1 -name '*.html' ! -name 'index.html' 2>/dev/null | wc -l)
-          git commit -m "Update: ${FOUND} premieres, ${PAGES} film pages, ${CINEMAS} cinema pages — $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
 
       - name: Upload failure logs artifact
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: scraper-failure-logs-${{ github.run_id }}
           retention-days: 7
@@ -119,7 +133,7 @@ jobs:
 
       - name: Create or update failure issue
         if: failure() && steps.scraped.outputs.SCRAPER_OK == 'false' && env.CREATE_FAILURE_ISSUE == 'true'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require("fs");
@@ -195,7 +209,7 @@ jobs:
 
       - name: Auto-close stale failure issue after 2 successful runs
         if: steps.scraped.outputs.SCRAPER_OK == 'true' && env.CREATE_FAILURE_ISSUE == 'true'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const owner = context.repo.owner;
